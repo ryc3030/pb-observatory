@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T03:20:19.755494+00:00",
+ "updated_at": "2026-11-29T02:06:35.845931+00:00",
  "count": 92,
  "items": [
   {
@@ -365,7 +365,7 @@
       "outlets": 1
      },
      {
-      "title": "Prostějov dá větší prostor žákům. Připravuje participativní rozpočet do škol",
+      "title": "Prostějov dá větší prostor žákům. 학교참여예산 마련",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbC1KdDRZY0ZrbkpDaFpkQ2VPc2Z2OUU0dWktQTdBSEp1aFUzUlBpY2t3TVNIcnEwcHJKeTJrWEtNLVZlaHpteGtRb0ppMl9PR0kyM3hVRlRyQ3ZpRU80WEYzSkdvNlJkMTd4dmE3Y0hiRDBjS3hYSl9uZmNsRWlncjBKU1RPU3Y5aGtmSG0wWXVsNkdvTnBpenhXTzdSb3ppdk9xNU56M0pEX2k3dU9uMVpR?oc=5",
       "source": "Centrum.cz",
       "date": "2026-11-26",
@@ -614,12 +614,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 202,
+    "stories": 204,
     "multi_outlet": 3,
-    "stories_12m": 288,
+    "stories_12m": 289,
     "multi_outlet_12m": 4,
-    "months_12m": 13,
-    "last": "2026-11-27",
+    "months_12m": 12,
+    "last": "2026-11-28",
     "window_days": 183,
     "evidence": [
      {
@@ -646,15 +646,15 @@
     ]
    },
    "news_30d": 112,
-   "news_365d": 346,
+   "news_365d": 348,
    "latest_news": {
-    "title": "Grâce au budget participatif, le puits de Montlouis-sur-Loire est sauvé de l’oubli",
-    "title_original": "Grâce au budget participatif, le puits de Montlouis-sur-Loire est sauvé de l’oubli",
-    "date": "2026-11-27",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUmhoOHBaZGgxS2h3UThMUjZfZnZOMklVQnQybVVtWjJuUTdpaS04emVtYlpQamhwcTdRTnNFeUIzbUFvLUFkalFZU2NqNWVEV2xPaFNIQWQzc1VhYlp1WEQxRTZjLWhKZ2tMU3dIMXp4cU1MZDRzc2xXTXRwTURGSjdQdVI5alROSmFrVGVQLWJiMTZNOU5va1VUSExQNnZsdjM0eTJTWDNjQ2RWaW1BZ2RVYXRlaEhlS3RobkNVWmx5YzljdERuZGMxRWZVX1BaNDIyd1BCdG9tYWw1YTV4aUxNQXNzaUk0ZVo0bkUyTmI1TUxVVHVnMmN2eVBON0xQ?oc=5",
-    "source": "lanouvellerepublique.fr"
+    "title": "위밀레의 2027년 신규 참여예산",
+    "title_original": "Un nouveau budget participatif pour l’année 2027 à Wimille",
+    "date": "2026-11-28",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQldiVWpxR1dZdUVLcnRUdDFhZmU3N3J6d1Z1Q2g3MkREd0d2aWFJekhvSnZoLVpVSFAyRXJjLVVOMUxSeF9BYzU3QV9iUkNKTWdTaWRTNFQtTkt6a1RfVUQwYkxDRURTS3NvLWdOcldIY2dUVGIwNnBkSy0zaE9vWXBrNEY5d0dyYy03TWUtQkhQeVg5V3lFaEkwaTNPampHZnMtM0VsVGJzZVMzZmUwdQ?oc=5",
+    "source": "La Voix du Nord"
    },
-   "activity_date": "2026-11-27",
+   "activity_date": "2026-11-28",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -690,7 +690,7 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 78,
+    "stories": 77,
     "multi_outlet": 0,
     "stories_12m": 103,
     "multi_outlet_12m": 0,
@@ -721,7 +721,7 @@
      }
     ]
    },
-   "news_30d": 29,
+   "news_30d": 28,
    "news_365d": 105,
    "latest_news": {
     "title": "누가 시민예산을 초기 자금으로 사용하나요? – 12월 6일까지 신청 가능",
@@ -942,12 +942,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 46,
+    "stories": 45,
     "multi_outlet": 3,
-    "stories_12m": 62,
+    "stories_12m": 63,
     "multi_outlet_12m": 3,
     "months_12m": 12,
-    "last": "2026-11-24",
+    "last": "2026-11-28",
     "window_days": 183,
     "evidence": [
      {
@@ -974,15 +974,15 @@
     ]
    },
    "news_30d": 18,
-   "news_365d": 71,
+   "news_365d": 72,
    "latest_news": {
-    "title": "Canicattini, 참여예산, 우승 프로젝트를 위해 10,000유로로 진행 중",
-    "title_original": "Canicattini, al via il Bilancio Partecipativo con 10 mila euro per i progetti vincitori",
-    "date": "2026-11-24",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkI0VjNqenlCci1lVm1UeVZBY0o2dlMzLTIxMklsM1FHZWl4SjJOcElhUGxfZldOSXZXNG1FajVmS2tiZG1KclRuNjkxTFlXNFlEeU9SQU14NU45N1lZLXAyUlktemRKLWxWOFN4YWp1VTNkMW5WT2hTYTYyNFpXN3IwU2hYOWFwYmZ5Mmw5eDIwV2RWaGs4ZFlnYWUxaWhGUzgwaHo1THpZQ2ZkbmxZNjBBRlJ5ODdsZ2lEMHd4MA?oc=5",
-    "source": "Siracusa Press"
+    "title": "라테차(Laterza)는 참여예산을 다시 시작합니다: “우리는 이 명령에서도 이를 제안했습니다”(비디오)",
+    "title_original": "Laterza rilancia il bilancio partecipativo: «L’abbiamo proposto anche in questo mandato» (VIDEO)",
+    "date": "2026-11-28",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbGhOM3dKUnNybXdOZmJVQlA0UlIwSUx1Ymw5UXZ3VkhDN0szRHhYWVQ0ZVp3d1FBOENxajhPd1VZRTVpYTV6ZHMzaVFSVFg3NVNJY0xEODBVSUJEbFdlRWFmanp6WUxja2Jkb0JWYk52R0FibmgyTFpIRzZuN3dGMTBxVVVIeEdLd1pCNndqdkZubGthRWo4cHVMdVRac044dlFzNU12RUFXYUtjckFpVEJ6TldacmV6UEo2UnNLODZqMHNoS05pS3h0Y0p4T0t6WU9v?oc=5",
+    "source": "Trieste Cafe"
    },
-   "activity_date": "2026-11-24",
+   "activity_date": "2026-11-28",
    "registry": {
     "participedia": 18,
     "participedia_verified": 0,
@@ -1046,7 +1046,7 @@
      }
     ]
    },
-   "news_30d": 18,
+   "news_30d": 17,
    "news_365d": 45,
    "latest_news": {
     "title": "내년에는 학생이 주도하는 프로젝트도 리가시 참여예산에 제출할 수 있다",
@@ -1087,9 +1087,9 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 9,
+    "stories": 10,
     "multi_outlet": 0,
-    "stories_12m": 18,
+    "stories_12m": 19,
     "multi_outlet_12m": 0,
     "months_12m": 8,
     "last": "2026-11-25",
@@ -1110,16 +1110,16 @@
       "outlets": 1
      },
      {
-      "title": "국제 투명성(Transparency International): 참여예산이 증가하고 있지만 결과를 측정해야 한다",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTUlSYjVETHhHY1lSYkFtTmhieEF5X2x3aXBOeEVYTUlwSWtOd0NwLTNkT3pUU2pwMkctS3FuNFVacWV4NnVWcEpkLVExQzNoSFZwM1dpM2d5azRucGFUckUxMFppX3doOC1JWWo3SFN4bkpzRU5aY2RIZ2duNkgxU1NkX0QwMURQc3pZZ1ZnMG1yRVVnZHp5TmhveHlERG1tdWZDeERCblhWWmdCZWhqN0Q3dnBvaVNZUlRvR3FUbHJyU0lIRnNmakh2NGJhb3JCeDk3ZUY3b3NBTmJJQjJVcXVjVWZ4UU1C?oc=5",
-      "source": "15min.lt",
+      "title": "국제투명성기구(Transparency International): 리투아니아에서 참여예산제도, 점점 더 대중화 중",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHhXdWF4dEplOUdCMWYzQWMydE1icVdlT25CSGQ0aW0wandKTmNQcGwwczcxNFRfN0EzY0xXTUlHLXViTVBCRHdaOC1iRG9saktqX0RKU1ZPcWhKTHZNcEtCSWJGQkNrbUlJWWhkWkxOMUg3dHVPakYyZ2VXZFk3S2N3b3dSSHVkS0R5Z0RZWnB4aHUyc3lWcEZQbmJYT2NNaUpIem9QSlN1ZkZTZTM2aXRYZ01TZXYwOTVCdkJ1bGI2TV9tMENRRGRyUQ?oc=5",
+      "source": "LRT",
       "date": "2026-11-24",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 7,
-   "news_365d": 18,
+   "news_30d": 8,
+   "news_365d": 19,
    "latest_news": {
     "title": "참여예산: 알리투스, 최초였지만, 오늘날에는 더 많은 주민들이 지역에 참여 중",
     "title_original": "Dalyvaujamasis biudžetas: Alytus buvo pirmasis, tačiau šiandien daugiau gyventojų įtraukia rajonas",
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 212,
+    "stories": 218,
     "multi_outlet": 10,
-    "stories_12m": 288,
+    "stories_12m": 293,
     "multi_outlet_12m": 11,
-    "months_12m": 13,
-    "last": "2026-11-27",
+    "months_12m": 12,
+    "last": "2026-11-28",
     "window_days": 183,
     "evidence": [
      {
@@ -1468,7 +1468,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93Q3RyYXZSWndzNk43MGFSQnhaaFQyRlc4MC05TklITVhvai1xZWxQWFNYZ0ZvcmNkcHlMU1k1OFVkQThYamxLSEJncUlDM1dCRll2anFEVWQ0MlNyY0tpNGpkTnhLUQ?oc=5",
       "source": "Urząd Dzielnicy Targówek",
       "date": "2026-11-19",
-      "outlets": 4
+      "outlets": 3
      },
      {
       "title": "시민예산 투표",
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 120,
-   "news_365d": 349,
+   "news_30d": 118,
+   "news_365d": 354,
    "latest_news": {
-    "title": "Zielonogórski Budżet Obywatelski 2027 rozstrzygnięty. Znamy zwycięzców",
-    "title_original": "Zielonogórski Budżet Obywatelski 2027 rozstrzygnięty. Znamy zwycięzców",
-    "date": "2026-11-27",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSENld19LQmVDVnBhQjJXOFpJaTliSnhVQ0w2NXN0dDNvQVZvcURLLXEyVmVVQ0kxWDNsenBFLW5pTV9ET01LR0h2Q3hXVk1ocHB5QXNaaDlxRW11dXpNdHNrenRhTkUweTBtUzJ1VW5SQkNCc1I3RlBUQnZPWTB1T2FaWDhISTJxOEVROFFDd19hMEZnRVZsX1pyU29sMTBZeFE?oc=5",
-    "source": "TVP Gorzów Wielkopolski"
+    "title": "포즈난 시민예산 해결. 우리는 2027년에 어떤 프로젝트가 자금을 받게 될지 알고 있다",
+    "title_original": "Poznański Budżet Obywatelski rozstrzygnięty. Wiemy, które projekty w 2027 roku otrzymają dofinansowanie",
+    "date": "2026-11-28",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdS1fMEVtOEJheWZjN3dmNnJaMVBRVmt0UEhpekVhWm9oZFptcUN5c1pVa01kbUJyMjRiNEJWZ1lzZlUtWUNKMlJkc1ZqTkU1aXJ5R2dsZy1jaVc5N0pOU1p4Zm8yVC1XWWdJdjNOakNLYWprQ3VyMW82N2NXYVJZRExlWEg3bWYzXzFoaGQxM1RlRHd3U1pid1N0aFcyNmNFelk2YVVaSG1ERFAzUFBNZjU3VjdCT3ZMTGU2MFFVelVhWm5pZWFXQUduUmx6QkFhaUlCYTBNN2hHV2ZmaVNuVWpNTEpLd3BXUnVHTnN3VHF2Zw?oc=5",
+    "source": "zWielkopolski24"
    },
-   "activity_date": "2026-11-27",
+   "activity_date": "2026-11-28",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1525,12 +1525,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 101,
-    "multi_outlet": 17,
-    "stories_12m": 120,
-    "multi_outlet_12m": 17,
+    "stories": 104,
+    "multi_outlet": 16,
+    "stories_12m": 123,
+    "multi_outlet_12m": 16,
     "months_12m": 12,
-    "last": "2026-11-27",
+    "last": "2026-11-28",
     "window_days": 183,
     "evidence": [
      {
@@ -1541,7 +1541,7 @@
       "outlets": 5
      },
      {
-      "title": "Seis projetos a votação no Orçamento Participativo da Nazaré 2026",
+      "title": "Nazaré 2026 참여예산에서 투표할 6개 프로젝트",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHZJTk5maVdLbkV1OWhkQzJUWk4yV0pUdjBtR1VxZEQwa21pU1c2U3ZKdWp1elZqN0VCUUZkNGdWT2VwZ2wyWXRqQTV1VUQ5Ylowd0QzNFZWREI3MGFEWXZreG9QMmFBRTVxQTdIZ181QmQ0RE9KNlFRSVk1TV9Pc1RyTUFhUDItYnV2em9ONkdDNXh1aVVYQkp3d2JFWHBlc3d3YjZtelhjelcxbU9LbnhGaENGMkN6?oc=5",
       "source": "CM Nazaré",
       "date": "2026-11-27",
@@ -1557,15 +1557,15 @@
     ]
    },
    "news_30d": 79,
-   "news_365d": 153,
+   "news_365d": 155,
    "latest_news": {
-    "title": "Orçamento Participativo 2026 – Cerimónia dos Projetos Vencedores",
-    "title_original": "Orçamento Participativo 2026 – Cerimónia dos Projetos Vencedores",
-    "date": "2026-11-27",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEI2dHZiQ0FId3NYVHZiOUFHbkVyQ180d2JjQ2dSNURNRFBkbGVONzZpVWtCTzlsdFkyMC1pU3lvVDhFdlY2Y2ZoVDR5NHN1Z0RkTmFJZmRTTjJRSV91VEFfVGFocmFHd3VFbjdYcVZnZm5iSWlrZkZ6S0lsR1gyNGVGWXF2UGttWUtEWGdMVlNRbURidnc?oc=5",
-    "source": "Câmara Municipal de Cascais"
+    "title": "시민은 30일부터 모우라 참여예산 제안에 투표할 수 있다",
+    "title_original": "Cidadãos podem votar propostas ao Orçamento Participativo de Moura a partir de dia 30",
+    "date": "2026-11-28",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFpuR1pMcS1XVG5nZ0RmTUFsMHdLNko5bFpBR3NuQ19tQjdTby1tQm1MSE94bVRjSTdmWTVtNTZIS2dhdUk4VWxqVTF5REtac0E2a0RweklRYzRHbWF6RWxBSndmQjg4VzJaVFlOLWJwSVhwam5PT1k5UUZwLWZSYnpJRHV6LTVKUFRRd3hLOERzaUw5Q0NtQ2hId3RYaXIwTTc3Y1I5YVVEN0x6aEFORXpHTC1OQS1BVGx4WG4wUzFDWGQ2VDNF?oc=5",
+    "source": "Sul Informação Alentejo"
    },
-   "activity_date": "2026-11-27",
+   "activity_date": "2026-11-28",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -1855,8 +1855,8 @@
     "confirmed": true,
     "stories": 104,
     "multi_outlet": 4,
-    "stories_12m": 125,
-    "multi_outlet_12m": 6,
+    "stories_12m": 126,
+    "multi_outlet_12m": 5,
     "months_12m": 11,
     "last": "2026-11-27",
     "window_days": 183,
@@ -1884,10 +1884,10 @@
      }
     ]
    },
-   "news_30d": 112,
+   "news_30d": 113,
    "news_365d": 288,
    "latest_news": {
-    "title": "Éxito de los presupuestos participativos en Villamayor de Armuña",
+    "title": "Villamayor de Armuña의 참여예산 성공",
     "title_original": "Éxito de los presupuestos participativos en Villamayor de Armuña",
     "date": "2026-11-27",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMndRemt5M2ZIVG83cFljOVlkQVRxMENQYUZka19PUEdOLTZuT3dicll0ck12YmItMnF2bjdNOWJFd3NSQUNLSnBWSDl2TU9UYUVqeXg0TlpaZkZZcThvNmVCS0g5OExRWTB3ZVNGN1hEM1BKc3Jic2xvY296WVZKZ1NGRnp5LVdlbC13a3RfWEQzd25pdVU0YXRfVk02VEJNbzQ0VUtCRi1laGM2ZnJrVDItRjVIN3BCVV9v0gHAAUFVX3lxTE5lTlpFT1lqYW5vSGM3cERDTTI5M0hCVXh3SFNWRE5IN0Mycnl2aU5GR1NmeHBpWWNLTmFrd2o2UkxOYVhDZGJoR3VGSjNuUVVDY1BINWdzcjl0cEdsWXJEanFSNVdrWWVsNXdQME9WYUN6alRFWXlTMXdZT2JyUlUtWnh1dEs2aG9YQk5PV2dFX1dJWTNOWE9hdlNyVTdGbTFUT0dQTTBka1NiaE03cTZLOW5kTkpGeEpvbTdMUjFuZg?oc=5",
@@ -2076,9 +2076,9 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 55,
+    "stories": 58,
     "multi_outlet": 8,
-    "stories_12m": 56,
+    "stories_12m": 59,
     "multi_outlet_12m": 8,
     "months_12m": 5,
     "last": "2026-11-25",
@@ -2108,7 +2108,7 @@
     ]
    },
    "news_30d": 45,
-   "news_365d": 94,
+   "news_365d": 97,
    "latest_news": {
     "title": "즈비아헬의 학교 공공 예산: 워크숍 결과",
     "title_original": "Шкільний громадський бюджет у Звягелі: підсумки воркшопу",
@@ -2172,7 +2172,7 @@
     "window_days": 183,
     "evidence": [
      {
-      "title": "Participatory Budgeting results are in!",
+      "title": "주민참여예산 결과가 나왔다",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFJoSGhkQnYzZzlsb0NoZ2c5OU1PbXpkQ01oRThwSGxGUkFZakVHYmhQSl93Wk1mcE9TZENkanB6YmhLeTlabUJ3QUE2ZVZUeXd4YWVqanA5NU9zS0s3ZVh2Q2YyLXlua19mWHBuVlZ2V09IY1g1VmVUQ3Jlcm83N0QtQ2p2UQ?oc=5",
       "source": "North Ayrshire Council",
       "date": "2026-11-27",
@@ -2194,10 +2194,10 @@
      }
     ]
    },
-   "news_30d": 3,
+   "news_30d": 2,
    "news_365d": 9,
    "latest_news": {
-    "title": "Participatory Budgeting results are in!",
+    "title": "주민참여예산 결과가 나왔다",
     "title_original": "Participatory Budgeting results are in!",
     "date": "2026-11-27",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOFJoSGhkQnYzZzlsb0NoZ2c5OU1PbXpkQ01oRThwSGxGUkFZakVHYmhQSl93Wk1mcE9TZENkanB6YmhLeTlabUJ3QUE2ZVZUeXd4YWVqanA5NU9zS0s3ZVh2Q2YyLXlua19mWHBuVlZ2V09IY1g1VmVUQ3Jlcm83N0QtQ2p2UQ?oc=5",
@@ -2238,7 +2238,7 @@
     "confirmed": true,
     "stories": 40,
     "multi_outlet": 1,
-    "stories_12m": 51,
+    "stories_12m": 50,
     "multi_outlet_12m": 1,
     "months_12m": 11,
     "last": "2026-11-25",
@@ -2268,7 +2268,7 @@
     ]
    },
    "news_30d": 22,
-   "news_365d": 53,
+   "news_365d": 52,
    "latest_news": {
     "title": "루한 데 쿠요, 2026년 주민참여예산 12개 우수 사업 선정",
     "title_original": "Luján de Cuyo reconoció a los 12 proyectos ganadores del Presupuesto Participativo 2026",
@@ -2359,11 +2359,11 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 59,
+    "stories": 60,
     "multi_outlet": 3,
     "stories_12m": 75,
     "multi_outlet_12m": 4,
-    "months_12m": 13,
+    "months_12m": 12,
     "last": "2026-11-27",
     "window_days": 183,
     "evidence": [
@@ -2393,7 +2393,7 @@
    "news_30d": 19,
    "news_365d": 83,
    "latest_news": {
-    "title": "A disputa contra o rentismo: orçamento participativo e bancos públicos como saída",
+    "title": "지대추구에 대한 논쟁: 탈출구로서의 참여예산제도와 공공은행",
     "title_original": "A disputa contra o rentismo: orçamento participativo e bancos públicos como saída",
     "date": "2026-11-27",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1J3T2FTbEc1Z0dXRk5KWWlUVm1lSkZLWFJUQWFPc09GVkJlNHNZc3Rnd2ZLMkxCTnJzNm11R09ybG5CRTRWQWhhUnA2SzU2UGxIT1FVSFZkUkhnbTJRYUdUa2JDOVAzblhwWVdrSEtBQXBGckpkSGdHVTlERGMyc01VNGNUejQ5bk8zWGZlTWpTMDFuWkRWTE10dFgyUjFrbVdPZW5URFdzdUdzMXFqeDA0RDRRWmdIQXkxLVZEeVJGQQ?oc=5",
@@ -2537,8 +2537,8 @@
      }
     ]
    },
-   "news_30d": 2,
-   "news_365d": 6,
+   "news_30d": 3,
+   "news_365d": 7,
    "latest_news": {
     "title": "세데이라(Cedeira), 산티아고에서 학교참여예산을 발표",
     "title_original": "Cedeira presenta sus presupuestos participativos escolares en Santiago",
@@ -2581,9 +2581,9 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 32,
+    "stories": 35,
     "multi_outlet": 0,
-    "stories_12m": 51,
+    "stories_12m": 54,
     "multi_outlet_12m": 0,
     "months_12m": 12,
     "last": "2026-11-25",
@@ -2612,8 +2612,8 @@
      }
     ]
    },
-   "news_30d": 17,
-   "news_365d": 52,
+   "news_30d": 20,
+   "news_365d": 55,
    "latest_news": {
     "title": "칸델라리아(La Candelaria), 주민참여예산에 관한 제3차 시민 대화에 참여하도록 초대",
     "title_original": "La Candelaria invita a participar en el Tercer Diálogo Ciudadano sobre Presupuestos Participativos",
@@ -2756,13 +2756,20 @@
    "press": {
     "confirmed": true,
     "stories": 11,
-    "multi_outlet": 0,
+    "multi_outlet": 1,
     "stories_12m": 15,
-    "multi_outlet_12m": 0,
+    "multi_outlet_12m": 1,
     "months_12m": 3,
     "last": "2026-11-26",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "쿠엥카 참여예산 제안은 이번 월요일부터 제출될 수 있다",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY1lsdFg3azNOSHEzMUt4bDhFa0dISWFBQlY4STNKSVZUWkx3T3h6NjJBWm1JVHRGSjczSEhfZExkWmdSWVZleVBBV0E5X3l4UUV6cWpYNlpjNVZ3VVV3ODNsMXNGczB6NmgyTDcwbWxXMXpUXzhORnRDc1R3T1RDTUtQS3NRVEVGRjl2UEhVZlUxRzFFTVU1Zmg1V2FtTWxqRFUxMWg1dkxGRzlsREZOVjZmN0R5TzhrUXRxREJvbEo3TjJjWDltcVpVWUhScmV0SExoR0xhVjFlbGhjMGhLVzFMZ1oyQQ?oc=5",
+      "source": "Torrijos Today",
+      "date": "2026-11-15",
+      "outlets": 2
+     },
      {
       "title": "온다 세로 쿠엥카(Onda Cero Cuenca)에서 논의된 선거 막바지와 수도의 주민참여예산",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbHZMazEyM2xNaEVKaVg0bWwwWEJBMzMtempJUVNtcW5MRm1uMkJ5Q0poNGtrdDk1dFNnRmU1RTF6elIzdXd3bVkyd3RQWk9jaGl4YmFNemsyQWlPS0ltYi1ScDljaklqb2ItVWlJdVNoRGtZMHVjd1phdG9lbFVWcUI0aVpSdEQ2T1ROcUZmQnNNZ0tDaXozNGJFTXNuQVdDZ3pwNVVNcVY0Z19fa2lvZTAtN1VrSl9hLXFUelQ3TnJQWVdZWng2OE85Ym5CSURqY29pclRfb215dDhnUzBFZzNjN0FRanhtdF9jSVZhcUh3bENTSzdrZWl5aU14VjhoQjJidElBUFJ6YmNRMXFKd0VMX3EtQdIBlgJBVV95cUxPbHZMazEyM2xNaEVKaVg0bWwwWEJBMzMtempJUVNtcW5MRm1uMkJ5Q0poNGtrdDk1dFNnRmU1RTF6elIzdXd3bVkyd3RQWk9jaGl4YmFNemsyQWlPS0ltYi1ScDljaklqb2ItVWlJdVNoRGtZMHVjd1phdG9lbFVWcUI0aVpSdEQ2T1ROcUZmQnNNZ0tDaXozNGJFTXNuQVdDZ3pwNVVNcVY0Z19fa2lvZTAtN1VrSl9hLXFUelQ3TnJQWVdZWng2OE85Ym5CSURqY29pclRfb215dDhnUzBFZzNjN0FRanhtdF9jSVZhcUh3bENTSzdrZWl5aU14VjhoQjJidElBUFJ6YmNRMXFKd0VMX3EtQQ?oc=5",
@@ -2776,18 +2783,11 @@
       "source": "El Digital de Cuenca",
       "date": "2026-11-25",
       "outlets": 1
-     },
-     {
-      "title": "쿠엥카, 주민참여예산제에 58건의 프로젝트 접수",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeTcyNlJ3VkxsMlVFZWpYTnU0S1JTam1kWW50RWNJNU9pWi1EWTV0LTZYRHRLM20tRTZuZUtabGZmeElYQkNTdEo5Z3Jid0N0UXNSU043STNRbXIxUVd1ZEIxTUh0c3ZMWnBiSDhlQ1A1ZjBnMUJMd0tQVEs1NDQtbE81Zld0bndzVXBYN05kYVJUNHlod1g1TXRJYmxZZGtWUE1RVC1mdHhrcmxrUmliRG5uaUM5N21BTS1lZDNxNmdyTVFnZTFhX3hGWFdpbDlxbWFMazRSemRJQ3ZkY3c?oc=5",
-      "source": "La Tribuna de Cuenca",
-      "date": "2026-11-25",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 11,
-   "news_365d": 15,
+   "news_30d": 12,
+   "news_365d": 16,
    "latest_news": {
     "title": "온다 세로 쿠엥카(Onda Cero Cuenca)에서 논의된 선거 막바지와 수도의 주민참여예산",
     "title_original": "La Recta final electoral y los presupuestos participativos de la capital, a debate en Onda Cero Cuenca",
@@ -2958,14 +2958,21 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 153,
-    "multi_outlet": 14,
-    "stories_12m": 219,
-    "multi_outlet_12m": 14,
+    "stories": 157,
+    "multi_outlet": 15,
+    "stories_12m": 222,
+    "multi_outlet_12m": 15,
     "months_12m": 13,
     "last": "2026-11-28",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "IECM, 2025년 주민참여예산제도 설문조사 통계 분석 발표",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0xNQzUtOXRsTjUtTlNHelZvcElLZ1pMQjZwc1JYUFBFMDk2LXJ4WkpiWFViX3dGa0pEWE9HSTZVRHRhZ0RsZ21zZ09VU0F6a0V6QU5LYmR1NTNQeGxqR1kyZlhVN1pibXV5b3dybE9YSXdfejJoaXh1WlFBemdTamtORmZVdm9aS3pPeWhTd0llZHB1ZnVNb1NrQVozRHdQSW9lRENZWVJFOGRuMGRoeENUMA?oc=5",
+      "source": "Hoja de Ruta Digital",
+      "date": "2026-11-21",
+      "outlets": 4
+     },
      {
       "title": "르네 차비라(René Chavira) 시장이 주민참여예산에 관한 정보 제공 크루즈를 이끈다",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjBiNjF2OE5fSmd2RjJiajhPTnVnU2h1NUpTcXE4R3lDZHlzaEpRYnE0QndnNEpGVkdBVm5SaW8yUFBVajJXc1hkNDdVcTh4dVZZQzhfQWxRblRRaDZ5d2dfM0pqQldaaU9fbTFUdldQSWgyRXowMVBmZGFraEVrY1ZQWlVZSFdEVWJLZlV6bzR5LVpyWWRtMHVVQ1NEdnY4LW83UEtpQWJEblpEOUxScWREeXZhQQ?oc=5",
@@ -2979,24 +2986,17 @@
       "source": "El Sol de México",
       "date": "2026-11-17",
       "outlets": 4
-     },
-     {
-      "title": "클라라 브루가다(Clara Brugada) 시장, 이스타칼코(Iztacalco)의 브라마데로(Bramadero) 시장에 주민참여예산 배정",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFpsczJ5bVYyRjJWdVQtVHdhRUEta0VqSG9FbW1yc3pwR2hZa194RkZJYUNSaFJVLUNvYVh2dHpmVEpSWE5jVlBuczdINm1RRTJHamNHaUVBWkRTQmdpMEI3YzdXVmRHZEV0ZC1mWnRIMUZXVklhYWtkWU1aNE9McU5tVTc1empKS1owbEpuSkppUk5mZEw4NktxQ29GT2Z3elRUWTQ0S1VVamh6YU04UGpHanJNOUY4Z21qR19yd1RUZVUy?oc=5",
-      "source": "ContraRéplica",
-      "date": "2026-11-14",
-      "outlets": 4
      }
     ]
    },
-   "news_30d": 101,
-   "news_365d": 244,
+   "news_30d": 107,
+   "news_365d": 250,
    "latest_news": {
-    "title": "Cancha remodelada en Parque Fundadores: Municipio entrega obra del Presupuesto Participativo",
-    "title_original": "Cancha remodelada en Parque Fundadores: Municipio entrega obra del Presupuesto Participativo",
+    "title": "당신의 식민지에는 무엇이 필요합니까? 이제 치와와인들은 2027년 참여예산 프로젝트에 투표할 수 있다",
+    "title_original": "¿Qué necesita tu colonia? Chihuahuenses ya pueden votar por proyectos del Presupuesto Participativo 2027",
     "date": "2026-11-28",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeFJfd0xfWlpBTkszdzJUV2hPYVJmYnVkbXJ1dHl2eDNfbGxOV25taXhMNWhHVEdpdXFPa054NHhyaG0wbHpidTBFdjlBRXBSanFzcEFpQ0lRMWU5ZEZjSGhBbUxRLXBBRDVwSkhRWGdGV3JabUJsOG41aFlzOEdUalZzdzF6bVFITFJsNnowQ1pmS1RHeUVPMVBWa1hkb094OXdNakFNQlpaZXFFTkpuNEFFZnRQb0Y2QWZYZEdEdjh4SUNJTFpOVkUtM0lTdGZsNVpuQmoxRFM?oc=5",
-    "source": "Municipio Chihuahua"
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDUzaTZrbU4zRkljR2pVTjdvNGJ6bWlIYVpKWmJ2aTVSeWwyc2hzM0tmdGE3Z1ZFTVBfaVZxTDhhYjNZdzRWamgyQzhpTmRTblhmZl95Wm51el92elhxYTNFVkNuZnlZbmtCR0ptOG5CZU5ab3VrV19hdWtRNThHOXNWd3d0WkhfMlQ1QVRpckItNlUyZmcyUEFWRFQ3dmI1MVdhWURCOEhxRUJMV01RNW9CUWQ0dExfamJRSW90ZW1NSkFJcWUzSXFydTIwTW9pdjNMeHJ5LXpMQ2RPUG9ya2RWT3k?oc=5",
+    "source": "El Sol de México"
    },
    "activity_date": "2026-11-28",
    "registry": {
@@ -3338,7 +3338,7 @@
       "outlets": 2
      },
      {
-      "title": "Riverdale residents help shape proposals for $4 million in NYC participatory budgeting",
+      "title": "Riverdale 주민들은 NYC 참여예산에서 400만 달러 제안서를 작성하는 데 도움을 주었다",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHFOSFp1VjBhT3dmSHQ0R3VJNnhEYmtDeHJ2NUQtVGFMblR5cnk1SkNjM1BTWXJnN2ZzTmtpa1FJYTdJMEtiRWM2UkFBa3FZc2lTQkxMZjRCQjBxR0NNd0JxN3pkUVJoZTdCWjhCQTdHWVhoTGxBQnN1MUhkV2h1dC12TzF4WDNJWUs4aXlzc3d4cFA2dEtLUGhhYnRoaDMwWjByX1M0a2tYMk14UG1RQUlrbXJ1ZldELXluZDNGUy1udmNxdWpnOG5uVQ?oc=5",
       "source": "The Riverdale Press",
       "date": "2026-11-27",
@@ -3356,7 +3356,7 @@
    "news_30d": 9,
    "news_365d": 20,
    "latest_news": {
-    "title": "Riverdale residents help shape proposals for $4 million in NYC participatory budgeting",
+    "title": "Riverdale 주민들은 NYC 참여예산에서 400만 달러 제안서를 작성하는 데 도움을 주었다",
     "title_original": "Riverdale residents help shape proposals for $4 million in NYC participatory budgeting",
     "date": "2026-11-27",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHFOSFp1VjBhT3dmSHQ0R3VJNnhEYmtDeHJ2NUQtVGFMblR5cnk1SkNjM1BTWXJnN2ZzTmtpa1FJYTdJMEtiRWM2UkFBa3FZc2lTQkxMZjRCQjBxR0NNd0JxN3pkUVJoZTdCWjhCQTdHWVhoTGxBQnN1MUhkV2h1dC12TzF4WDNJWUs4aXlzc3d4cFA2dEtLUGhhYnRoaDMwWjByX1M0a2tYMk14UG1RQUlrbXJ1ZldELXluZDNGUy1udmNxdWpnOG5uVQ?oc=5",
@@ -4022,7 +4022,7 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 216,
+    "stories": 215,
     "multi_outlet": 46,
     "stories_12m": 273,
     "multi_outlet_12m": 53,
@@ -4053,7 +4053,7 @@
      }
     ]
    },
-   "news_30d": 172,
+   "news_30d": 163,
    "news_365d": 408,
    "latest_news": {
     "title": "전자영 경기도의원, 주민참여예산 '쪼개기 편성' 지적",

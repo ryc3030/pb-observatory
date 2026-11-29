@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T03:20:19.755494+00:00",
- "count": 241,
+ "updated_at": "2026-11-29T02:06:35.845931+00:00",
+ "count": 243,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -151,6 +151,34 @@
    "title_ko": "현지화를 위한 지속 가능한 지역 거버넌스",
    "_tr_tried": true,
    "title_ko_mt": "현지화를 위한 지속 가능한 지역 거버넌스"
+  },
+  {
+   "id": "doi:10.17605/osf.io/2vjx8",
+   "title": "Participatory Budgeting in Spain Since 2019: A Scoping Review",
+   "authors": [
+    "Christiane Arrivillaga",
+    "Andrés Falck",
+    "Rafi Reicher-Saleem"
+   ],
+   "venue": "Open Science Framework",
+   "published_at": "2026-11-19",
+   "doi": "10.17605/osf.io/2vjx8",
+   "url": "https://doi.org/10.17605/osf.io/2vjx8",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This review examines the state of research on participatory budgeting in Spain, from 2019 to 2026, focusing on the main topics of study, methodological approaches, current debates, knowledge gaps, and future research.",
+   "source": "OpenAlex",
+   "type": "study-registration",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Electoral Systems and Political Participation",
+    "Politics and Society in Latin America"
+   ],
+   "first_seen": "2026-11-29",
+   "title_ko": "2019년 이후 스페인의 참여예산: 범위 검토",
+   "_tr_tried": true,
+   "title_ko_mt": "2019년 이후 스페인의 참여예산: 범위 검토"
   },
   {
    "id": "doi:10.1016/j.artint.2026.104661",
@@ -788,6 +816,32 @@
    "title_ko": "전자정부가 참여예산제에 대한 시민 참여를 형성하는 방식",
    "_tr_tried": true,
    "title_ko_mt": "전자정부가 참여예산제에 대한 시민 참여를 형성하는 방식"
+  },
+  {
+   "id": "doi:10.3280/asur2026-146005",
+   "title": "La cura in movimento. Pratiche familiari e mobilità di cura a Sassoleone",
+   "authors": [
+    "Francesca Acetino"
+   ],
+   "venue": "ARCHIVIO DI STUDI URBANI E REGIONALI",
+   "published_at": "2026-11-01",
+   "doi": "10.3280/asur2026-146005",
+   "url": "https://doi.org/10.3280/asur2026-146005",
+   "open_access": false,
+   "lang": "it",
+   "cited_by": 0,
+   "abstract_snippet": "Lo studio analizza il consolidamento del bilancio partecipativo (BP) come strumento di autogoverno locale. Da una prospettiva sociologicopolitica e giuridica, si presenta un'analisi comparata del BP nei Comuni di Bologna, Caltanissetta e Malles Venosta. Attraverso una lettura fenomenica del federalismo, si dimostra che il BP può rafforzare il carattere decentralista, municipalistico e partecipativo della governance p",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Planning",
+    "Social Sciences and Policies",
+    "Intergenerational Family Dynamics and Caregiving"
+   ],
+   "first_seen": "2026-11-29",
+   "title_ko": "이동 중에도 건강을 유지하세요. Sassoleone의 가족 관행 및 의료 이동성",
+   "_tr_tried": true,
+   "title_ko_mt": "이동 중에도 건강을 유지하세요. Sassoleone의 가족 관행 및 의료 이동성"
   },
   {
    "id": "doi:10.5281/zenodo.23842770",
@@ -1776,8 +1830,9 @@
     "Politics and Society in Latin America"
    ],
    "first_seen": "2026-11-28",
-   "title_ko": null,
-   "_tr_tried": false
+   "title_ko": "지방 거버넌스에서 참여예산의 효율성: 산타아나 주(Canton Santa Ana - Manabí)의 교구 GAD 사례",
+   "_tr_tried": true,
+   "title_ko_mt": "지방 거버넌스에서 참여 예산의 효율성: 산타아나 주(Canton Santa Ana - Manabí)의 교구 GAD 사례"
   },
   {
    "id": "doi:10.1111/1468-2427.70132",
@@ -2661,8 +2716,9 @@
     "Political Theory and Democracy"
    ],
    "first_seen": "2026-11-28",
-   "title_ko": null,
-   "_tr_tried": false
+   "title_ko": "주민참여예산편성과 의사결정과정의 정당성: 국고부 법무장관실 분석",
+   "_tr_tried": true,
+   "title_ko_mt": "주민참여예산편성과 의사결정과정의 정당성: 국고부 법무장관실 분석"
   },
   {
    "id": "doi:10.47460/uct.v30i131.1062",
@@ -3164,7 +3220,7 @@
    "url": "https://doi.org/10.56238/2ndcongresssevenmultidisciplinarystudies-046",
    "open_access": true,
    "lang": "pt",
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "O orçamento público é o principal instrumento por meio do qual o Estado transforma escolhas políticas em prioridades financiáveis e ações concretas. Este artigo analisa como a retomada do Orçamento Participativo (OP) de Goiânia, após mais de duas décadas de interrupção, foi integrada ao ciclo de planejamento municipal e reconfigurou o papel do orçamento à luz do Ciclo GIS (Governança, Inovação e Sustentabilidade). Ad",
    "source": "OpenAlex",
    "type": "conference-paper",
