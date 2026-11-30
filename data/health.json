@@ -88,10 +88,10 @@
   "queries_ok": 0,
   "queries": 1,
   "fetched": 0,
-  "checked_at": "2026-11-29T12:37:25.794424+00:00",
+  "checked_at": "2026-11-30T14:29:28.824905+00:00",
   "error": "HTTP 429",
-  "fails_in_row": 6,
-  "timespan_days": 7,
+  "fails_in_row": 7,
+  "timespan_days": 8,
   "route": "직접",
   "last_success_at": "2026-11-23T13:40:38.943483+00:00"
  },
