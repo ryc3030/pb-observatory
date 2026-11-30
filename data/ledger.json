@@ -1,5 +1,45 @@
 [
  {
+  "key": "news:PRT:5bc1d22d5c35c1",
+  "date": "2026-11-30",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "Moura: 참여예산의 세 가지 제안이 투표 단계에 들어간다",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnNvbWlDaVAtaU1lZlVmQXN4azV0eHBmY0x5ZU1sSk4wS21Jb21odUVrWTdJeUdmSnBZQVdRMWRTUnlNS2xLbUNwQWJqR2RsWmpyczRnZUpXbmhFVGs0YlFsSS10M2x4bks5VkZFd3JNUjRmXzdTVG9KbDljN01DT2tNMmxIM21PY1dEM1VDd1ZJdzFxREpIU0RJTUgxN2lBYkpRZklmVQ?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:MEX:e579cb23cc64c3",
+  "date": "2026-11-30",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "주민참여예산 투표 둘째 날, 성공적으로 종료",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ21DeDhabG82QzhCbmU4am4xdEdIYUZTMkJ4WlVlbW5kR3g2TER0Y0tZRUxqZ2Q1Z3hFTTg2MHhBYWFqaVVuOFQxc1MwQmZKT1p3NTNoZkRjLTZZc043ckczdzdqNWhUUjNuR1lrOExPbEszNDhTb250Z1hFWVhGQUxlN29ZajViUGZwTW1HZ2pXcWo4VW9yYlNzel9ncWliUlgyV3JhRUxKX3Fpb1l2azZsaU5idktXSHJfRGxGcG1vUzJTaTVILQ?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:KOR:c048d46f9840e8",
+  "date": "2026-11-30",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "평택시, ‘2026년 주민참여예산 추진사업 종합 모니터링’ 실시",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12QW81S25Cb1ctaFhzbWQtZi1TN0tDVzBBLVNfWXVKZ1pHT0pzWG5GREt0c052d1ZiOWpBQS1WVUE2S1h6LVc3S3RuVkItMnhuLWJwajdOSjFBcVpKNDFJU0F3?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:FRA:a12d3c3605a55c",
+  "date": "2026-11-30",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "참여예산: Valdoisiens, 선택한 프로젝트를 연구",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNXFuMVpkeUl5WmhRb29NZy02VXByVU1CdnE1QzNRTzRzWldSQTVlM0RQR0lUaC1OOVlzRmQ1dm1PY25WTzQ2Y0M3Z19CbVoyU2pLdWxyc3RBWERFM1V0V1lEbWQ3blFOMTJrRUM5RWhqVHJaWVdqTzlOV25ZeW9SVE5BeXIzdi0xN1FmMjlsdjRFZjd6M0FrMm5xTlJ4T1JURmU5SEdhMjgyOUYtdnlPcFhNcDMwZmVmRmxzTHFISFVuaVpDYzdWMU5hYldwMDdza2dfWmJR?oc=5",
+  "observed_at": "2026-11-29"
+ },
+ {
   "key": "news:FRA:3bef3d76a3e73f",
   "date": "2026-11-29",
   "iso3": "FRA",

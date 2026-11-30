@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T02:06:35.845931+00:00",
+ "updated_at": "2026-11-30T02:44:44.785475+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-11-29T02:06:35.845931+00:00",
+    "checked_at": "2026-11-30T02:44:44.785475+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -406,7 +406,7 @@
      "source": "Le Dauphiné Libéré"
     },
     {
-     "title": "Budget participatif Eau de Paris 2026 : votez pour les projets !",
+     "title": "참여예산 오드파리 2026: 프로젝트에 투표하세요",
      "date": "2026-03-20",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzRfal9waFhjLUdUdUdjcXlHSlBSWi1NM2tjVFBxVGF6Sks0ZlNBZ0pRSlN3UXpDSER6UGJPRHNWR0VPWi1wbXhTNFlKWHU3eGdKeHZpMjVnb2hpbS0td19WZmdaVXJLa2pPeVYxRDE3WExvM0dzVXpwSlhPRUFZVm5qYWF6SDhhRHFjZERfcnFDVWRwSTVGMFBfSkhHQTFDTmM0?oc=5",
      "source": "Paris ZigZag"
