@@ -1,5 +1,135 @@
 [
  {
+  "key": "news:FRA:d40af1e46d3fd7",
+  "date": "2026-12-01",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "아미앵 참여예산: 12월 2일 수요일에 결과 발표",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUhleC1zRDA3ZXB3TE9uOUczNkxPZWIzemczWTBvNHhtUFE1dUhpbmlFam5iQzlaLTU4dnQwTldmZkVYSVdxYnFaWHBQcmJZZ0JmaWNyd0hzTDRiaDg2QWs5U1FJSTJtV2ZjVE5vMlBuSGhwWEl5Um5vTE8wOGpwWWxTeU1PNmkzM2hFT01HZDdNVnFGby1JZWpjRVFrTVA4Qi1jeVZwVmt3UXhMb2ZXMm9vUENMNDN5c09fSGhtSQ?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:DEU:8201628c4d7514",
+  "date": "2026-12-01",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "마이센, 시민예산에 대한 아이디어를 찾고 있다",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1JTY21adlhfSHo1OFN4bjZmU0hEd2ZOUXl5bV9ackVwTm5XT1oxQUozcmlfY2hrWmRNem8tdGpzX3k3LURWSFpKaDN4X0RibXQxNTI3UUY5TDFWM2JGM0c2QWU2X0taY04wdEU1UGRKd1MzX2thZUJpRzBhZi1FdDdLUzZyRlRFNTdpUTBpSWl6Vl9C?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:SVK:2265f95f83f038",
+  "date": "2026-12-01",
+  "iso3": "SVK",
+  "type": "뉴스 신호",
+  "label": "슬로바키아",
+  "text": "어떤 아이디어가 15만 유로의 지원을 받을지 결정해 주세요. 트르나바 주 참여예산 8차 투표 시작",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbnJkcEI1ZU9ZUEFqWW1Uc2hQVnd0VGlReEQ4Z2R2SUM1a2VVOHBKeUZObFQwQVgxUFFOSDZSb1JlOUttS1hlWmRzelA2aFViQ29IWHYxWWJFci1lLVJMVElvSG1hMmxwZGlIQnhNbWRkdlhCR3NzaFF2WGNCLU1CYV9URHJSbTZhN0JaeGhpbFNRTXljTWFvLTFBZ1hwYU1qdHRKOVBJMmhhZzAyS3huZE1qb3E1TEFFYkZOZG1zdnpRN19hMVN6SGRVeXZMSUl3UU5sSkVjUm9PYUl3eU51ajlFNUFXa1piZjd5LUlfQjNrZm55RGtWZElwcGg?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:ESP:5242e6a1a10885",
+  "date": "2026-12-01",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "참여예산안 48건 중 28건이 '타당성 있음'으로 판정되어 투표 단계로 넘어간다",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRDNvM05RSkRNV1FIU1lSRTFlQThBZVJHd0daYnI4YzN3XzFpSlV3a2xDVXZua1B1dklnUU1rQlZ5R05iOWRSWkZ1Ykg3Z09FTEd4dGpHTFZfbkpFOThyTl9VWEQ0S3pvRmk1MmtFelg1SjNJNnNaWVBkcnl6OEFGeEJkNGpma1FnRHlQalFENkNDX0tqR01tM3lkME92eko2WlppMlNZNTlUX3ItcXM5YzRpLTY5Z24xRHlEdXA3b2dtQWFvRE9lV0x1dzZqM1k?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:MEX:c16c57f3be1187",
+  "date": "2026-12-01",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "선거법원, 주로 주민참여예산과 관련한 782건의 이의 제기를 처리",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdjlCRnZkd3NFZXV3REs1aHRHOVJBdTFOV19kM0dqZXNNMTZuZ2c3amVXRC1WdTM1ekprRUZKWXpiWWgxZzFLNGFsMUdOTTcxOHc0dTZySkhpYUI0WVBINjJGQmZwc0haTkZzUDFQVmVENUdMTHNVcndZNHluUEhqeWZSNWNwQ0M0bHFHdk41M3ZyVzk1RjRjcXhBQTV5MlhqZ0NlN3Z3ZDU3QmlQX2JyTnhFdTJBS01vSkNDUTdJcmZjcG8zWTk0QjAtaVZOTEdnZ1NN?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:KOR:f01a311c83b1b8",
+  "date": "2026-12-01",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "경기도교육청, 도민 제안 66건 담아 2027년 주민참여예산 의견서 도의회 제출",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVSzdiNDRIZEN1Sk5qMUhwSEQxcjZBYlhVZEFJb2tsS2kwN2s4M2NsT21xRHZZR08tbF8zbmRzemhlb2hPNFdGYjJ6c3FzWmZWeGVBOWVna1dCMEtfc0w3blNXWWxvajBadjd0dUJB?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:ITA:ce69273dde0297",
+  "date": "2026-12-01",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "로마: 라지-카날레(M5s-CR), 폰테 메라비글리오사(Fonte Meravigliosa)의 주민참여예산 프로젝트가 재개됨",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWhXMFFLOWtDcTM3RG5DTEZIZUNyS3pCb0NpWUtRVjhTWTY1T0Y1MkZHeUdpLU5YVjRMSGhicGlsdVZsYnJ5YUswbGpnNWNVMW1Ca0M5N1JwWGpfbzZnbjFmS0R5WTE2RUdFNnBVbHlIVkt1MHR5WkNMWHkwRmduV2VneVVKcGNlMkZ6VkJyN19rX25Fei1CbzRvUy1RRzJBUnVNbUp2VGNvQkgtMHV0c0s5MUxrLWc0eVBTeDE3MHZWNEhQaVB4NTZUMG5tU3NF?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:LVA:73303fa7686820",
+  "date": "2026-12-01",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "오늘 밤 리가시 참여예산 48개 공모 아이디어에 대한 투표 마감",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNUJUREw4UGFUNFprSnFaVDFkZjRCRVBOMmdObHc3ZzUwb2RJSl81MTlwVWJET2pGWHRJVW9aaVAtVG4zTWdhbnY2TlpFZXU3cU1VS0xqdTMzWVU5RjBFNTZ3dWhMLWhBTXVHNlpPZS1tY1VQR2tWTlBXcWZDaWVndzNSWGJUQTlzT3NKMlVrUEE5eUhVS2pxcEpKSi1BVWpMYlFKTTFyYXJrUjM1MFBNZWNSZHBGaW9fSVhjcFE4UHo?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:POL:ac2d7498b5de07",
+  "date": "2026-12-01",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "시민예산: 서면으로 오후 3시까지, 온라인으로 자정까지",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmF4dTVFT0VTb2c2YXJDaUUzZjNuYTkzTldOWTVPc0NtZ21JSVRGdkJQSGllZlQwdGdFU0dWTlRWcUFQZHB1cko3TVZlWTVmVFhfQi12UHJmdnFiblBma2dDbTQ2MFBFZll6c2xxRWRTZ19zNUNNTzZKRjhpRFhfVjYyeTMtdWpBclE?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:PRT:e1fcd00a0d9ee3",
+  "date": "2026-12-01",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "모우라 2026년 주민참여예산 투표가 오늘 시작",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDNEeTB1bVAzZ2dnT1Btam9UcWRxaVFhNWZYYUhFdGFYUDBqMGV2enRMZG5pNDRHV3lSbU45R2g0RDVtR0J0UlRxakJNRkViVFpGaXJOVzJscmhudTVtam9CaGZ6TUtDdGxVRm85VkdRWUhUQnJuWm9YYlczV0tmZlRFd1o0VXh4anBWbQ?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "paper:doi:10.1111/pbaf.70050",
+  "date": "2026-12-01",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Public Budgeting &amp; Finance",
+  "text": "임기를 넘어선 주민참여예산제 설계: 한국 지방자치단체의 세 가지 설계 차원의 정치적, 재정적, 구조적 상관관계",
+  "url": "https://doi.org/10.1111/pbaf.70050",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "news:ARG:711f40925730ba",
+  "date": "2026-12-01",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "42개의 프로젝트와 10,000표 이상의 투표로 2026년 주민참여예산 마무리",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWQ0QWpYMjh0UFpCb2h4NFplVFFnZEUzeGNVUUtSY0hsQ0xxTkJuTDZZa3RKbzM2bjlERklSUjRjamNUeTBQMWlHZzF6ZDRrS0FrdnNUZ3JMOHlVQmRwbmJmSmVHaDBzeksyY284Qmh5UkE2QnQxMWw4OUprMTNPSm1vS0VMUGY2aFVsMGVGaDhfTFJSVXV0UVhYR0JleVZXel9zTGxMQlFYVjloWVBQdXVDOGVwTVBmS0E?oc=5",
+  "observed_at": "2026-11-29"
+ },
+ {
+  "key": "news:URY:426408e4a964e7",
+  "date": "2026-12-01",
+  "iso3": "URY",
+  "type": "뉴스 신호",
+  "label": "우루과이",
+  "text": "몬테비데오 시(IM), 이번 주부터 주민참여예산 사업을 시행하기 위한 작업을 시작",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkNLdkhRbWVOSWctc3VuU1VsbUppLTczLTFIWklXdGsyRG0xOHhKZ0V3UFA3M28yc21fTDZRMG9YTnlzTC1XVzFNY0NiYS1wTW0yQ2d2MEg0UVB0OFU5S1h6TWdiZ1lpbzlSQ2JDZW5BalpFQmNqb1Z6QW0xWnRtOVpFUkVJRlFjUHNrZlljdWp6T2NBRm1YY1p2ZFlkdVlzaTI3dHlRQjBKTXNna0tV?oc=5",
+  "observed_at": "2026-11-25"
+ },
+ {
   "key": "news:PRT:5bc1d22d5c35c1",
   "date": "2026-11-30",
   "iso3": "PRT",

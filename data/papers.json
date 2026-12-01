@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T02:44:44.785475+00:00",
- "count": 243,
+ "updated_at": "2026-12-01T09:57:52.371734+00:00",
+ "count": 244,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -28,6 +28,30 @@
    "title_ko": "옴스크(Omsk)의 사례를 통해 참여예산 참여의 지속 가능한 모델 식별",
    "_tr_tried": true,
    "title_ko_mt": "옴스크(Omsk)의 사례를 통해 참여 예산 참여의 지속 가능한 모델 식별"
+  },
+  {
+   "id": "doi:10.1111/pbaf.70050",
+   "title": "Designing Participatory Budgeting Beyond the Mandate: Political, Fiscal, and Structural Correlates of Three Design Dimensions in Korean Local Governments",
+   "authors": [
+    "Dongwan Lim",
+    "Jiwoo Hyun",
+    "Hyungjo Hur"
+   ],
+   "venue": "Public Budgeting &amp; Finance",
+   "published_at": "2026-11-30",
+   "doi": "10.1111/pbaf.70050",
+   "url": "https://doi.org/10.1111/pbaf.70050",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "Abstract The literature on participatory budgeting (PB) generally treats it as a discrete practice that a jurisdiction either employs or does not. This paper decomposes PB into three dimensions: the scope of citizen inclusion, procedural density, and the share of the budget allocated through PB. Using 2021 data from 208 Korean municipalities, we find weak correlations among the three dimensions, implying that dummy‐v",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-01",
+   "title_ko": "임기를 넘어선 주민참여예산제 설계: 한국 지방자치단체의 세 가지 설계 차원의 정치적, 재정적, 구조적 상관관계",
+   "_tr_tried": true,
+   "title_ko_mt": "임기를 넘어선 주민참여예산제 설계: 한국 지방자치단체의 세 가지 설계 차원의 정치적, 재정적, 구조적 상관관계"
   },
   {
    "id": "doi:10.35537/10915/201979",
@@ -1494,7 +1518,7 @@
    "url": "https://doi.org/10.1145/3794786.3830735",
    "open_access": null,
    "lang": null,
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "",
    "source": "Crossref",
    "type": "proceedings-article",
