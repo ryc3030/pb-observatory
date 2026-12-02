@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T09:57:52.371734+00:00",
+ "updated_at": "2026-12-02T16:49:39.435148+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-01T09:57:52.371734+00:00",
+    "checked_at": "2026-12-02T16:49:39.435148+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-01T09:57:52.371734+00:00",
+    "checked_at": "2026-12-02T16:49:39.435148+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1260,25 +1260,25 @@
    "cases": [],
    "related_news": [
     {
-     "title": "마이센, 시민예산에 대한 아이디어를 찾고 있다",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1JTY21adlhfSHo1OFN4bjZmU0hEd2ZOUXl5bV9ackVwTm5XT1oxQUozcmlfY2hrWmRNem8tdGpzX3k3LURWSFpKaDN4X0RibXQxNTI3UUY5TDFWM2JGM0c2QWU2X0taY04wdEU1UGRKd1MzX2thZUJpRzBhZi1FdDdLUzZyRlRFNTdpUTBpSWl6Vl9C?oc=5",
-     "source": "Radio Dresden"
+     "title": "신규 프로젝트를 위한 30,000유로: 귀스트로, 시민예산을 위한 아이디어 공모",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYldSUmhVMk1SYjZXdUtLVFNvTHlmYzJwa1hlaTEzV0R0SExPbTZ0X0NDaGxHZ0d6SDB3cTdsS0lmSDJ2elZJQnVCVlo5eUJtcVFfREpOSFlYMzd6dVJQR0swdHNhMzVHZUJremM2OG9Od0tHb1lLWTNveE9qRUMyendpU2xDUnd5V2hYdHJUdE9XaU56SEtmeDRtQUcwS1ZqLTJZQlpjU2Q4RUpYazU0TU5FcFJOTEhicFdISkFjWWlZNmk4ODYwcFZxUEFpWm16dDl5N1F2Rnh3WTZjVVFnS3VB?oc=5",
+     "source": "Nordkurier"
     },
     {
-     "title": "마이센 시민예산: 시민들의 아이디어를 위한 58,000유로",
-     "date": "2026-11-26",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSE9vNm1CU2ZoMU1jX0c5VlhLLUJaZjRQSF9VN2NSZW9WU1NFVS1OaldKUHQwQnM2VDQ5QlRKTFVOaHpJMEFvMVZxMmxPcmp1NjRGNEdHSzBtYllZQ3JwOXl6ckFnaGw0ZEFGalBHNEs3b3lwVWtuMW92MWROUzZlQmJ5OGFUVVJ6eXNnUTNfQzFZVHdzZ3d1bDV4QkFXUUdVQVhNVkVQc1Y?oc=5",
+     "title": "코스비히, 시민예산에 대한 게임 규칙을 정하고자 함",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWpGeEFET1ZxRHVKVGxZYVhPNnp1T3FhTWdFNzBwdzVrTXUxQmFuYi1pNkxVRkdFYm9ENEZ2aFpMdXo1V29RTzJOTG9TNjQ4V1hsLW11ekFWT1kzNjlPQ09JM0dsZG9SWWY1UlFiYXJvdjJ4VS1KLWV0NjF0VjU4YjV6NkJubzZrNG40MmNaOVI2cUVIY05TYWY0VkNvbExwQ2ZDcUpmYmVxSE0?oc=5",
      "source": "Die Sachsen News"
     },
     {
-     "title": "마이스너 시민예산이 다음 단계로 넘어갑니다 - 유의해야 할 사항",
-     "date": "2026-11-26",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWElBRE9kZVpHNTFGTW93Z1dORGZSeXNZU0lOVmFoVzNrdTBUZ1FiSTAyeDg1ck5tUTkycy1hcW9IVWl0TGFGUWFfU2xtbjZFN2R2clNDZWR1N1dUaVJTejVXb1U0RGZRRUdOQXVsN3RkTEN4Q2VoN0RnV25IZXg3SFY3WVE3Nm9pTTBWc0JISUxJVllJVGFOem1LbUloWjM0MVBxZVdpU3hwMkRLZ0FldE4wdVVmREx4R0c1OV9Pdl8wRlVKaFI0eS1NUDNSTUJ0ZTJiQUVUekFGMWFDUlctWTBMZWdKWk5uX0RKdTZR0gGKAkFVX3lxTE9oell5MmhTalJsU251b3B3MnFpVl9IeFNQSGltSFVaa1l4cklreEtJbGxUUWdScFJSdzdfVUk2V2dCemgzM3ozZXRhY0dKUUhuSUVkNTNtYzlkMnlZWnQ5RUtrRnF4UVhQckRBTnJTREpIU0NrNWFnanZZV3czS0dXQ1NNdEFyVkluWm5nNlR1Z0dlXzh4OU5ZYk12T3hyS2sycnZ6bHQtWjZfVGVPcDNlV09MM2h3ZE41bkVna08xTUg1Ql9LbE9LMDB3bU5CYjRnRndJVGRjbXZEYi1lQVdWWGhFUGR2UWRmbTh4aWc0dVhGUGppcmtqQm1id0tVdkQwSmdzLUFtUVV3?oc=5",
-     "source": "Sächsische Zeitung"
+     "title": "좋은 아이디어에 2,500유로 지원: 바우첸, 2027년 시민예산 편성 시작 – 지금 프로젝트 아이디어 제출하세요",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2lMOGhLeEVndUp4Z20yd2xTLWNLdjhBLUh1RWZnRmhNS0xReS00Z0d3d2ZFZkV6T2RjdnNkdmcxTWhVYm1sYmp3aWdXT3lSYUs2dWtPUkVFd2MydkE2Wm9HVGVhcjJPb2R0VEpMMHI4VGF3dllVQV9mSHAzYWprbGVHUmVYWG11Rk5OZnd2c1VqQmdLUjBZcmhkV01aQU5kWGsyYU1xbnJIUTNHdHdhM0oxZURuVDVGbGhQUzR4RGtGWmZJb2c?oc=5",
+     "source": "Die Sachsen News"
     }
    ],
-   "latest_signal_date": "2026-12-01"
+   "latest_signal_date": "2026-12-02"
   },
   {
    "id": "ita-school-pb",
@@ -1311,25 +1311,25 @@
    "cases": [],
    "related_news": [
     {
-     "title": "로마: 라지-카날레(M5s-CR), 폰테 메라비글리오사(Fonte Meravigliosa)의 주민참여예산 프로젝트가 재개됨",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOWhXMFFLOWtDcTM3RG5DTEZIZUNyS3pCb0NpWUtRVjhTWTY1T0Y1MkZHeUdpLU5YVjRMSGhicGlsdVZsYnJ5YUswbGpnNWNVMW1Ca0M5N1JwWGpfbzZnbjFmS0R5WTE2RUdFNnBVbHlIVkt1MHR5WkNMWHkwRmduV2VneVVKcGNlMkZ6VkJyN19rX25Fei1CbzRvUy1RRzJBUnVNbUp2VGNvQkgtMHV0c0s5MUxrLWc0eVBTeDE3MHZWNEhQaVB4NTZUMG5tU3NF?oc=5",
-     "source": "RomaDailyNews"
+     "title": "캄포바소, 2026년 참여예산: 제안서 제출 시작",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUJJVnp2Q2gyOXdsaHBnT09Yb2taMHFDMmdUU1lOTnF4R0Y0NUFYY3RfeFA3M2lWRHNGaDRkREg5NFJ3U0MzQTBVcktKdHhRVnVNOW1NbFJlNTFwd19lSjlyOVRwLWRXQXREa1ZnLV9GQXhRZXN6bzJvZkF5aUNEc084UEdmOHBjVy1oWWUzNDItSXVyM3pZYWZINW1Idkg3aHd1UEZ3blpMM2k4VERRX192bkNDal9CRHZ3?oc=5",
+     "source": "Quotidiano del Molise"
     },
     {
-     "title": "라테차(Laterza)는 참여예산을 다시 시작합니다: “우리는 이 명령에서도 이를 제안했습니다”(비디오)",
-     "date": "2026-11-28",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbGhOM3dKUnNybXdOZmJVQlA0UlIwSUx1Ymw5UXZ3VkhDN0szRHhYWVQ0ZVp3d1FBOENxajhPd1VZRTVpYTV6ZHMzaVFSVFg3NVNJY0xEODBVSUJEbFdlRWFmanp6WUxja2Jkb0JWYk52R0FibmgyTFpIRzZuN3dGMTBxVVVIeEdLd1pCNndqdkZubGthRWo4cHVMdVRac044dlFzNU12RUFXYUtjckFpVEJ6TldacmV6UEo2UnNLODZqMHNoS05pS3h0Y0p4T0t6WU9v?oc=5",
-     "source": "Trieste Cafe"
+     "title": "참여예산, 12월 3일 목요일부터 아이디어를 제출할 수 있다",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0FFN2lWVC1faEotbEpsU0xOTHVvenNhemNqQ2U4OTdWeFB3NnVTTC1vU2N2T24wdmtvZzlkUFRURVYyNTdza1ZDSmJDdFBrelpxQlJMMnFnZjRoS0U3UWVoSDYzWkw3bmJlUlBLWHphQWctNkpDb1NzdkNFUjJ4MS15OGpLMFAxVzdCcWlmSHpXZHVpRHZaV2RveGQ2UUE2TWx5a3Fxa0tnZ3dhYXFoMzhfdFhJT0J2VG1rYVAzZ3lLQQ?oc=5",
+     "source": "Comune di Rignano sull'Arno"
     },
     {
-     "title": "Canicattini, 참여예산, 우승 프로젝트를 위해 10,000유로로 진행 중",
-     "date": "2026-11-24",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkI0VjNqenlCci1lVm1UeVZBY0o2dlMzLTIxMklsM1FHZWl4SjJOcElhUGxfZldOSXZXNG1FajVmS2tiZG1KclRuNjkxTFlXNFlEeU9SQU14NU45N1lZLXAyUlktemRKLWxWOFN4YWp1VTNkMW5WT2hTYTYyNFpXN3IwU2hYOWFwYmZ5Mmw5eDIwV2RWaGs4ZFlnYWUxaWhGUzgwaHo1THpZQ2ZkbmxZNjBBRlJ5ODdsZ2lEMHd4MA?oc=5",
-     "source": "Siracusa Press"
+     "title": "참여예산, '색채의 마을' 프로젝트 현장 시작",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWURHOUp2NW8wamk1dG1waU11emQ2UmdVOXNRS2xlR3FlV1p0N2dRUlRGR1VXY2ZnNGFMQzdmclZQNG5PSFNJaGtrTGtsOUx4MXlhLUlfTWhoTXkzaFVLQzJrZllkYl96N0hrLURiOEkwMlNxR2dJVWtwVWtfMmpyYkpyMnRuYjRQUGd1bGF6OUNyQUczRE5mLVN4MkZCNndQWmc?oc=5",
+     "source": "Fondazione IU Rusconi Ghigi"
     }
    ],
-   "latest_signal_date": "2026-11-30"
+   "latest_signal_date": "2026-12-02"
   },
   {
    "id": "ltu-school-pb",
@@ -1361,6 +1361,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "참여예산: 학생들의 아이디어가 마리얌폴레 학교의 일상을 변화시킨다",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTngtcFR0azVPLUtFTGRoQ0Qtd0U1d2hTRHpVQ3lsQ1pXWDdxVzJzdE5pNGN2eGN4U2RFRDlBcU45RVI1MkVyQ21HdkhUZGE4RGFFWlVGZVJjSEV4UUFraFMwQWxSNncxZWtxSlVqeVdjUUtDQnVCOXVOMlpJZDlwZDNtdzdZRVdTOEozRElkRmlvSnp1NUNwby1jeVZRNG5BdDFVLWd3?oc=5",
+     "source": "Infoerdve.lt"
+    },
+    {
      "title": "참여예산: 알리투스, 최초였지만, 오늘날에는 더 많은 주민들이 지역에 참여 중",
      "date": "2026-11-25",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVG9TNnVyaHpxVlNkV0wwZ1hrekpRUDAxVGNWb3lUdUM3b1hlemxsd25id19SRFFLZV83eGcxZU45dHZWMEFtMFRLeTV0dUR1SGlYS2tlYWVwZzdlTzJvUDJ3akJjTlJmcU00eTZfM3dWMEdRUElIS3R5eGNLNnh2RFI5UjcxZGs1LVB6MGM4U05LbU04ekt2a1lScDk0S0MtZWlzQmVZSlI0ZkQ1UkZGZjZ1RQ?oc=5",
@@ -1371,15 +1377,9 @@
      "date": "2026-11-24",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzVZMGtiZDdSa25vdkRmTnJXVEFRTURWQjR1aDRFVVg1b25EOUxiYlZXRHh5dDVlcW05TWpDUkZyY0xfUjkzeHY0XzJiUHdEUEpJckw3bjZrd1FNUV9CVGFfWWJ2X2ZLanBBNFVXOVFOeVhZMXgtT1RKWXBrZlRXc0FrYkVFU01ad0E2cGZMNXNHZ0syb1U2Z0huTmMwOWExSHBUSHBQWE14a2p5OFZV?oc=5",
      "source": "Vakarų ekspresas"
-    },
-    {
-     "title": "국제투명성기구(Transparency International): 리투아니아에서 참여예산제도, 점점 더 대중화 중",
-     "date": "2026-11-24",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHhXdWF4dEplOUdCMWYzQWMydE1icVdlT25CSGQ0aW0wandKTmNQcGwwczcxNFRfN0EzY0xXTUlHLXViTVBCRHdaOC1iRG9saktqX0RKU1ZPcWhKTHZNcEtCSWJGQkNrbUlJWWhkWkxOMUg3dHVPakYyZ2VXZFk3S2N3b3dSSHVkS0R5Z0RZWnB4aHUyc3lWcEZQbmJYT2NNaUpIem9QSlN1ZkZTZTM2aXRYZ01TZXYwOTVCdkJ1bGI2TV9tMENRRGRyUQ?oc=5",
-     "source": "LRT"
     }
    ],
-   "latest_signal_date": "2026-11-25"
+   "latest_signal_date": "2026-12-02"
   },
   {
    "id": "gbr-lancaster-pots",
