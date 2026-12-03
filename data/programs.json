@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T16:49:39.435148+00:00",
+ "updated_at": "2026-12-03T21:00:33.474714+00:00",
  "count": 39,
  "items": [
   {
@@ -37,25 +37,25 @@
    "cases": [],
    "related_news": [
     {
-     "title": "고작 ‘119억’ 반영했던 국민참여예산 확대…청년 목소리 대폭 담는다",
-     "date": "2026-10-26",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81SGlVbnMyc0VLck91NGo5NTVlenJPYVNDY3puU2dYU01hTGpWS2h6MGJvVkRpVS1lX29oZVlRYllwSEN1WUlYVGtmaWlmR3FPczc3SUd5RXlIRUZHU3hWVTNRSzBaV0I2SjNQOGtjdDg2WEk?oc=5",
-     "source": "마켓인"
+     "title": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q0lrLUVkbGMyME9nTk1JRXY1b3I5OE9kUWFhNS1CYVNnZmtpeGdRUl9GaVd1bVQ4LUV2UmZrYlpnX3oyQkhoNy1WY0ZXYV9jMGZOTXhUOG9oR2UwU00wYy1XVTZVSDlJeVUwVUZ1Qks?oc=5",
+     "source": "Dosya Haber"
     },
     {
-     "title": "고작 ‘119억’ 반영했던 국민참여예산 확대…청년 목소리 대폭 담는다",
-     "date": "2026-10-26",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFZUc3VfbUF4WGlrUVJtUUl4S3JURUFaM2EtT1k1NGtrWVg3TFRGdXBuLWdvMWpzTHVyRW5KemJfSThQaHdlbDFwblpyNEQwUnVWT1hJREpSMFcyTGFOQmk2MTUtQkZueHcxa0djNUpqXzd5dEl0SHhlamJsNXFjTQ?oc=5",
-     "source": "이데일리"
+     "title": "울산항만공사, 내년 국민참여예산 'AI 민원응대' 등 3건 선정",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNFZUY0ZOeE01WnduV0JOVkRvS01fMENFTHZkcGl6VEdQaUFWcFIyelQ5aXRHTG43TWRQZzBGdmRDTWZoZEVqRzNNSm1HWWV4RHc?oc=5",
+     "source": "매일경제 마켓"
     },
     {
-     "title": "137억→3010억…기지개 켜는 국민참여예산",
-     "date": "2026-09-08",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NVlzMEd1Z0pOS0p6V3B5NUhIREhYeHIzY0plNUdoVUFSRC12cERrUE5vOWFwTVNJSU5MVkF3dVYzMmNhZ1BtNjNTV0VuTkwyZWIxSl9lcDFFUQ?oc=5",
-     "source": "한국경제"
+     "title": "울산항만공사, 국민참여예산 제안 43건 접수…3건 선정",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11Sng1Q0R5clJxZUkwYTBBam5ucFpTRk9oQW4weEhLUUR0bWh1LUwtdmxPc0VoVzF5WExUamFPV2VOVFZNdExfYU90TXJVSWpWbmN3Tk54N1FBWDI4OXNtZ0VSN3pVWUtNMzVwS0hR?oc=5",
+     "source": "국제뉴스"
     }
    ],
-   "latest_signal_date": "2026-10-26"
+   "latest_signal_date": "2026-12-03"
   },
   {
    "id": "kor-seoul-pb",
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-02T16:49:39.435148+00:00",
+    "checked_at": "2026-12-03T21:00:33.474714+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-02T16:49:39.435148+00:00",
+    "checked_at": "2026-12-03T21:00:33.474714+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -738,6 +738,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "Sedeco는 CDMX 시장에 대한 참여예산 규칙을 ​​수정한다",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRElVQU9IMF9uam1VUmJRZkMtbGNCc25yX3dBNWM1TWQtV2lvRS1DN2RYekIwVmNiZHU5alJpUHVJYXJ1Z3MyTEJ0R2lCM0ZMLXdJOF9kSmRJSEx0NElEZWJMaGxPVWQ5aG1YOV9PUDlZLXBsaXJHVDNBalZMZXkxa2QzRHd2LXBjUHMtTFlGSG55X3U0dU9tWHdDYU5feVcwRUdxVF9Uemw2NUVwckZNYkZBa3NPdWZrUTM1NmxhVkozb28tb1B6Szg4ZkhQZjljOTF1WndZU1Y2Y0NFblQ1QjRMTGd5ZlBxTl9GVWNaZFZ4Yzh2dVpOZjA4ZmVyODTSAZMCQVVfeXFMTVQwXzc2LXVrOHlzZzZYVzFIMzFrb1hzSmlFb2J6aWlFQXRWLUM0bUVpNVpMYXJoT3dEYUg5RVY2X203bW9lYnE2ZjkxT3F3bHp4bzhEWVlySnQwd1RFbDVVVjN5d3A0N2wyNmN2aWtCcHhjYmJYTVQtRWl0MV92V1dMelJTM0ZDNXI5blQ0WjVfSGdRY2NtdlBmNVNiUzJNNmxKS0NSaDNhSm1QVkI1Q185T2tFbEZpVldQR3VwX2Q3THptRFhoOWFJWUNGY1YwTGhSZEtwZ1ZMSjNOWUpERExwdnllak9mMVFUanF0OWZZalkzZ3hCcVFOT0tEVUdvU0pzMXhZMjk5VlV3X19wVFd5LU0?oc=5",
+     "source": "El Universal"
+    },
+    {
      "title": "IECM, 2025년 주민참여예산제도 설문조사 통계 분석 발표",
      "date": "2026-11-21",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0xNQzUtOXRsTjUtTlNHelZvcElLZ1pMQjZwc1JYUFBFMDk2LXJ4WkpiWFViX3dGa0pEWE9HSTZVRHRhZ0RsZ21zZ09VU0F6a0V6QU5LYmR1NTNQeGxqR1kyZlhVN1pibXV5b3dybE9YSXdfejJoaXh1WlFBemdTamtORmZVdm9aS3pPeWhTd0llZHB1ZnVNb1NrQVozRHdQSW9lRENZWVJFOGRuMGRoeENUMA?oc=5",
@@ -748,15 +754,9 @@
      "date": "2026-11-19",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmJBNXhKMFhQS1JfbGhXWnhmdDVLa1E5Z1JRLThYLVBVZWxzOFIyY25naHZyUVhRWkJnQXpNZzEwc1dlTXNEWE5JcDhjQ3BvMV9pXzdpaDB5a3l1cGhhdWNuRldsdW1MdW5TMTdJZDFqLVFSZjdGdXpROHFLeWUtb0Vrd3IxbTJuRWx4LTE4VS1pZUVHT3pTWUllekNkZzRzRWhsYlVaWjZfM2ZVVTdv?oc=5",
      "source": "Revista Zócalo"
-    },
-    {
-     "title": "IECM, 2025년 국민참여예산협의회 시민참여 분석 발표",
-     "date": "2026-11-19",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZzZuQklXYmdVUF9XY1VTOVdTNjZYcmtidVc4QVNqMG1kWDBGaFJ5TjhLaXVTS3Q3Tkx5ZmQxYmI2Zmx2TjA0Rk1DNE45WWgzb0JJeVotSHFJMW1rTUNhbjlsQWh0aERud3huN2t2S2lTRUFnTHZtQl9lVlZLMGx3RVdJNVRUcDdlOWN0b1JyVDdhamxoU2pZM012dk83cXF5UC1IY21wUkljWnJlMXhxMXN1Y3kyMl9ONUEtTGFCMmNQQzhkblBLdVg0Q21sOWdoRzV5c1puRXZ5cHNjcENRVw?oc=5",
-     "source": "La Crónica de Hoy"
     }
    ],
-   "latest_signal_date": "2026-11-21"
+   "latest_signal_date": "2026-12-03"
   },
   {
    "id": "per-san-borja-2026",
@@ -1260,6 +1260,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "포츠담 시민예산: 10,000명 이상이 참여",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
+     "source": "Radio Potsdam"
+    },
+    {
      "title": "신규 프로젝트를 위한 30,000유로: 귀스트로, 시민예산을 위한 아이디어 공모",
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYldSUmhVMk1SYjZXdUtLVFNvTHlmYzJwa1hlaTEzV0R0SExPbTZ0X0NDaGxHZ0d6SDB3cTdsS0lmSDJ2elZJQnVCVlo5eUJtcVFfREpOSFlYMzd6dVJQR0swdHNhMzVHZUJremM2OG9Od0tHb1lLWTNveE9qRUMyendpU2xDUnd5V2hYdHJUdE9XaU56SEtmeDRtQUcwS1ZqLTJZQlpjU2Q4RUpYazU0TU5FcFJOTEhicFdISkFjWWlZNmk4ODYwcFZxUEFpWm16dDl5N1F2Rnh3WTZjVVFnS3VB?oc=5",
@@ -1270,15 +1276,9 @@
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWpGeEFET1ZxRHVKVGxZYVhPNnp1T3FhTWdFNzBwdzVrTXUxQmFuYi1pNkxVRkdFYm9ENEZ2aFpMdXo1V29RTzJOTG9TNjQ4V1hsLW11ekFWT1kzNjlPQ09JM0dsZG9SWWY1UlFiYXJvdjJ4VS1KLWV0NjF0VjU4YjV6NkJubzZrNG40MmNaOVI2cUVIY05TYWY0VkNvbExwQ2ZDcUpmYmVxSE0?oc=5",
      "source": "Die Sachsen News"
-    },
-    {
-     "title": "좋은 아이디어에 2,500유로 지원: 바우첸, 2027년 시민예산 편성 시작 – 지금 프로젝트 아이디어 제출하세요",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2lMOGhLeEVndUp4Z20yd2xTLWNLdjhBLUh1RWZnRmhNS0xReS00Z0d3d2ZFZkV6T2RjdnNkdmcxTWhVYm1sYmp3aWdXT3lSYUs2dWtPUkVFd2MydkE2Wm9HVGVhcjJPb2R0VEpMMHI4VGF3dllVQV9mSHAzYWprbGVHUmVYWG11Rk5OZnd2c1VqQmdLUjBZcmhkV01aQU5kWGsyYU1xbnJIUTNHdHdhM0oxZURuVDVGbGhQUzR4RGtGWmZJb2c?oc=5",
-     "source": "Die Sachsen News"
     }
    ],
-   "latest_signal_date": "2026-12-02"
+   "latest_signal_date": "2026-12-03"
   },
   {
    "id": "ita-school-pb",
@@ -1311,6 +1311,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXhycFE4YjRBZGxWUE5sTWpDUVQ4ZXpzdjd0cUZ6U3BRUzVNLXE1VFZkR0R0OXpBV2N5cTNaRXhZT19RQ3ZRMGU2TktPTnhSblJpS1RLUW1iMGxIYTN1M3pRUzRVN3EtLXRIVGFSeHJsYlJuU3ZKVjFKVHZUM1dmdF9ZWV9hak91RWRadFNhdDdYQ3J1eTRnVEdQaVB5S0lSeFJWcDE5OG1yT2JBSTRFaUl3?oc=5",
+     "source": "Valdarno Oggi"
+    },
+    {
      "title": "캄포바소, 2026년 참여예산: 제안서 제출 시작",
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUJJVnp2Q2gyOXdsaHBnT09Yb2taMHFDMmdUU1lOTnF4R0Y0NUFYY3RfeFA3M2lWRHNGaDRkREg5NFJ3U0MzQTBVcktKdHhRVnVNOW1NbFJlNTFwd19lSjlyOVRwLWRXQXREa1ZnLV9GQXhRZXN6bzJvZkF5aUNEc084UEdmOHBjVy1oWWUzNDItSXVyM3pZYWZINW1Idkg3aHd1UEZ3blpMM2k4VERRX192bkNDal9CRHZ3?oc=5",
@@ -1321,12 +1327,6 @@
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0FFN2lWVC1faEotbEpsU0xOTHVvenNhemNqQ2U4OTdWeFB3NnVTTC1vU2N2T24wdmtvZzlkUFRURVYyNTdza1ZDSmJDdFBrelpxQlJMMnFnZjRoS0U3UWVoSDYzWkw3bmJlUlBLWHphQWctNkpDb1NzdkNFUjJ4MS15OGpLMFAxVzdCcWlmSHpXZHVpRHZaV2RveGQ2UUE2TWx5a3Fxa0tnZ3dhYXFoMzhfdFhJT0J2VG1rYVAzZ3lLQQ?oc=5",
      "source": "Comune di Rignano sull'Arno"
-    },
-    {
-     "title": "참여예산, '색채의 마을' 프로젝트 현장 시작",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWURHOUp2NW8wamk1dG1waU11emQ2UmdVOXNRS2xlR3FlV1p0N2dRUlRGR1VXY2ZnNGFMQzdmclZQNG5PSFNJaGtrTGtsOUx4MXlhLUlfTWhoTXkzaFVLQzJrZllkYl96N0hrLURiOEkwMlNxR2dJVWtwVWtfMmpyYkpyMnRuYjRQUGd1bGF6OUNyQUczRE5mLVN4MkZCNndQWmc?oc=5",
-     "source": "Fondazione IU Rusconi Ghigi"
     }
    ],
    "latest_signal_date": "2026-12-02"
@@ -1367,16 +1367,16 @@
      "source": "Infoerdve.lt"
     },
     {
+     "title": "참여예산: 학생들의 아이디어가 학교의 일상을 변화시킨다",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjhsNmxQWHNZMmxFSTR3N1BQbEZrRWlMZGU5VDFTVjRvUkhiZ3A3MUVqWE9LZmJKVENwbjRKNnA1VHdwWXdvMVNzUUhPM0dtRlFkMDZldC16Tnh2YmxZMmg5bEhrRzNuRFYwcGhyMTRueWdFMXM2NVFZcU9ULUJPaFBmRS1MSmJBeXRuZFV6VmlLcjctWEVOQy1TajcwWVlPS0k5Qkx2aXVKOGc2cTJTS05Xaw?oc=5",
+     "source": "Marijampolės savivaldybė"
+    },
+    {
      "title": "참여예산: 알리투스, 최초였지만, 오늘날에는 더 많은 주민들이 지역에 참여 중",
      "date": "2026-11-25",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVG9TNnVyaHpxVlNkV0wwZ1hrekpRUDAxVGNWb3lUdUM3b1hlemxsd25id19SRFFLZV83eGcxZU45dHZWMEFtMFRLeTV0dUR1SGlYS2tlYWVwZzdlTzJvUDJ3akJjTlJmcU00eTZfM3dWMEdRUElIS3R5eGNLNnh2RFI5UjcxZGs1LVB6MGM4U05LbU04ekt2a1lScDk0S0MtZWlzQmVZSlI0ZkQ1UkZGZjZ1RQ?oc=5",
      "source": "fm99.lt"
-    },
-    {
-     "title": "주민들의 아이디어를 위한 수백만 유로: 참여예산 제도가 확산되고 있지만 그 혜택은 아직 측정되지 않았다",
-     "date": "2026-11-24",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzVZMGtiZDdSa25vdkRmTnJXVEFRTURWQjR1aDRFVVg1b25EOUxiYlZXRHh5dDVlcW05TWpDUkZyY0xfUjkzeHY0XzJiUHdEUEpJckw3bjZrd1FNUV9CVGFfWWJ2X2ZLanBBNFVXOVFOeVhZMXgtT1RKWXBrZlRXc0FrYkVFU01ad0E2cGZMNXNHZ0syb1U2Z0huTmMwOWExSHBUSHBQWE14a2p5OFZV?oc=5",
-     "source": "Vakarų ekspresas"
     }
    ],
    "latest_signal_date": "2026-12-02"
@@ -1695,7 +1695,7 @@
      "source": "AD.nl"
     },
     {
-     "title": "Burgerbegroting Maastricht: alleen nog stemronde voor verenigingsleven nodig",
+     "title": "마스트리흐트 시민예산: 이제 단체 활동에 대한 투표만 남음",
      "date": "2025-12-03",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa3VUNi1rVWttMFlNZ0hteHZfRVNYQzZOR3FfQ0FROHJZMkEyamUySmNPLTVlRFNVd2xaSGZHZDFaLTNhMlVZT1VmSkpVazFxSlppeFRWTEhzT2dpcU1aWnA3VzFiNEJZMjBfSkhhcU02S0tabjFkZ25jbmY4VzVGR2xEZzBueEgxOTlxN3h6SEFVNjRkZkJFX1l0cF9TY2VDSk5Oa1prN3VTcmZVSk55MjdlN1N3YUhjSmJYS1FvcF9ON1NRaGx0X1N6REw?oc=5",
      "source": "De Limburger"

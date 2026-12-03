@@ -1,5 +1,135 @@
 [
  {
+  "key": "news:BEL:7a7bbdf6a22a96",
+  "date": "2026-12-03",
+  "iso3": "BEL",
+  "type": "뉴스 신호",
+  "label": "벨기에",
+  "text": "삼브르빌 참여예산에 선정된 5개 프로젝트, 젊은 비영리단체에 대한 질문 많아",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY3kwODk5LXYtZTluTXgxVWN6SlIxaHE4d0RGNUhuRFlHTjlMb0p2ZVhqZ2VHX016QmZzQk9kZ2hrRk9Sc3V0VGszWkJuYUVfRGIyTUZZT05CNDRmbnRCR0NuX1ZkWlU2YWY5NUdFRE9sVHRRWXBpTk1Jc2VlcHJNY1lEcFYySEk0enhDcG5OakFzczNMekdOUi1lV3VOR0JVdW1Sb09xcnNhSlpqVHVfZFBkR0ZqazNPellMWVBoTy1wU1h5anlTeg?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:FRA:81492457a21cc2",
+  "date": "2026-12-03",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "우리는 아미앵 참여예산의 승자를 알고 있다",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3JwcjhGWk1PRFEtSTcwR01JLUhvOHg5YzZKZzc4d0ZUWWktTEdkbVNxXzQtOFRCSktGZTh2NlZhWDJEZTZIcGExSkRZZDhrVkNVdzJURWNKUG9BV2hQWl9jQTFvUTRrYThadlhhOU5oTWttMDhHNnl5NDZrcUItNFVacVNYMW5M?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:DEU:f80436ce86af04",
+  "date": "2026-12-03",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "포츠담 시민예산: 10,000명 이상이 참여",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:POL:08e82321cc933d",
+  "date": "2026-12-03",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "경찰시민예산 - 12월 4일까지만 투표하세요",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3dUeWpxa2sxTVlWeGFlekVRN05IbHVpMHc0V1NCd1pPQjdBZzZkZUxSemluMjlyeGIyeHl4U2RsbTd4TW5LZkw3RzZ0TkwyTGNOemVscHk1RFcyWldFN3lMMG5LazRqUkRROU51LTFhb0YyM0hVekVhYnlSaGhjc2VyN1hxelpWSWFLdHhSdE5UUERJTmRGZXBnZU9aQkNKYy1MOGpyVQ?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:PRT:a453ad683f99cc",
+  "date": "2026-12-03",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "시에서 주민참여예산에 선정된 3개 사업을 발표",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQl9ZaW9uc0gwMWlBUnpPSThWeWNyUHpsb240amE1al9OeTU5RUkyTmRaM3JTOGNQMG9BcHpETjdpNENQTzk5VnBkazQ0VUFWWXhic1ljUHh4UXI5TERVSFNmb0FQemVJN0ZkakpmdFdPRU9mZEhpcGc2QUg4ZTYwT0RJejFkV1RDcGhzLUxiRUZtc2d4NXVnRHd1NGxCMzhOUF9uU1gtRXZDYXRBYV90WW12UEZnc05Za2t4a3Y1UWVCa0Yy?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:ESP:1de620df7610d3",
+  "date": "2026-12-03",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "미겔투라, 키호테 공원에 장애인용 그네 설치하고 주민참여예산 내 10가지 신규 사업 발표",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObUQ3dnU5dGZhTnpsRjZzX1BsSFhVTEw5R3hOVGU4N3E0VTZKU3JrbF9RQ3B2VEQ4Q1VlS2NiZmtnODl2RWVMa2Z6UUJmbmp4bWRBY01KaWdpaHM0dV8tbDItdVcxS0FBS0ZlUmdMcmIyOWNjYkxNM054TWpsVks5NmZDSVVRUzhrRmh0RVA0eGxfa1o2NkdfQUgybFA5TTFIYmE4a1NRQ2N6UjFNWE4tMGxfLXNrOTVkeVdJeEtIeVRDWW9QcnRsdU9ieV9yNURhN0VwQTFVaURUY0hLUEI0dVZQbnBRc01WUkhtUUlETXp2VmJwclpxWmJvOXoxOG1h?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:CAN:15cfcc5d724153",
+  "date": "2026-12-03",
+  "iso3": "CAN",
+  "type": "뉴스 신호",
+  "label": "캐나다",
+  "text": "카리냥 2027년 주민참여예산 사업 선정 결과 발표",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHVSLWRXTUlRNDliemtkRXV6UDducVA3UkRCdWpldEVVYmZ6TTFBS1g2LWU5Vi1id1V0bXFCWXBmUEs2OGdtQ0FQaXJvY3dsUzBXYlM1MHYtZ1NpZlAxc09Rd2diajRrZTRDcUtHVnhsWDRTSFN1QmZXNkpVMm1nX04yRXdnNGVTdjIzYTVYenQzVk5zMjRRSnlDeDIzY2FYSGF6ZFdnaEZHUW15RnRPTnB6Z2s2dXZnME1rNWNaQlljOWMxWEE?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:MEX:e7afded152ec01",
+  "date": "2026-12-03",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "투표 센터를 찾아 이번 주 일요일에 참여예산을 결정하세요!: Toño Ochoa",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3N1eWRsNFdKS2pNS0FPWFFzRnlaZUNsOTJoRHYxNmY1X1BDMmd1V2ZBRVRrME1MRGNJWnFiVVd6dUprVUxvR2g3RGVwdHZEVFZQVVFBNWJ1VzVsaXo5QVNmYXd4OGhsdVpxVE9aaFlTS2ZRQTBCYTVPT1daX0h4eExHREpNLWplVG01YdIBjAFBVV95cUxOVTNGXzZCQVV6SXBJLVEyajZWdFFUZ1NlQzU1bG1LTl8tTTI3MmtuTDMwV2paUlFldnBMNkxJeldUOXJ5aXA3ckZWRkRJc3pKckR3MnppRm16ZXNxWTR3VTgxemRzd0c0V3dtUTQyeEhOMEpkcDVwTUoxQWE2SEZpOWdOY1J4cE5YbXVDcA?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:KOR:7cc7e6c49ee19e",
+  "date": "2026-12-03",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q0lrLUVkbGMyME9nTk1JRXY1b3I5OE9kUWFhNS1CYVNnZmtpeGdRUl9GaVd1bVQ4LUV2UmZrYlpnX3oyQkhoNy1WY0ZXYV9jMGZOTXhUOG9oR2UwU00wYy1XVTZVSDlJeVUwVUZ1Qks?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:ITA:fb760554fc301d",
+  "date": "2026-12-03",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXhycFE4YjRBZGxWUE5sTWpDUVQ4ZXpzdjd0cUZ6U3BRUzVNLXE1VFZkR0R0OXpBV2N5cTNaRXhZT19RQ3ZRMGU2TktPTnhSblJpS1RLUW1iMGxIYTN1M3pRUzRVN3EtLXRIVGFSeHJsYlJuU3ZKVjFKVHZUM1dmdF9ZWV9hak91RWRadFNhdDdYQ3J1eTRnVEdQaVB5S0lSeFJWcDE5OG1yT2JBSTRFaUl3?oc=5",
+  "observed_at": "2026-12-02"
+ },
+ {
+  "key": "news:ARG:bddf5e8c18083b",
+  "date": "2026-12-03",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "12월 7일, 주민참여예산제 사업 신청 마감",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtdlZKc1h4Q0l1XzNHVDNrYm05aEpPS0JFNVVYS01iSTc5aVJxTE5yb0o2SjZ5a0xST2lDSnhOT2tYZUNRM3ZGMFhR?oc=5",
+  "observed_at": "2026-12-01"
+ },
+ {
+  "key": "news:UKR:2bb9b5d5cf5ffb",
+  "date": "2026-12-03",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "두보비아지우스카 공동체에서 공동체예산의 승자 결정. 쿠릴리우카 마을에 추모의 거리, 조성될 예정",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVEJSenZqb3RvSWFJSUpHWDNrM2JKQ2RSdS1ia2NyMEFvcVFPNDBnZG4yZHd5OS1fT1JFamFqN0ZpSTc1N1RIUzRWUTJ3R08wdXRkR0VGU09GYUE?oc=5",
+  "observed_at": "2026-11-30"
+ },
+ {
+  "key": "paper:doi:10.48550/arxiv.2611.39111",
+  "date": "2026-12-03",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "arXiv",
+  "text": "참여예산제에서 다리 놓기",
+  "url": "https://doi.org/10.48550/arxiv.2611.39111",
+  "observed_at": "2026-11-28"
+ },
+ {
   "key": "news:CZE:81c58f28fb11c4",
   "date": "2026-12-02",
   "iso3": "CZE",

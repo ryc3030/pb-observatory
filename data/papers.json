@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T16:49:39.435148+00:00",
- "count": 247,
+ "updated_at": "2026-12-03T21:00:33.474714+00:00",
+ "count": 248,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -33,21 +33,25 @@
    "id": "doi:10.1111/pbaf.70050",
    "title": "Designing Participatory Budgeting Beyond the Mandate: Political, Fiscal, and Structural Correlates of Three Design Dimensions in Korean Local Governments",
    "authors": [
-    "Dongwan Lim",
+    "임동완",
     "Jiwoo Hyun",
     "Hyungjo Hur"
    ],
-   "venue": "Public Budgeting &amp; Finance",
+   "venue": "Public Budgeting &amp Finance",
    "published_at": "2026-11-30",
    "doi": "10.1111/pbaf.70050",
    "url": "https://doi.org/10.1111/pbaf.70050",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "en",
    "cited_by": 0,
-   "abstract_snippet": "Abstract The literature on participatory budgeting (PB) generally treats it as a discrete practice that a jurisdiction either employs or does not. This paper decomposes PB into three dimensions: the scope of citizen inclusion, procedural density, and the share of the budget allocated through PB. Using 2021 data from 208 Korean municipalities, we find weak correlations among the three dimensions, implying that dummy‐v",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "abstract_snippet": "The literature on participatory budgeting (PB) generally treats it as a discrete practice that a jurisdiction either employs or does not. This paper decomposes PB into three dimensions: the scope of citizen inclusion, procedural density, and the share of the budget allocated through PB. Using 2021 data from 208 Korean municipalities, we find weak correlations among the three dimensions, implying that dummy‐variable r",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Electoral Systems and Political Participation",
+    "Political Theory and Democracy"
+   ],
    "first_seen": "2026-12-01",
    "title_ko": "임기를 넘어선 주민참여예산제 설계: 한국 지방자치단체의 세 가지 설계 차원의 정치적, 재정적, 구조적 상관관계",
    "_tr_tried": true,
@@ -107,6 +111,35 @@
    "title_ko": "선호도 분해를 통한 주민참여예산제 사업 선정: 위험 감수성 및 기준 상호작용 통합",
    "_tr_tried": true,
    "title_ko_mt": "선호도 분해를 통한 주민참여예산제 사업 선정: 위험 감수성 및 기준 상호작용 통합"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2611.39111",
+   "title": "Bridging in Participatory Budgeting",
+   "authors": [
+    "Tzeh Yuan Neoh",
+    "Jay Chooi",
+    "Anagha Satish",
+    "Alec Laprevotte"
+   ],
+   "venue": "arXiv",
+   "published_at": "2026-11-28",
+   "doi": "10.48550/arxiv.2611.39111",
+   "url": "https://doi.org/10.48550/arxiv.2611.39111",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory budgeting funds projects of different costs from a shared budget. We study two objectives for approval ballots. PAIRS counts voter pairs who approve a common funded project, and CONS also counts pairs linked by chains of shared approvals. Both objectives admit polynomial-time algorithms on voter-candidate interval profiles. Given $d$ projects whose deletion yields such a profile, PAIRS is fixed-paramete",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Electoral Systems and Political Participation",
+    "Internet Traffic Analysis and Secure E-voting"
+   ],
+   "first_seen": "2026-12-03",
+   "title_ko": "참여예산제에서 다리 놓기",
+   "_tr_tried": true,
+   "title_ko_mt": "참여예산제에서 다리 놓기"
   },
   {
    "id": "doi:10.48550/arxiv.2611.36520",
@@ -430,7 +463,7 @@
   },
   {
    "id": "doi:10.34135/cejpp.380",
-   "title": "Participatory Budgeting Research: A Systematic Literature Review of Determinants, Impacts, and Future Research Directions.",
+   "title": "Participatory Budgeting Implementation: A Systematic Literature Review of Determinants, Impacts, and Future Research Directions.",
    "authors": [
     "Dheni Indra Kusuma",
     "Baldric Siregar",
@@ -927,9 +960,10 @@
   },
   {
    "id": "doi:10.3280/asur2026-146005",
-   "title": "La cura in movimento. Pratiche familiari e mobilità di cura a Sassoleone",
+   "title": "Partecipazione, decentramento e federalismo: uno sguardo comparato sul bilancio partecipativo in tre comuni italiani",
    "authors": [
-    "Francesca Acetino"
+    "Mattia Bottino",
+    "Martina Trettel"
    ],
    "venue": "ARCHIVIO DI STUDI URBANI E REGIONALI",
    "published_at": "2026-11-01",
@@ -942,9 +976,9 @@
    "source": "OpenAlex",
    "type": "article",
    "concepts": [
+    "Local Government Finance and Decentralization",
     "Local Governance and Planning",
-    "Social Sciences and Policies",
-    "Intergenerational Family Dynamics and Caregiving"
+    "Political Systems and Governance"
    ],
    "first_seen": "2026-11-29",
    "title_ko": "이동 중에도 건강을 유지하세요. Sassoleone의 가족 관행 및 의료 이동성",
@@ -4753,7 +4787,7 @@
    "url": "https://doi.org/10.21511/pmf.14(4).2025.06",
    "open_access": null,
    "lang": null,
-   "cited_by": 8,
+   "cited_by": 9,
    "abstract_snippet": "Type of the article: Research Article AbstractThe Russian invasion of Ukraine has reshaped the functioning of local budgets, creating fiscal challenges for municipalities while simultaneously testing the resilience of the decentralization reform launched in the pre-war period. This study examines the dynamics of local public finance in Ukraine during wartime (2022–2024), focusing on revenue fluctuations, expenditure ",
    "source": "Crossref",
    "type": "journal-article",
@@ -5854,7 +5888,7 @@
    "url": "https://doi.org/10.1016/j.econlet.2025.112472",
    "open_access": null,
    "lang": null,
-   "cited_by": 1,
+   "cited_by": 2,
    "abstract_snippet": "",
    "source": "Crossref",
    "type": "journal-article",
