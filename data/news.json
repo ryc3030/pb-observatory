@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T16:49:39.435148+00:00",
- "count": 1500,
+ "updated_at": "2026-12-03T03:09:16.756480+00:00",
+ "count": 1501,
  "items": [
   {
    "id": "9cf5ea3ee8be90",
@@ -7077,6 +7077,27 @@
    "title_ko_mt": "2027년 주민참여예산 사업 선정 결과",
    "story": "1ea96ac77dc8c3",
    "story_n": 1
+  },
+  {
+   "id": "652a735dd6e28f",
+   "title": "Vaudreuil - Dorion puts $65 , 000 in resident hands through participatory budget",
+   "title_ko": "Vaudreuil - Dorion은 참여예산을 통해 주민에게 65,000달러를 제공",
+   "lang": "en",
+   "source": "thesuburban.com",
+   "url": "https://www.thesuburban.com/news/west_island_news/vaudreuil-dorion-puts-65-000-in-residents-hands-through-participatory-budget/article_a741c706-afa5-49dd-9284-62f639051881.html",
+   "source_url": "https://thesuburban.com",
+   "gl": "",
+   "default_iso": null,
+   "published_at": "2026-11-24T01:45:00+00:00",
+   "src_country": "Canada",
+   "src_country_iso": "CAN",
+   "collected_at": "2026-12-03T03:09:16.756480+00:00",
+   "kind": "signal",
+   "via": "GDELT",
+   "country_iso3": "CAN",
+   "iso_basis": "발행국",
+   "_tr_tried": true,
+   "title_ko_mt": "Vaudreuil - Dorion은 참여예산을 통해 주민에게 65,000달러를 제공합니다."
   },
   {
    "id": "9ced4711d9082e",
