@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T21:00:33.474714+00:00",
- "count": 248,
+ "updated_at": "2026-12-04T10:40:12.000397+00:00",
+ "count": 250,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -30,6 +30,35 @@
    "title_ko_mt": "옴스크(Omsk)의 사례를 통해 참여 예산 참여의 지속 가능한 모델 식별"
   },
   {
+   "id": "doi:10.36367/ntqr.22.4.2026.e1372",
+   "title": "Ethnomethodological Study of Actor Network and Social Identity in Budgeting",
+   "authors": [
+    "Kornelius Kelemur Kroon",
+    "Sumiati Sumiati",
+    "Risna Wijayanti",
+    "Nur Khusniyah Indrawati"
+   ],
+   "venue": "New Trends in Qualitative Research",
+   "published_at": "2026-12-03",
+   "doi": "10.36367/ntqr.22.4.2026.e1372",
+   "url": "https://doi.org/10.36367/ntqr.22.4.2026.e1372",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory budgeting (PB) has been promoted as a democratic innovation to enhance transparency and accountability. However, procedural legitimacy often fails to secure deep engagement, risking a merely ceremonial process. In rural Indonesia, PB remains underexplored, particularly the psychological and relational dynamics that shape participation. This study examined how social identity and actor–network relations ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Development",
+    "Political Theory and Democracy",
+    "Public Policy and Administration Research"
+   ],
+   "first_seen": "2026-12-04",
+   "title_ko": "예산 편성에서 행위자 네트워크와 사회적 정체성에 관한 민족방법론적 연구",
+   "_tr_tried": true,
+   "title_ko_mt": "예산 편성에 있어서 행위자 네트워크와 사회적 정체성에 관한 민족방법론적 연구"
+  },
+  {
    "id": "doi:10.1111/pbaf.70050",
    "title": "Designing Participatory Budgeting Beyond the Mandate: Political, Fiscal, and Structural Correlates of Three Design Dimensions in Korean Local Governments",
    "authors": [
@@ -41,7 +70,7 @@
    "published_at": "2026-11-30",
    "doi": "10.1111/pbaf.70050",
    "url": "https://doi.org/10.1111/pbaf.70050",
-   "open_access": true,
+   "open_access": false,
    "lang": "en",
    "cited_by": 0,
    "abstract_snippet": "The literature on participatory budgeting (PB) generally treats it as a discrete practice that a jurisdiction either employs or does not. This paper decomposes PB into three dimensions: the scope of citizen inclusion, procedural density, and the share of the budget allocated through PB. Using 2021 data from 208 Korean municipalities, we find weak correlations among the three dimensions, implying that dummy‐variable r",
@@ -111,6 +140,32 @@
    "title_ko": "선호도 분해를 통한 주민참여예산제 사업 선정: 위험 감수성 및 기준 상호작용 통합",
    "_tr_tried": true,
    "title_ko_mt": "선호도 분해를 통한 주민참여예산제 사업 선정: 위험 감수성 및 기준 상호작용 통합"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24770154",
+   "title": "FISCAL DECENTRALISATION AND DIGITALISATION FROM THE BOTTOM UP: INITIATIVE BUDGETING AND MAHALLA FUNDS IN FERGANA REGION",
+   "authors": [
+    "Yunusov Shamshod"
+   ],
+   "venue": "ECONOSCITECH INTEGRATION",
+   "published_at": "2026-11-30",
+   "doi": "10.5281/zenodo.24770154",
+   "url": "https://doi.org/10.5281/zenodo.24770154",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This paper examines the extent to which fiscal decentralisation and digital citizen participation have strengthened the financial capacity of local governments, using the Fergana region of Uzbekistan as a case study. The study combines local budget annexes to the State Budget Laws for 2025 and 2026, Open Budget statistics for the second season of the 2026 Initiative Budget, and Open Budget data on mahalla funds. The ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Regional Public Finance and Local Taxation",
+    "Local Governance and Development"
+   ],
+   "first_seen": "2026-12-04",
+   "title_ko": "상향식 재정 분산 및 디지털화: 페르가나 지역의 초기 예산 책정 및 마할라 기금",
+   "_tr_tried": true,
+   "title_ko_mt": "상향식 재정 분산 및 디지털화: 페르가나 지역의 초기 예산 책정 및 마할라 기금"
   },
   {
    "id": "doi:10.48550/arxiv.2611.39111",

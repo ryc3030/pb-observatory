@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:00:33.474714+00:00",
+ "updated_at": "2026-12-04T10:40:12.000397+00:00",
  "count": 39,
  "items": [
   {
@@ -37,25 +37,25 @@
    "cases": [],
    "related_news": [
     {
+     "title": "울산항만공사, 국민소통 성과 및 내년 국민참여예산 발굴 결과 공유",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RT1J2U3RoalBaTUlBck1CVWpNVGhoVFQyemQ2WXczR1pXS2FQckRLRnB1c09KREZGTVNlWFduRHRyX2J3UWRwVWV6TjlmMlItS0dNWmZUMWd4bzFTTDJyZkR0dzl4Q3ZTNEdHekZn?oc=5",
+     "source": "울산종합일보"
+    },
+    {
+     "title": "울산항만공사, 국민참여예산 제안 43건…전년보다 10배 넘게 늘어",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdVI2WTlDSzBUb21uaTNMNWtlS1NyOTJJcWxSRk5KWFJoemFRSDk4ZmxTOUpveHlaT1ZxWURoeVAxMzdRR0dJcmJSTkJ2bUR1VlJ0T3ptcjdrUkNQWVktaWptQVo2WEN6RUdNS0hR?oc=5",
+     "source": "투어코리아"
+    },
+    {
      "title": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q0lrLUVkbGMyME9nTk1JRXY1b3I5OE9kUWFhNS1CYVNnZmtpeGdRUl9GaVd1bVQ4LUV2UmZrYlpnX3oyQkhoNy1WY0ZXYV9jMGZOTXhUOG9oR2UwU00wYy1XVTZVSDlJeVUwVUZ1Qks?oc=5",
      "source": "Dosya Haber"
-    },
-    {
-     "title": "울산항만공사, 내년 국민참여예산 'AI 민원응대' 등 3건 선정",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNFZUY0ZOeE01WnduV0JOVkRvS01fMENFTHZkcGl6VEdQaUFWcFIyelQ5aXRHTG43TWRQZzBGdmRDTWZoZEVqRzNNSm1HWWV4RHc?oc=5",
-     "source": "매일경제 마켓"
-    },
-    {
-     "title": "울산항만공사, 국민참여예산 제안 43건 접수…3건 선정",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11Sng1Q0R5clJxZUkwYTBBam5ucFpTRk9oQW4weEhLUUR0bWh1LUwtdmxPc0VoVzF5WExUamFPV2VOVFZNdExfYU90TXJVSWpWbmN3Tk54N1FBWDI4OXNtZ0VSN3pVWUtNMzVwS0hR?oc=5",
-     "source": "국제뉴스"
     }
    ],
-   "latest_signal_date": "2026-12-03"
+   "latest_signal_date": "2026-12-04"
   },
   {
    "id": "kor-seoul-pb",
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-03T21:00:33.474714+00:00",
+    "checked_at": "2026-12-04T10:40:12.000397+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-03T21:00:33.474714+00:00",
+    "checked_at": "2026-12-04T10:40:12.000397+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1260,6 +1260,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
+     "source": "KESSEL.TV"
+    },
+    {
      "title": "포츠담 시민예산: 10,000명 이상이 참여",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
@@ -1270,15 +1276,9 @@
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYldSUmhVMk1SYjZXdUtLVFNvTHlmYzJwa1hlaTEzV0R0SExPbTZ0X0NDaGxHZ0d6SDB3cTdsS0lmSDJ2elZJQnVCVlo5eUJtcVFfREpOSFlYMzd6dVJQR0swdHNhMzVHZUJremM2OG9Od0tHb1lLWTNveE9qRUMyendpU2xDUnd5V2hYdHJUdE9XaU56SEtmeDRtQUcwS1ZqLTJZQlpjU2Q4RUpYazU0TU5FcFJOTEhicFdISkFjWWlZNmk4ODYwcFZxUEFpWm16dDl5N1F2Rnh3WTZjVVFnS3VB?oc=5",
      "source": "Nordkurier"
-    },
-    {
-     "title": "코스비히, 시민예산에 대한 게임 규칙을 정하고자 함",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWpGeEFET1ZxRHVKVGxZYVhPNnp1T3FhTWdFNzBwdzVrTXUxQmFuYi1pNkxVRkdFYm9ENEZ2aFpMdXo1V29RTzJOTG9TNjQ4V1hsLW11ekFWT1kzNjlPQ09JM0dsZG9SWWY1UlFiYXJvdjJ4VS1KLWV0NjF0VjU4YjV6NkJubzZrNG40MmNaOVI2cUVIY05TYWY0VkNvbExwQ2ZDcUpmYmVxSE0?oc=5",
-     "source": "Die Sachsen News"
     }
    ],
-   "latest_signal_date": "2026-12-03"
+   "latest_signal_date": "2026-12-04"
   },
   {
    "id": "ita-school-pb",

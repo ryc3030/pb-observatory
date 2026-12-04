@@ -1,5 +1,95 @@
 [
  {
+  "key": "news:FRA:6aa37c24f9237e",
+  "date": "2026-12-04",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "생드니: 두 개의 성공적인 참여예산 프로젝트 시작",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIYmstMVd3TnN2VmUzMnVTclBSTkk5U19XSTM5bGhkMUpEZnJKREN2Y2lBV05ibHpFSGh6NkR5OUctaGxSX2pJVVpic3BfOTE1ZU5XZDNxdE1OT1VNSkJB?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:DEU:f28b14a0feb7bb",
+  "date": "2026-12-04",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:POL:99362153b6be55",
+  "date": "2026-12-04",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "경찰 시민예산 투표 마지막 날",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS21LdVFrdUh1dUkzejNYTVZhOWlWMzVqczc5WGtKSDdYLV90SXZMNnFoMFJGNHhNaEp3eFVObFZHOGpfRV9yc2tuVnpPNXhQWV92RjdEVTRVbFRPQkNIcDZiRnFoLW45UG9wQ3hHRnhHSUwxVVRiUnhPdlFGbDNiMDd3Q2llb1VYQnc?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:ESP:8b6346a6af132d",
+  "date": "2026-12-04",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "Alcoy는 12월 7일 2027년 참여예산에 대한 투표를 시작하며, 400,000유로가 모두에 의해 결정됩니다 - Alcoy City Council",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WXZNUWQyNW11dTY5TVplekdzaEVQY2IzT3R5SzNjVWFWNjA5NkNPNG1PMnpBTWRPVkdkcEZ0VmZ2cHlNanROc2k2WExYbnpucVNqN1FnY3R4ZWpmTmRIZC1rUVJBZmVtMmg3aGhJOA?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:KOR:ad953a45089abf",
+  "date": "2026-12-04",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "대전시, 올해 대전시소 3개 분야 활동 성과 공유…주민참여예산사업 연계 계획",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUa01QRHd3d3dCREI5Y2ltREJIU2lTbG1jZ3QwdlFpZEpkVXpvTVRXTWtuVTFVM2had1JaRWNNaVZSSUwtbUxFVkVOOEt0ZWc2VzJRcFJveVRpWGNNTmlKZFQ4MWloSnF5WVVCNzhCaXR3TzQ?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:ARG:cd7bf7cebbafe2",
+  "date": "2026-12-04",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "2026년 일반·청소년참여예산 사업 선정 마감일",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR3d0SHNnM3duWk9NeDh2dnVneWI5aU1HR0k0LW5sY3VFVl9uTGZSVDdYUl9LX3RHcGVtRWVWRnFhZ3REM0EwaUZIb0FxT3gtTnZHMjA5NmhnUHdnWGRqRTJzSzlNRWZlOWxHbUdkZFR4c3FDRWdlNXRFS3hSUzhJNG5sLVBkZEVvV1dNUmpKUjVTZ1k3Ym9LTllxX1A0X2dhb25McTJFOGVTS2hGdHl4QmVtaHBYcXpkYVc5eEZxWnppcGpCLUl2OFdjU1FPaXh5dGpRcWFEWUxKWDRBRzlGR2RRTEVIOWxzRVE?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "news:MEX:3a51bfcf4fa28d",
+  "date": "2026-12-04",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "참여예산 : 듀랑고 주민들의 투표로 두 학교가 이렇게 변했다",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaXRaMDdqZGgxcGpWRExBRlBOeTd6M296YWJ6NGNuYkN3cTlPMUpxa2JjdXA3MHQxc2ZnS0MtTVBPSnFhdF84TDFWTF9FMmlBU0pZcEZuMm8zNkVlSnQwa29YZlMtSUlBLW1KMmx2ekdUc3dRYkR4dGhDRkNraDlodEwzdkhrX05ZbjAxQ0VaaXdxOVFyOXc2QUhjemdPcWIxaUhJRkhjbnZDMlpVaEdfYmY4RXVPbjhTNzhQcDFaX3dFR1QyZXRiWEQ1aw?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "paper:doi:10.36367/ntqr.22.4.2026.e1372",
+  "date": "2026-12-04",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "New Trends in Qualitative Research",
+  "text": "예산 편성에서 행위자 네트워크와 사회적 정체성에 관한 민족방법론적 연구",
+  "url": "https://doi.org/10.36367/ntqr.22.4.2026.e1372",
+  "observed_at": "2026-12-03"
+ },
+ {
+  "key": "paper:doi:10.5281/zenodo.24770154",
+  "date": "2026-12-04",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "ECONOSCITECH INTEGRATION",
+  "text": "상향식 재정 분산 및 디지털화: 페르가나 지역의 초기 예산 책정 및 마할라 기금",
+  "url": "https://doi.org/10.5281/zenodo.24770154",
+  "observed_at": "2026-11-30"
+ },
+ {
   "key": "news:BEL:7a7bbdf6a22a96",
   "date": "2026-12-03",
   "iso3": "BEL",

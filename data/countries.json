@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:00:33.474714+00:00",
+ "updated_at": "2026-12-04T10:40:12.000397+00:00",
  "count": 92,
  "items": [
   {
@@ -343,26 +343,26 @@
    "press": {
     "confirmed": true,
     "stories": 19,
-    "multi_outlet": 1,
+    "multi_outlet": 2,
     "stories_12m": 22,
-    "multi_outlet_12m": 1,
+    "multi_outlet_12m": 2,
     "months_12m": 10,
     "last": "2026-12-02",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "브르노 시민참여예산의 우승자 선정. 나무 살리기 프로젝트가 가장 많은 표를 받았다",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG85U3U5RjVSQjdiSjN3eFVMUmxaTV9Id3dDWXNKMnRiNU1XTmxzYlRjTDhDTHczZ0hTaUp0SGlpcjE5OC1rTGRLbkxKU185ZVhZV0ctX0F5eEZSRGZDbkRmbXc2R0NwMWZuNzI3dWI1VkRYYUE4OHZzenc5SHdkT2NhWExSWDZKT0gxSG0zN3dOUk9nbkNYVVBhVkpUVU4xUURMZnhqYjdSNnU1dnhBc2ZUVm4tT00?oc=5",
+      "source": "Náš REGION",
+      "date": "2026-12-02",
+      "outlets": 2
+     },
      {
       "title": "참여예산 시작. 올해는 최대 50만 체코 코루나 규모의 프로젝트를 제안하실 수 있다",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZlkyVG1vWHpINEFKZWhTTDAxaXFFNFpPSk9EXzg3VUZicV9rRTB6SHQ2Y3NfSDZyQk9ZdlhZUEtVU0ZPS25WRGdPSXg0aVM3d0NMdlR5MllaYmFxZ1JNeDFZV25pV0VXUm5sRFF2UFhXRzdqamJnOXF2T1V0SjJxSFJvZDFHalhoNGZhR0xPdmhvY1dwNC1MdGFYdVZqWFE1YmIyT2ZYNWg2NUVjdG4tZGcxWWxBWUtxS29nYTEyZTFqZ3h1ZjRnSnN2QQ?oc=5",
       "source": "Noviny kraje",
       "date": "2026-11-02",
       "outlets": 2
-     },
-     {
-      "title": "브르노 시민참여예산의 우승자 선정. 나무 살리기 프로젝트가 가장 많은 표를 받았다",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG85U3U5RjVSQjdiSjN3eFVMUmxaTV9Id3dDWXNKMnRiNU1XTmxzYlRjTDhDTHczZ0hTaUp0SGlpcjE5OC1rTGRLbkxKU185ZVhZV0ctX0F5eEZSRGZDbkRmbXc2R0NwMWZuNzI3dWI1VkRYYUE4OHZzenc5SHdkT2NhWExSWDZKT0gxSG0zN3dOUk9nbkNYVVBhVkpUVU4xUURMZnhqYjdSNnU1dnhBc2ZUVm4tT00?oc=5",
-      "source": "Náš REGION",
-      "date": "2026-12-02",
-      "outlets": 1
      },
      {
       "title": "프로스테요프(Prostějov), 학생들에게 더 많은 공간을 제공. 학교를 위한 참여예산을 준비 중",
@@ -374,7 +374,7 @@
     ]
    },
    "news_30d": 12,
-   "news_365d": 24,
+   "news_365d": 25,
    "latest_news": {
     "title": "브르노 시민참여예산의 우승자 선정. 나무 살리기 프로젝트가 가장 많은 표를 받았다",
     "title_original": "Brněnský participativní rozpočet má vítěze. Nejvíce hlasů získal projekt záchrany stromů",
@@ -459,7 +459,7 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 19,
+    "stories": 18,
     "multi_outlet": 0,
     "stories_12m": 32,
     "multi_outlet_12m": 0,
@@ -535,7 +535,7 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 9,
+    "stories": 8,
     "multi_outlet": 0,
     "stories_12m": 23,
     "multi_outlet_12m": 0,
@@ -616,7 +616,7 @@
     "confirmed": true,
     "stories": 210,
     "multi_outlet": 2,
-    "stories_12m": 299,
+    "stories_12m": 298,
     "multi_outlet_12m": 2,
     "months_12m": 13,
     "last": "2026-12-03",
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 116,
+   "news_30d": 111,
    "news_365d": 358,
    "latest_news": {
-    "title": "우리는 아미앵 참여예산의 승자를 알고 있다",
-    "title_original": "On connaît les lauréats du budget participatif d’Amiens",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY3JwcjhGWk1PRFEtSTcwR01JLUhvOHg5YzZKZzc4d0ZUWWktTEdkbVNxXzQtOFRCSktGZTh2NlZhWDJEZTZIcGExSkRZZDhrVkNVdzJURWNKUG9BV2hQWl9jQTFvUTRrYThadlhhOU5oTWttMDhHNnl5NDZrcUItNFVacVNYMW5M?oc=5",
-    "source": "EVASION"
+    "title": "생드니: 두 개의 성공적인 참여예산 프로젝트 시작",
+    "title_original": "Saint-Denis : deux projets lauréats du budget participatif inaugurés",
+    "date": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIYmstMVd3TnN2VmUzMnVTclBSTkk5U19XSTM5bGhkMUpEZnJKREN2Y2lBV05ibHpFSGh6NkR5OUctaGxSX2pJVVpic3BfOTE1ZU5XZDNxdE1OT1VNSkJB?oc=5",
+    "source": "Imaz Press"
    },
-   "activity_date": "2026-12-03",
+   "activity_date": "2026-12-04",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -690,7 +690,7 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 81,
+    "stories": 80,
     "multi_outlet": 1,
     "stories_12m": 109,
     "multi_outlet_12m": 1,
@@ -721,16 +721,16 @@
      }
     ]
    },
-   "news_30d": 30,
-   "news_365d": 112,
+   "news_30d": 31,
+   "news_365d": 113,
    "latest_news": {
-    "title": "포츠담 시민예산: 10,000명 이상이 참여",
-    "title_original": "Potsdamer Bürgerhaushalt: Mehr als 10.000 Menschen beteiligen sich",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
-    "source": "Radio Potsdam"
+    "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
+    "title_original": "Stuttgart spart bei der Bürgerbeteiligung: Bürgerhaushalt wird ausgesetzt",
+    "date": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
+    "source": "KESSEL.TV"
    },
-   "activity_date": "2026-12-03",
+   "activity_date": "2026-12-04",
    "registry": {
     "participedia": 5,
     "participedia_verified": 0,
@@ -973,7 +973,7 @@
      }
     ]
    },
-   "news_30d": 23,
+   "news_30d": 22,
    "news_365d": 78,
    "latest_news": {
     "title": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 239,
+    "stories": 241,
     "multi_outlet": 13,
-    "stories_12m": 316,
+    "stories_12m": 318,
     "multi_outlet_12m": 13,
     "months_12m": 13,
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "window_days": 183,
     "evidence": [
      {
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 123,
-   "news_365d": 383,
+   "news_30d": 120,
+   "news_365d": 385,
    "latest_news": {
-    "title": "경찰시민예산 - 12월 4일까지만 투표하세요",
-    "title_original": "Policki Budżet Obywatelski – głosowanie tylko do 4 grudnia!",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3dUeWpxa2sxTVlWeGFlekVRN05IbHVpMHc0V1NCd1pPQjdBZzZkZUxSemluMjlyeGIyeHl4U2RsbTd4TW5LZkw3RzZ0TkwyTGNOemVscHk1RFcyWldFN3lMMG5LazRqUkRROU51LTFhb0YyM0hVekVhYnlSaGhjc2VyN1hxelpWSWFLdHhSdE5UUERJTmRGZXBnZU9aQkNKYy1MOGpyVQ?oc=5",
-    "source": "Wirtualne Police"
+    "title": "경찰 시민예산 투표 마지막 날",
+    "title_original": "Ostatni dzień głosowania na Budżet Obywatelski w Policach",
+    "date": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS21LdVFrdUh1dUkzejNYTVZhOWlWMzVqczc5WGtKSDdYLV90SXZMNnFoMFJGNHhNaEp3eFVObFZHOGpfRV9yc2tuVnpPNXhQWV92RjdEVTRVbFRPQkNIcDZiRnFoLW45UG9wQ3hHRnhHSUwxVVRiUnhPdlFGbDNiMDd3Q2llb1VYQnc?oc=5",
+    "source": "Radio Szczecin"
    },
-   "activity_date": "2026-12-03",
+   "activity_date": "2026-12-04",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1556,7 +1556,7 @@
      }
     ]
    },
-   "news_30d": 79,
+   "news_30d": 78,
    "news_365d": 165,
    "latest_news": {
     "title": "시에서 주민참여예산에 선정된 3개 사업을 발표",
@@ -1853,9 +1853,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 110,
+    "stories": 111,
     "multi_outlet": 5,
-    "stories_12m": 134,
+    "stories_12m": 135,
     "multi_outlet_12m": 6,
     "months_12m": 12,
     "last": "2026-12-03",
@@ -1869,31 +1869,31 @@
       "outlets": 3
      },
      {
-      "title": "El Paso, 6개 프로젝트에 대해 344,000유로로 2026년 참여예산을 마무리",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWlBeVNIRnVOWlhZUjRmQ3ljdm9oM3U5TS1GVHRxcG9KWGNlTGRvc2dtSS1Td1JTelZEUXdwT05hbmYtM3VwaEJpTkxrRWRaNlhNWnlNVGpFOTNJY3BQRkllMVdPeXZfY2k4alBxQTN5bkNpMzVLa2xSaHh4NkFhZ2Z3NnBxdDU1MVJlUDNMbS1UQS1wWmFaMW9TWEZQLWtBVU16OUNYR2FhR3dOMUhpOWFTVmZwdW43TUE?oc=5",
-      "source": "www.mundolapalma.es",
-      "date": "2026-11-20",
-      "outlets": 3
-     },
-     {
       "title": "시우다드 레알, 40만 유로 규모의 제2회 주민참여예산제 시행",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS29EeHhWcEhIeUIxQzI0cWJjNDJ3cVNpcWNld1Q2SWFESXRCaHpsLWR5bVg5Q3NJZ2xfa25BSGpnQXBqWmhsSXhuRGFBVFY3dW82dHR6S3lhZEdJNjZsVjdMUDFrdW4wLV9fWl9GNWtZZkI4OGFTQWlpTndITHZneGlSNERGMkFyZndkX3kwZTY3RUpwZ0dNOWd0WjVwelpzMmdZX3A2VS03V1N0YmZUTlpJTldfak9tWWxQc3piWEloYk5ua3F1SHZxODYzZ3ptMEJsdTdDREE?oc=5",
       "source": "Europa Press",
       "date": "2026-11-18",
       "outlets": 3
+     },
+     {
+      "title": "El Paso, 6개 프로젝트에 대해 344,000유로로 2026년 참여예산을 마무리",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWlBeVNIRnVOWlhZUjRmQ3ljdm9oM3U5TS1GVHRxcG9KWGNlTGRvc2dtSS1Td1JTelZEUXdwT05hbmYtM3VwaEJpTkxrRWRaNlhNWnlNVGpFOTNJY3BQRkllMVdPeXZfY2k4alBxQTN5bkNpMzVLa2xSaHh4NkFhZ2Z3NnBxdDU1MVJlUDNMbS1UQS1wWmFaMW9TWEZQLWtBVU16OUNYR2FhR3dOMUhpOWFTVmZwdW43TUE?oc=5",
+      "source": "www.mundolapalma.es",
+      "date": "2026-11-20",
+      "outlets": 2
      }
     ]
    },
    "news_30d": 114,
-   "news_365d": 312,
+   "news_365d": 314,
    "latest_news": {
-    "title": "미겔투라, 키호테 공원에 장애인용 그네 설치하고 주민참여예산 내 10가지 신규 사업 발표",
-    "title_original": "Miguelturra inaugura un columpio adaptado en el Parque Quijote y anuncia diez nuevas actuaciones dentro de los Presupuestos Participativos",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObUQ3dnU5dGZhTnpsRjZzX1BsSFhVTEw5R3hOVGU4N3E0VTZKU3JrbF9RQ3B2VEQ4Q1VlS2NiZmtnODl2RWVMa2Z6UUJmbmp4bWRBY01KaWdpaHM0dV8tbDItdVcxS0FBS0ZlUmdMcmIyOWNjYkxNM054TWpsVks5NmZDSVVRUzhrRmh0RVA0eGxfa1o2NkdfQUgybFA5TTFIYmE4a1NRQ2N6UjFNWE4tMGxfLXNrOTVkeVdJeEtIeVRDWW9QcnRsdU9ieV9yNURhN0VwQTFVaURUY0hLUEI0dVZQbnBRc01WUkhtUUlETXp2VmJwclpxWmJvOXoxOG1h?oc=5",
-    "source": "Diario de Miguelturra"
+    "title": "Alcoy는 12월 7일 2027년 참여예산에 대한 투표를 시작하며, 400,000유로가 모두에 의해 결정됩니다 - Alcoy City Council",
+    "title_original": "Alcoy abre el 7 de diciembre las votaciones de los Presupuestos Participativos 2027, con 400.000 euros para decidir entre todos y todas - Ayuntamiento de Alcoy",
+    "date": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WXZNUWQyNW11dTY5TVplekdzaEVQY2IzT3R5SzNjVWFWNjA5NkNPNG1PMnpBTWRPVkdkcEZ0VmZ2cHlNanROc2k2WExYbnpucVNqN1FnY3R4ZWpmTmRIZC1rUVJBZmVtMmg3aGhJOA?oc=5",
+    "source": "Ajuntament d'Alcoi"
    },
-   "activity_date": "2026-12-03",
+   "activity_date": "2026-12-04",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2236,12 +2236,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 41,
+    "stories": 42,
     "multi_outlet": 1,
-    "stories_12m": 50,
+    "stories_12m": 51,
     "multi_outlet_12m": 1,
     "months_12m": 11,
-    "last": "2026-12-01",
+    "last": "2026-12-03",
     "window_days": 183,
     "evidence": [
      {
@@ -2252,31 +2252,31 @@
       "outlets": 2
      },
      {
+      "title": "2026년 일반·청소년참여예산 사업 선정 마감일",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR3d0SHNnM3duWk9NeDh2dnVneWI5aU1HR0k0LW5sY3VFVl9uTGZSVDdYUl9LX3RHcGVtRWVWRnFhZ3REM0EwaUZIb0FxT3gtTnZHMjA5NmhnUHdnWGRqRTJzSzlNRWZlOWxHbUdkZFR4c3FDRWdlNXRFS3hSUzhJNG5sLVBkZEVvV1dNUmpKUjVTZ1k3Ym9LTllxX1A0X2dhb25McTJFOGVTS2hGdHl4QmVtaHBYcXpkYVc5eEZxWnppcGpCLUl2OFdjU1FPaXh5dGpRcWFEWUxKWDRBRzlGR2RRTEVIOWxzRVE?oc=5",
+      "source": "En Boca de Todos HD",
+      "date": "2026-12-03",
+      "outlets": 1
+     },
+     {
       "title": "12월 7일, 주민참여예산제 사업 신청 마감",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtdlZKc1h4Q0l1XzNHVDNrYm05aEpPS0JFNVVYS01iSTc5aVJxTE5yb0o2SjZ5a0xST2lDSnhOT2tYZUNRM3ZGMFhR?oc=5",
       "source": "Radio UNRC",
       "date": "2026-12-01",
       "outlets": 1
-     },
-     {
-      "title": "42개의 프로젝트와 10,000표 이상의 투표로 2026년 주민참여예산 마무리",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWQ0QWpYMjh0UFpCb2h4NFplVFFnZEUzeGNVUUtSY0hsQ0xxTkJuTDZZa3RKbzM2bjlERklSUjRjamNUeTBQMWlHZzF6ZDRrS0FrdnNUZ3JMOHlVQmRwbmJmSmVHaDBzeksyY284Qmh5UkE2QnQxMWw4OUprMTNPSm1vS0VMUGY2aFVsMGVGaDhfTFJSVXV0UVhYR0JleVZXel9zTGxMQlFYVjloWVBQdXVDOGVwTVBmS0E?oc=5",
-      "source": "bellavista.gob.ar",
-      "date": "2026-11-29",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 22,
-   "news_365d": 52,
+   "news_30d": 23,
+   "news_365d": 53,
    "latest_news": {
-    "title": "12월 7일, 주민참여예산제 사업 신청 마감",
-    "title_original": "Este 7 de diciembre finaliza la presentación de proyectos para el Presupuesto Participativo",
-    "date": "2026-12-01",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtdlZKc1h4Q0l1XzNHVDNrYm05aEpPS0JFNVVYS01iSTc5aVJxTE5yb0o2SjZ5a0xST2lDSnhOT2tYZUNRM3ZGMFhR?oc=5",
-    "source": "Radio UNRC"
+    "title": "2026년 일반·청소년참여예산 사업 선정 마감일",
+    "title_original": "Último día para elegir proyectos del Presupuesto Participativo General y Juvenil 2026",
+    "date": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR3d0SHNnM3duWk9NeDh2dnVneWI5aU1HR0k0LW5sY3VFVl9uTGZSVDdYUl9LX3RHcGVtRWVWRnFhZ3REM0EwaUZIb0FxT3gtTnZHMjA5NmhnUHdnWGRqRTJzSzlNRWZlOWxHbUdkZFR4c3FDRWdlNXRFS3hSUzhJNG5sLVBkZEVvV1dNUmpKUjVTZ1k3Ym9LTllxX1A0X2dhb25McTJFOGVTS2hGdHl4QmVtaHBYcXpkYVc5eEZxWnppcGpCLUl2OFdjU1FPaXh5dGpRcWFEWUxKWDRBRzlGR2RRTEVIOWxzRVE?oc=5",
+    "source": "En Boca de Todos HD"
    },
-   "activity_date": "2026-12-01",
+   "activity_date": "2026-12-03",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2390,7 +2390,7 @@
      }
     ]
    },
-   "news_30d": 14,
+   "news_30d": 13,
    "news_365d": 84,
    "latest_news": {
     "title": "지대추구에 대한 논쟁: 탈출구로서의 참여예산제도와 공공은행",
@@ -2581,7 +2581,7 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 36,
+    "stories": 35,
     "multi_outlet": 0,
     "stories_12m": 54,
     "multi_outlet_12m": 0,
@@ -2958,10 +2958,10 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 208,
-    "multi_outlet": 18,
-    "stories_12m": 270,
-    "multi_outlet_12m": 18,
+    "stories": 221,
+    "multi_outlet": 22,
+    "stories_12m": 283,
+    "multi_outlet_12m": 22,
     "months_12m": 13,
     "last": "2026-12-03",
     "window_days": 183,
@@ -2989,14 +2989,14 @@
      }
     ]
    },
-   "news_30d": 159,
-   "news_365d": 300,
+   "news_30d": 174,
+   "news_365d": 316,
    "latest_news": {
-    "title": "투표 센터를 찾아 이번 주 일요일에 참여예산을 결정하세요!: Toño Ochoa",
-    "title_original": "¡Ubica tu centro de votación y decide este domingo en el Presupuesto Participativo!: Toño Ochoa",
+    "title": "참여예산 : 듀랑고 주민들의 투표로 두 학교가 이렇게 변했다",
+    "title_original": "Presupuesto Participativo: así cambiaron dos escuelas con votos de los duranguenses",
     "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3N1eWRsNFdKS2pNS0FPWFFzRnlaZUNsOTJoRHYxNmY1X1BDMmd1V2ZBRVRrME1MRGNJWnFiVVd6dUprVUxvR2g3RGVwdHZEVFZQVVFBNWJ1VzVsaXo5QVNmYXd4OGhsdVpxVE9aaFlTS2ZRQTBCYTVPT1daX0h4eExHREpNLWplVG01YdIBjAFBVV95cUxOVTNGXzZCQVV6SXBJLVEyajZWdFFUZ1NlQzU1bG1LTl8tTTI3MmtuTDMwV2paUlFldnBMNkxJeldUOXJ5aXA3ckZWRkRJc3pKckR3MnppRm16ZXNxWTR3VTgxemRzd0c0V3dtUTQyeEhOMEpkcDVwTUoxQWE2SEZpOWdOY1J4cE5YbXVDcA?oc=5",
-    "source": "Telediario"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaXRaMDdqZGgxcGpWRExBRlBOeTd6M296YWJ6NGNuYkN3cTlPMUpxa2JjdXA3MHQxc2ZnS0MtTVBPSnFhdF84TDFWTF9FMmlBU0pZcEZuMm8zNkVlSnQwa29YZlMtSUlBLW1KMmx2ekdUc3dRYkR4dGhDRkNraDlodEwzdkhrX05ZbjAxQ0VaaXdxOVFyOXc2QUhjemdPcWIxaUhJRkhjbnZDMlpVaEdfYmY4RXVPbjhTNzhQcDFaX3dFR1QyZXRiWEQ1aw?oc=5",
+    "source": "El Sol de México"
    },
    "activity_date": "2026-12-03",
    "registry": {
@@ -3726,7 +3726,7 @@
      }
     ]
    },
-   "news_30d": 1,
+   "news_30d": 0,
    "news_365d": 1,
    "latest_news": {
     "title": "키르기스스탄에서 교사와 학교 관리자에게 참여예산을 교육",
@@ -4027,7 +4027,7 @@
     "stories_12m": 288,
     "multi_outlet_12m": 63,
     "months_12m": 13,
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "window_days": 183,
     "evidence": [
      {
@@ -4053,16 +4053,16 @@
      }
     ]
    },
-   "news_30d": 211,
-   "news_365d": 463,
+   "news_30d": 202,
+   "news_365d": 468,
    "latest_news": {
-    "title": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
-    "title_original": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q0lrLUVkbGMyME9nTk1JRXY1b3I5OE9kUWFhNS1CYVNnZmtpeGdRUl9GaVd1bVQ4LUV2UmZrYlpnX3oyQkhoNy1WY0ZXYV9jMGZOTXhUOG9oR2UwU00wYy1XVTZVSDlJeVUwVUZ1Qks?oc=5",
-    "source": "Dosya Haber"
+    "title": "대전시, 올해 대전시소 3개 분야 활동 성과 공유…주민참여예산사업 연계 계획",
+    "title_original": "대전시, 올해 대전시소 3개 분야 활동 성과 공유…주민참여예산사업 연계 계획",
+    "date": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUa01QRHd3d3dCREI5Y2ltREJIU2lTbG1jZ3QwdlFpZEpkVXpvTVRXTWtuVTFVM2had1JaRWNNaVZSSUwtbUxFVkVOOEt0ZWc2VzJRcFJveVRpWGNNTmlKZFQ4MWloSnF5WVVCNzhCaXR3TzQ?oc=5",
+    "source": "충남일보"
    },
-   "activity_date": "2026-12-03",
+   "activity_date": "2026-12-04",
    "registry": {
     "participedia": 2,
     "participedia_verified": 0,
