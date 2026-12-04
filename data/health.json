@@ -87,13 +87,13 @@
   "ok": true,
   "queries_ok": 1,
   "queries": 1,
-  "fetched": 1,
-  "checked_at": "2026-12-03T03:09:16.756480+00:00",
+  "fetched": 0,
+  "checked_at": "2026-12-04T04:49:44.250111+00:00",
   "error": null,
   "fails_in_row": 0,
-  "timespan_days": 10,
+  "timespan_days": 2,
   "route": "직접",
-  "last_success_at": "2026-12-03T03:09:16.756480+00:00"
+  "last_success_at": "2026-12-04T04:49:44.250111+00:00"
  },
  "orgs": {
   "name": "참여예산 기관 소식 피드",
