@@ -1,5 +1,95 @@
 [
  {
+  "key": "paper:doi:10.25142/aak.2026.009",
+  "date": "2026-12-05",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Acta academica karviniensia",
+  "text": "민주주의 큐브를 통한 참여예산: 브르노의 시민 영향과 행정 필터링",
+  "url": "https://doi.org/10.25142/aak.2026.009",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:FIN:7ac43e0597b2a9",
+  "date": "2026-12-05",
+  "iso3": "FIN",
+  "type": "뉴스 신호",
+  "label": "핀란드",
+  "text": "참여예산제도는 기록적인 174개의 아이디어에 영감을 주었다",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXpxc3VIV1RtZ25zSk5pdDdJWklZUXpRZF9CbU1LRjBGcjNTS0l6enluZ2RhRWJDV2xWUjdLQjNpQU1jdXpkYTVIRG9YUXVwSTJyWlNzeW5Ob0RjaDVsQ2tkVU9uS1N1NnVyWXpTd3hUVVlIWUs2R2VWdjV0anJzZEotOGxfQVNsUnVDMWs0SDZSWmhDOUNtQnNnMWVud2RTU3N3d044ODMwT1d0OVQ0S3ZyejNCMXJEaWc?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:FRA:25af7fac289675",
+  "date": "2026-12-05",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "아이디어 워크숍 2 - 참여예산 - 17차 시청",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhNTENhajI4WHlKMDE1dl9YMDJlWnlnd2VINms1UmFDWkV5RTdaVjJPZTBPWHFhcmlhcldiMHJfbmV1NjNxby1GTU42WEQtZ1lNREJOWHpUQWRsRVlYVlRlVUVabzdKbjRjWTBBZ3puQkJMMDdFcFBqUU9KbjlQb0t5WV90YktJUDFOY1IwR3J1U09WYlc0am56WDVDdllGM2FaOUphRGU3NTlzN21sUW80ZElRQjlCRXc?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:LVA:5fc29fd0eaaf12",
+  "date": "2026-12-05",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "리, 자치단체는 참여예산사업 공모 결과 수도권 여러 지역에서 13개 사업을 시행할 예정",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGYtSlhXZmV4Q2dMNmMtc3prVG9zZkNZTTV0QnFsb2JjVXMyXzY5aUc5SkQ2aU8xdDlZWVJzUGJDdTF6eFpzMDAwb19rTU9fekdrMFBNSmo1YVhZOEdaVkJLbm82SmN1S19heFB0RXZ3YXNod0ZwVEQ3NkZPRGV3cms1UTVRWkl5blpqZDZrWFBMN0NOVTRuVHNYLXdxTExYcnBvTTk4dVoxYVZPbi0xbUJHdmY2MTB0NEU0czJrUUtiSFJHV1NlVklaQy1XZTBrTmZqQ1dBSHp1OFVuSTlFdU9XTVpSdzQ4MURJRkhacERsNnpNLTV3?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:POL:22c9445b2c0e9b",
+  "date": "2026-12-05",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "참여예산 비드고슈치: 2027년 UKW 정원을 위한 자금",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qeW1LWC1PTlVNNEhiVGtuRGJTZUgwWlhfSVdDSWlUdnpRZnhlNkNGUDRQRWdySEJHY3YtUlhLZWotSTlkczI5d2puMDMxdjNOTTcyUjBJTWNnUF9ZUXVETm9MYjllT2JNbXpJWGtyZm5pbTJPTkdxN0tB?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:PRT:98c635ea694319",
+  "date": "2026-12-05",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "참여예산에서 허위투표 의혹을 받, 토레스 베드라스(Torres Vedras)는 658표를 무효화하고 사건을 공공부에 회부",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTXk5N1pjcHMxZHlhNUZuMFU5VEphTF9YaVVCNmc5eW1QcGx0ZVNYY3ktUnE2SjBGajEtVG9nLWlEVVpYQWhidmpSR2Roa1NYakJKc2N3cEFRcWZQNUEtNVFabVNab3dRV0tFMThCb05lTmRnSHRNR3FsYTdoc2ZyeUIwRDI1WGpCa2lSdXo1MUI2TmVhb1ltU3VXQTdLU0R1RkZ4TUNLeERvYnZFWE4wcWJRMTZGOTBaM05vRnFPSGFfTlVJdnh2MlhOM19MaFJGVm15SnNoV2t4aHpJdUtEWFpIS0kxUld0TTNKYzQ3V2dvSU1tdDA3Z2RaNzMwR2t3RURhZ09PanM?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:ESP:4a3740bfb6f22e",
+  "date": "2026-12-05",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "Alcázar de San Juan은 31개 제안으로 2027년 참여예산에 대한 투표를 시작",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWExUGdwZzRDTkQtMHp4ZGtDMnZnOGNFYk9rWFZ3cHV6RXc2RGRQWUpTVGlQNjRqQTlCU0NsWU5HdjJZWldGWHA3YTk3RlJDVU52c1FlN18yd3pvSG01cW5BTmxLcDRNLUNTRVBmTTBDNmNzMFFXOFN0REhjNTRJaUl3dkhPaVNSMjZpZ0JDdkRmYW11aEVyUnVIYU1RTFlISzVEVkttdnFZSURQOHdFLTJxYkxiY1BVMDVNOGVTNnVvdmp6NExUVEI3RHphVnRtUk1oa2lKbUU?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:CHL:9b172821ddb7a5",
+  "date": "2026-12-05",
+  "iso3": "CHL",
+  "type": "뉴스 신호",
+  "label": "칠레",
+  "text": "카르타헤나, 산티아고 데 콤포스텔라의 참여 학교 예산 모델을 공개",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xd2dmMzVoTTBkYVd5dmJuVXNSQ18wNWtBcmRKWW12ZWpaVlk4VDNvQXprNF9nS1pOcXNNc2hockFQaXZmUlBUXzBYblJ0NDAtbHdfbm5paUZsNUNnSnJWRzQ0bnE?oc=5",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "news:MEX:16c8c602753b58",
+  "date": "2026-12-05",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "학교, 참여예산 158개 작업 중 70개를 두랑고에 집중",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelB0ZGppV0ZPd2ZEcUFtc05vUTdpMDZLWFlXWkpFQTczUkh6NFBmUXJGVmlqVXluVTdVUHAxSFN3OHBBLW5kU2dxYmYweEJtU2JjMllBRlh0ZGM2dlpJRGdvMTRNQVVaYzlYSzBja0NkbGZGVTN5dXVOX1kzalhyZ0FPVDFGX25MR3Yyd0IzVjczNjhLdzBmZlNTRVc3VGdRUzFvTzRhYmpGZGhqRnZMUl80aHRwUWVydkdmSkozcGJYYnlzUXk2cnU5UQ?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
   "key": "news:FRA:6aa37c24f9237e",
   "date": "2026-12-04",
   "iso3": "FRA",

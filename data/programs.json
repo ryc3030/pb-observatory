@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T10:40:12.000397+00:00",
+ "updated_at": "2026-12-05T02:55:24.176797+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-04T10:40:12.000397+00:00",
+    "checked_at": "2026-12-05T02:55:24.176797+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-04T10:40:12.000397+00:00",
+    "checked_at": "2026-12-05T02:55:24.176797+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1633,6 +1633,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "리, 자치단체는 참여예산사업 공모 결과 수도권 여러 지역에서 13개 사업을 시행할 예정",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGYtSlhXZmV4Q2dMNmMtc3prVG9zZkNZTTV0QnFsb2JjVXMyXzY5aUc5SkQ2aU8xdDlZWVJzUGJDdTF6eFpzMDAwb19rTU9fekdrMFBNSmo1YVhZOEdaVkJLbm82SmN1S19heFB0RXZ3YXNod0ZwVEQ3NkZPRGV3cms1UTVRWkl5blpqZDZrWFBMN0NOVTRuVHNYLXdxTExYcnBvTTk4dVoxYVZPbi0xbUJHdmY2MTB0NEU0czJrUUtiSFJHV1NlVklaQy1XZTBrTmZqQ1dBSHp1OFVuSTlFdU9XTVpSdzQ4MURJRkhacERsNnpNLTV3?oc=5",
+     "source": "LV portāls"
+    },
+    {
      "title": "오늘 밤 리가시 참여예산 48개 공모 아이디어에 대한 투표 마감",
      "date": "2026-11-30",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNUJUREw4UGFUNFprSnFaVDFkZjRCRVBOMmdObHc3ZzUwb2RJSl81MTlwVWJET2pGWHRJVW9aaVAtVG4zTWdhbnY2TlpFZXU3cU1VS0xqdTMzWVU5RjBFNTZ3dWhMLWhBTXVHNlpPZS1tY1VQR2tWTlBXcWZDaWVndzNSWGJUQTlzT3NKMlVrUEE5eUhVS2pxcEpKSi1BVWpMYlFKTTFyYXJrUjM1MFBNZWNSZHBGaW9fSVhjcFE4UHo?oc=5",
@@ -1643,15 +1649,9 @@
      "date": "2026-11-26",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1hCTVdQS1pQeWJEbEVKWXY0QmtUMkFrRVdLTDk2cXJEMWg3SEZyemQ5VlBVODBKM3Y3V21OVElwWjNNb0pWYmN2cnVRdDF6eUstYmVtN0dIdjY1eUJaMU1hV081aElmTXlsWHp0T0RRWnNsT25PVHFvY2hHXzQwdlN5cWhDRV9FVTZNSmg5bVFab3JoRzZEemxJbUhJSXpqYkpKemNSUlotVk5JOW4tRS1TQ3RlWV9fSHV5bWtMeDZHdw?oc=5",
      "source": "Rīgas valstspilsētas pašvaldība"
-    },
-    {
-     "title": "리가 주민참여예산 리더: 플라브니에키(Pļavnieki) 선두",
-     "date": "2026-11-26",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS29ZUGtBMVk5V1lNUkhYVTROTXNyMi1zc3owR1R1dzdDenhXZV9XZnhHMlJ6cFZ3X0JOQlFUcnhUVTJpdDBEUTlXLUFFamZwbXhDNEJIRHNxQWlGTDFvS2ZCUkxBRHlMTGFVLV9qeExBb0Jpdzd4TnRMb3lnWUllRDlMaFY?oc=5",
-     "source": "Riga Talk"
     }
    ],
-   "latest_signal_date": "2026-11-30"
+   "latest_signal_date": "2026-12-04"
   },
   {
    "id": "nld-maastricht",
