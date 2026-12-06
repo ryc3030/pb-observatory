@@ -1,5 +1,65 @@
 [
  {
+  "key": "news:FRA:e18d67703fc3d6",
+  "date": "2026-12-06",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "르투케 주민참여예산, 주민들이 제안한 사업은 어떤 것이 선정됐나?",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdnVQbUxMOUU0VWl1VFRNZjNlNTAxRlVrSzFPaEYyQzh1cjlIa0w2UVVKeVZ0QkFsUC1wYkwwbXRFM2hKVUZCUlNvSzVqM0JuTkI0WHpKcGhqWm0wYnRob3pqZ2pHMHdlOUg0NENYR1BOdllmYjdrWVMxempoZk5tblpHcFA0anJZOVRSSzZZeTJqakhhbnN3OEk4UVM1N29TcUpNTjZvUl9yTG9WTzZiRVVkRGlXZXhsMVJWUkdPNUpLLWtIRE1GMXJFSGR5cTg?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:ITA:d7580ee05247e1",
+  "date": "2026-12-06",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "참여예산, “Villaggio dei Colori” 프로젝트 건설 현장 시작",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0J3VmVWQ3A1M25tWjZhbmJPQzhPdkExdVJzdU1DQlpwUXRGUXZvQ1ludWZVZ0Y5YUxaRzJDSVFoMHFDR1k5OS01ZzA5T3pTa2d1ZXo5RURhVE9aaXpRQ2ZaRlYyUnZkRGZxUkVnak5QVkdSbi1LcEgtOTQ1czExbEI5NmNSYVRHRTE1dmpUVWRwLThfR3pxamtaRWc2bS16TEFLWWRNMFJVMDA3dWNxa0Mza3I2eUhYUjlRTE5yaHl0d2g00gHEAUFVX3lxTE1HQndWZVZDcDUzbm1aNmFuYk9DOE92QTF1UnN1TUNCWnBRdEZRdm9DWW51ZlVnRjlhTFpHMkNJUWgwcUNHWTk5LTVnMDlPelNrZ3VlejlFRGFUT1ppelFDZlpGVjJSdmREZnFSRWdqTlBWR1JuLUtwSC05NDVzMTFsQjk2Y1JhVEdFMTV2alRVZHAtOF9HenFqa1pFZzZtLXpMQUtZZE0wUlUwMDd1Y3FrQzNrcjZ5SFhSOVFMTnJoeXR3aDQ?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:POL:642c83bb4b5ee6",
+  "date": "2026-12-06",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "Nowa Sól의 참여예산",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ1BuamY0dkhOQUlfcy14X3A1Z1dFVDNjZXozMVV6OUkwaHVFTDFraFVwQVpqS19UYXFmU3JMWmxQS1FmTnlmcVA5YjZsaENwTDNnQnNjNkRzaE9aOHVpTGtJdW14XzJqY3NfWTRQVFpIbXRHR1NIcm55SGRqZTBPR0VTM3FzcmpWOURPMlN6QjV5anY3NWszVWlmd05UbndGajh6R0sxdG94M2hGM0FCMEN4d3h1Tm15ZHhQNVhhYkRNYXFhR0hFZlhVVFJLMHBTb2kzV2ZRSTBxRi15MmxJ?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:PRT:7b0b0661dbe0a0",
+  "date": "2026-12-06",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "'Valado Informa' 프로젝트, 48.3%의 득표율로 Nazaré 참여예산에서 승리",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUIzZjJqQ0ROdmVKMEVjM0FSWkZ4M01NMU82aGdhbVF2d0hPcEtoTmIySFBVS2t2alQzcEZoRUNDdVpadHQ1c2pJQ0lmeks3dzVEQXgyaWVjeEU1ZVdyTnh0MHBhcXp5NWtnRmRuQXBxVWlWYTdkMUg4dWdkd2FvcW01T0s5SWN2MlV0WDFnOS1mSVAtWHJzUGNaeHNaSWN5X2xieVl2cDg2S21ONnN1dDVmNV8xZ3dIczBNaw?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:ESP:1a88ff010cb652",
+  "date": "2026-12-06",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "도시 나무는 참여예산으로 150,000유로를 얻는다",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEVENXJsTUI5SWk4UFJPSlo2bnQ1MTZRUkRZZE0zVkZDaFNaR3pVME1tbUoyQUdwQWNpY3ZLSVVJRDN5a1V4TVNEWGRKdTRVcXcyaFM4OXdJWWttNC1GQjJibUNQNHlGSmg4ckF6aDNPZ3NrYkp4Zk5hU2pjd3VTN1pNOUY2RWtVYUF4SzNsS2ZGeVQ1NUQ2ZzBmdkZYOHNFdXcxOW5ManZpa1A5VmR0TlFrcXJrUTNIUmdybQ?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:KOR:73372b66c54ed0",
+  "date": "2026-12-06",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "대전시소, 시민 아이디어를 주민참여예산으로…정책 실현 추진",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pWmxCQlNCalpWc0o0RDFsWDlkM29la1ZHZHJJTUl6VElqdVNhT2pxUHJlRElxYU1vRDdvOEEwS3Y3Y0VUOWVGcXdyNnUzZnlXMXBobA?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
   "key": "paper:doi:10.25142/aak.2026.009",
   "date": "2026-12-05",
   "iso3": null,

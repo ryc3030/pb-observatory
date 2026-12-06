@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T02:55:24.176797+00:00",
+ "updated_at": "2026-12-06T02:21:47.902098+00:00",
  "count": 92,
  "items": [
   {
@@ -342,7 +342,7 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 19,
+    "stories": 18,
     "multi_outlet": 2,
     "stories_12m": 22,
     "multi_outlet_12m": 2,
@@ -373,7 +373,7 @@
      }
     ]
    },
-   "news_30d": 12,
+   "news_30d": 11,
    "news_365d": 25,
    "latest_news": {
     "title": "브르노 시민참여예산의 우승자 선정. 나무 살리기 프로젝트가 가장 많은 표를 받았다",
@@ -537,7 +537,7 @@
     "confirmed": true,
     "stories": 8,
     "multi_outlet": 0,
-    "stories_12m": 23,
+    "stories_12m": 22,
     "multi_outlet_12m": 0,
     "months_12m": 11,
     "last": "2026-11-14",
@@ -567,7 +567,7 @@
     ]
    },
    "news_30d": 3,
-   "news_365d": 24,
+   "news_365d": 23,
    "latest_news": {
     "title": "참여예산제도는 기록적인 174개의 아이디어에 영감을 주었다",
     "title_original": "Osallistuva budjetointi innoitti ennätykselliset 174 ideaa!",
@@ -614,14 +614,21 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 211,
-    "multi_outlet": 2,
-    "stories_12m": 299,
-    "multi_outlet_12m": 2,
+    "stories": 218,
+    "multi_outlet": 3,
+    "stories_12m": 306,
+    "multi_outlet_12m": 3,
     "months_12m": 13,
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "아이디어 워크숍 2 - 참여예산 - 17차 시청",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhNTENhajI4WHlKMDE1dl9YMDJlWnlnd2VINms1UmFDWkV5RTdaVjJPZTBPWHFhcmlhcldiMHJfbmV1NjNxby1GTU42WEQtZ1lNREJOWHpUQWRsRVlYVlRlVUVabzdKbjRjWTBBZ3puQkJMMDdFcFBqUU9KbjlQb0t5WV90YktJUDFOY1IwR3J1U09WYlc0am56WDVDdllGM2FaOUphRGU3NTlzN21sUW80ZElRQjlCRXc?oc=5",
+      "source": "jds.fr",
+      "date": "2026-12-04",
+      "outlets": 2
+     },
      {
       "title": "생쥐스트-생랑베르. 참여예산: 주민들의 프로젝트를 실현하기 위한 50,000유로",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYThvS3lyVjFRU1dJT1pHSlRRakpmRnk5dWxZdTJGbUxfUmdxOU9vWnRpSy04MXVTWnp3N3B4TUl2VUtOY3FTcE5IaUtJS1FVb1V3dk9aT0d2QWc2UVhZTmNuMWlHeDI2YllvenZRTGxuSDhOOFFDaXNHdjhRYjltQUZCZGJKblRDRWNhbU1nMTI3WmNqMjhmZ2l0cmc?oc=5",
@@ -635,26 +642,19 @@
       "source": "Montpellier.fr",
       "date": "2026-11-07",
       "outlets": 2
-     },
-     {
-      "title": "아이디어 워크숍 2 - 참여예산 - 17차 시청",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhNTENhajI4WHlKMDE1dl9YMDJlWnlnd2VINms1UmFDWkV5RTdaVjJPZTBPWHFhcmlhcldiMHJfbmV1NjNxby1GTU42WEQtZ1lNREJOWHpUQWRsRVlYVlRlVUVabzdKbjRjWTBBZ3puQkJMMDdFcFBqUU9KbjlQb0t5WV90YktJUDFOY1IwR3J1U09WYlc0am56WDVDdllGM2FaOUphRGU3NTlzN21sUW80ZElRQjlCRXc?oc=5",
-      "source": "jds.fr",
-      "date": "2026-12-04",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 112,
-   "news_365d": 359,
+   "news_30d": 117,
+   "news_365d": 368,
    "latest_news": {
-    "title": "아이디어 워크숍 2 - 참여예산 - 17차 시청",
-    "title_original": "Atelier d'idéation 2 - Budget Participatif - Mairie du 17e",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhNTENhajI4WHlKMDE1dl9YMDJlWnlnd2VINms1UmFDWkV5RTdaVjJPZTBPWHFhcmlhcldiMHJfbmV1NjNxby1GTU42WEQtZ1lNREJOWHpUQWRsRVlYVlRlVUVabzdKbjRjWTBBZ3puQkJMMDdFcFBqUU9KbjlQb0t5WV90YktJUDFOY1IwR3J1U09WYlc0am56WDVDdllGM2FaOUphRGU3NTlzN21sUW80ZElRQjlCRXc?oc=5",
-    "source": "jds.fr"
+    "title": "르투케 주민참여예산, 주민들이 제안한 사업은 어떤 것이 선정됐나?",
+    "title_original": "Budget participatif au Touquet : quels projets proposés par les habitants ont été retenus ?",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdnVQbUxMOUU0VWl1VFRNZjNlNTAxRlVrSzFPaEYyQzh1cjlIa0w2UVVKeVZ0QkFsUC1wYkwwbXRFM2hKVUZCUlNvSzVqM0JuTkI0WHpKcGhqWm0wYnRob3pqZ2pHMHdlOUg0NENYR1BOdllmYjdrWVMxempoZk5tblpHcFA0anJZOVRSSzZZeTJqakhhbnN3OEk4UVM1N29TcUpNTjZvUl9yTG9WTzZiRVVkRGlXZXhsMVJWUkdPNUpLLWtIRE1GMXJFSGR5cTg?oc=5",
+    "source": "La Voix du Nord"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -721,7 +721,7 @@
      }
     ]
    },
-   "news_30d": 31,
+   "news_30d": 29,
    "news_365d": 113,
    "latest_news": {
     "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
@@ -942,12 +942,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 50,
+    "stories": 52,
     "multi_outlet": 3,
-    "stories_12m": 68,
+    "stories_12m": 70,
     "multi_outlet_12m": 3,
     "months_12m": 13,
-    "last": "2026-12-02",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
      {
@@ -973,16 +973,16 @@
      }
     ]
    },
-   "news_30d": 22,
-   "news_365d": 78,
+   "news_30d": 24,
+   "news_365d": 80,
    "latest_news": {
-    "title": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
-    "title_original": "Rignano, torna il bilancio partecipativo: pronti 20mila euro per i progetti dei cittadini",
-    "date": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXhycFE4YjRBZGxWUE5sTWpDUVQ4ZXpzdjd0cUZ6U3BRUzVNLXE1VFZkR0R0OXpBV2N5cTNaRXhZT19RQ3ZRMGU2TktPTnhSblJpS1RLUW1iMGxIYTN1M3pRUzRVN3EtLXRIVGFSeHJsYlJuU3ZKVjFKVHZUM1dmdF9ZWV9hak91RWRadFNhdDdYQ3J1eTRnVEdQaVB5S0lSeFJWcDE5OG1yT2JBSTRFaUl3?oc=5",
-    "source": "Valdarno Oggi"
+    "title": "참여예산, “Villaggio dei Colori” 프로젝트 건설 현장 시작",
+    "title_original": "Bilancio partecipativo, al via il cantiere del progetto “Villaggio dei Colori”",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0J3VmVWQ3A1M25tWjZhbmJPQzhPdkExdVJzdU1DQlpwUXRGUXZvQ1ludWZVZ0Y5YUxaRzJDSVFoMHFDR1k5OS01ZzA5T3pTa2d1ZXo5RURhVE9aaXpRQ2ZaRlYyUnZkRGZxUkVnak5QVkdSbi1LcEgtOTQ1czExbEI5NmNSYVRHRTE1dmpUVWRwLThfR3pxamtaRWc2bS16TEFLWWRNMFJVMDA3dWNxa0Mza3I2eUhYUjlRTE5yaHl0d2g00gHEAUFVX3lxTE1HQndWZVZDcDUzbm1aNmFuYk9DOE92QTF1UnN1TUNCWnBRdEZRdm9DWW51ZlVnRjlhTFpHMkNJUWgwcUNHWTk5LTVnMDlPelNrZ3VlejlFRGFUT1ppelFDZlpGVjJSdmREZnFSRWdqTlBWR1JuLUtwSC05NDVzMTFsQjk2Y1JhVEdFMTV2alRVZHAtOF9HenFqa1pFZzZtLXpMQUtZZE0wUlUwMDd1Y3FrQzNrcjZ5SFhSOVFMTnJoeXR3aDQ?oc=5",
+    "source": "Emilia Romagna News 24"
    },
-   "activity_date": "2026-12-02",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 18,
     "participedia_verified": 0,
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 242,
+    "stories": 243,
     "multi_outlet": 13,
-    "stories_12m": 319,
+    "stories_12m": 321,
     "multi_outlet_12m": 13,
     "months_12m": 13,
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
      {
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 120,
-   "news_365d": 386,
+   "news_30d": 114,
+   "news_365d": 388,
    "latest_news": {
-    "title": "참여예산 비드고슈치: 2027년 UKW 정원을 위한 자금",
-    "title_original": "Budżet obywatelski Bydgoszcz: pieniądze na ogród UKW w 2027",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qeW1LWC1PTlVNNEhiVGtuRGJTZUgwWlhfSVdDSWlUdnpRZnhlNkNGUDRQRWdySEJHY3YtUlhLZWotSTlkczI5d2puMDMxdjNOTTcyUjBJTWNnUF9ZUXVETm9MYjllT2JNbXpJWGtyZm5pbTJPTkdxN0tB?oc=5",
-    "source": "https://takajestbydgoszcz.pl/"
+    "title": "Nowa Sól의 참여예산",
+    "title_original": "Budżet obywatelski w Nowej Soli",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ1BuamY0dkhOQUlfcy14X3A1Z1dFVDNjZXozMVV6OUkwaHVFTDFraFVwQVpqS19UYXFmU3JMWmxQS1FmTnlmcVA5YjZsaENwTDNnQnNjNkRzaE9aOHVpTGtJdW14XzJqY3NfWTRQVFpIbXRHR1NIcm55SGRqZTBPR0VTM3FzcmpWOURPMlN6QjV5anY3NWszVWlmd05UbndGajh6R0sxdG94M2hGM0FCMEN4d3h1Tm15ZHhQNVhhYkRNYXFhR0hFZlhVVFJLMHBTb2kzV2ZRSTBxRi15MmxJ?oc=5",
+    "source": "Gazeta Lubuska"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1525,12 +1525,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 111,
+    "stories": 112,
     "multi_outlet": 18,
-    "stories_12m": 128,
+    "stories_12m": 129,
     "multi_outlet_12m": 18,
     "months_12m": 13,
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
      {
@@ -1556,16 +1556,16 @@
      }
     ]
    },
-   "news_30d": 77,
-   "news_365d": 166,
+   "news_30d": 78,
+   "news_365d": 167,
    "latest_news": {
-    "title": "참여예산에서 허위투표 의혹을 받, 토레스 베드라스(Torres Vedras)는 658표를 무효화하고 사건을 공공부에 회부",
-    "title_original": "Após suspeitas de votos falsos no Orçamento Participativo, Torres Vedras anula 658 votos e remete o caso para o Ministério Público",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTXk5N1pjcHMxZHlhNUZuMFU5VEphTF9YaVVCNmc5eW1QcGx0ZVNYY3ktUnE2SjBGajEtVG9nLWlEVVpYQWhidmpSR2Roa1NYakJKc2N3cEFRcWZQNUEtNVFabVNab3dRV0tFMThCb05lTmRnSHRNR3FsYTdoc2ZyeUIwRDI1WGpCa2lSdXo1MUI2TmVhb1ltU3VXQTdLU0R1RkZ4TUNLeERvYnZFWE4wcWJRMTZGOTBaM05vRnFPSGFfTlVJdnh2MlhOM19MaFJGVm15SnNoV2t4aHpJdUtEWFpIS0kxUld0TTNKYzQ3V2dvSU1tdDA3Z2RaNzMwR2t3RURhZ09PanM?oc=5",
-    "source": "SAPO"
+    "title": "'Valado Informa' 프로젝트, 48.3%의 득표율로 Nazaré 참여예산에서 승리",
+    "title_original": "Projeto 'Valado Informa' vence Orçamento Participativo da Nazaré com 48,3% dos votos",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUIzZjJqQ0ROdmVKMEVjM0FSWkZ4M01NMU82aGdhbVF2d0hPcEtoTmIySFBVS2t2alQzcEZoRUNDdVpadHQ1c2pJQ0lmeks3dzVEQXgyaWVjeEU1ZVdyTnh0MHBhcXp5NWtnRmRuQXBxVWlWYTdkMUg4dWdkd2FvcW01T0s5SWN2MlV0WDFnOS1mSVAtWHJzUGNaeHNaSWN5X2xieVl2cDg2S21ONnN1dDVmNV8xZ3dIczBNaw?oc=5",
+    "source": "Diário de Leiria"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -1749,7 +1749,7 @@
      }
     ]
    },
-   "news_30d": 6,
+   "news_30d": 4,
    "news_365d": 18,
    "latest_news": {
     "title": "어떤 아이디어가 15만 유로의 지원을 받을지 결정해 주세요. 트르나바 주 참여예산 8차 투표 시작",
@@ -1853,12 +1853,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 117,
+    "stories": 121,
     "multi_outlet": 4,
-    "stories_12m": 141,
+    "stories_12m": 146,
     "multi_outlet_12m": 5,
     "months_12m": 12,
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
      {
@@ -1884,16 +1884,16 @@
      }
     ]
    },
-   "news_30d": 127,
-   "news_365d": 327,
+   "news_30d": 129,
+   "news_365d": 334,
    "latest_news": {
-    "title": "Alcázar de San Juan은 31개 제안으로 2027년 참여예산에 대한 투표를 시작",
-    "title_original": "Alcázar de San Juan abre la votación de sus Presupuestos participativos 2027 con 31 propuestas",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWExUGdwZzRDTkQtMHp4ZGtDMnZnOGNFYk9rWFZ3cHV6RXc2RGRQWUpTVGlQNjRqQTlCU0NsWU5HdjJZWldGWHA3YTk3RlJDVU52c1FlN18yd3pvSG01cW5BTmxLcDRNLUNTRVBmTTBDNmNzMFFXOFN0REhjNTRJaUl3dkhPaVNSMjZpZ0JDdkRmYW11aEVyUnVIYU1RTFlISzVEVkttdnFZSURQOHdFLTJxYkxiY1BVMDVNOGVTNnVvdmp6NExUVEI3RHphVnRtUk1oa2lKbUU?oc=5",
-    "source": "ENCLM"
+    "title": "도시 나무는 참여예산으로 150,000유로를 얻는다",
+    "title_original": "El arbolado urbano obtiene los 150.000 euros de los presupuestos participativos",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEVENXJsTUI5SWk4UFJPSlo2bnQ1MTZRUkRZZE0zVkZDaFNaR3pVME1tbUoyQUdwQWNpY3ZLSVVJRDN5a1V4TVNEWGRKdTRVcXcyaFM4OXdJWWttNC1GQjJibUNQNHlGSmg4ckF6aDNPZ3NrYkp4Zk5hU2pjd3VTN1pNOUY2RWtVYUF4SzNsS2ZGeVQ1NUQ2ZzBmdkZYOHNFdXcxOW5ManZpa1A5VmR0TlFrcXJrUTNIUmdybQ?oc=5",
+    "source": "Diario Palentino"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2107,7 +2107,7 @@
      }
     ]
    },
-   "news_30d": 37,
+   "news_30d": 35,
    "news_365d": 101,
    "latest_news": {
     "title": "두보비아지우스카 공동체에서 공동체예산의 승자 결정. 쿠릴리우카 마을에 추모의 거리, 조성될 예정",
@@ -2238,7 +2238,7 @@
     "confirmed": true,
     "stories": 42,
     "multi_outlet": 1,
-    "stories_12m": 51,
+    "stories_12m": 50,
     "multi_outlet_12m": 1,
     "months_12m": 11,
     "last": "2026-12-03",
@@ -2267,8 +2267,8 @@
      }
     ]
    },
-   "news_30d": 23,
-   "news_365d": 53,
+   "news_30d": 21,
+   "news_365d": 52,
    "latest_news": {
     "title": "2026년 일반·청소년참여예산 사업 선정 마감일",
     "title_original": "Último día para elegir proyectos del Presupuesto Participativo General y Juvenil 2026",
@@ -2359,9 +2359,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 59,
+    "stories": 58,
     "multi_outlet": 3,
-    "stories_12m": 77,
+    "stories_12m": 76,
     "multi_outlet_12m": 3,
     "months_12m": 12,
     "last": "2026-11-27",
@@ -2391,7 +2391,7 @@
     ]
    },
    "news_30d": 13,
-   "news_365d": 84,
+   "news_365d": 83,
    "latest_news": {
     "title": "지대추구에 대한 논쟁: 탈출구로서의 참여예산제도와 공공은행",
     "title_original": "A disputa contra o rentismo: orçamento participativo e bancos públicos como saída",
@@ -2757,7 +2757,7 @@
     "confirmed": true,
     "stories": 13,
     "multi_outlet": 1,
-    "stories_12m": 17,
+    "stories_12m": 16,
     "multi_outlet_12m": 1,
     "months_12m": 4,
     "last": "2026-12-01",
@@ -2787,7 +2787,7 @@
     ]
    },
    "news_30d": 14,
-   "news_365d": 18,
+   "news_365d": 17,
    "latest_news": {
     "title": "쿠엥카 주민참여예산에서 8개의 스포츠 관련 제안이 최종 투표에 오른다",
     "title_original": "Ocho propuestas deportivas pasan a la votación final en los Presupuestos Participativos de Cuenca",
@@ -2989,8 +2989,8 @@
      }
     ]
    },
-   "news_30d": 181,
-   "news_365d": 323,
+   "news_30d": 179,
+   "news_365d": 324,
    "latest_news": {
     "title": "학교, 참여예산 158개 작업 중 70개를 두랑고에 집중",
     "title_original": "Escuelas concentran 70 de las 158 obras del Presupuesto Participativo en Durango",
@@ -4023,11 +4023,11 @@
    "press": {
     "confirmed": true,
     "stories": 232,
-    "multi_outlet": 57,
-    "stories_12m": 290,
-    "multi_outlet_12m": 64,
+    "multi_outlet": 58,
+    "stories_12m": 291,
+    "multi_outlet_12m": 65,
     "months_12m": 13,
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "window_days": 183,
     "evidence": [
      {
@@ -4053,16 +4053,16 @@
      }
     ]
    },
-   "news_30d": 212,
-   "news_365d": 478,
+   "news_30d": 203,
+   "news_365d": 481,
    "latest_news": {
-    "title": "대전시, 올해 대전시소 3개 분야 활동 성과 공유…주민참여예산사업 연계 계획",
-    "title_original": "대전시, 올해 대전시소 3개 분야 활동 성과 공유…주민참여예산사업 연계 계획",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUa01QRHd3d3dCREI5Y2ltREJIU2lTbG1jZ3QwdlFpZEpkVXpvTVRXTWtuVTFVM2had1JaRWNNaVZSSUwtbUxFVkVOOEt0ZWc2VzJRcFJveVRpWGNNTmlKZFQ4MWloSnF5WVVCNzhCaXR3TzQ?oc=5",
-    "source": "충남일보"
+    "title": "대전시소, 시민 아이디어를 주민참여예산으로…정책 실현 추진",
+    "title_original": "대전시소, 시민 아이디어를 주민참여예산으로…정책 실현 추진",
+    "date": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pWmxCQlNCalpWc0o0RDFsWDlkM29la1ZHZHJJTUl6VElqdVNhT2pxUHJlRElxYU1vRDdvOEEwS3Y3Y0VUOWVGcXdyNnUzZnlXMXBobA?oc=5",
+    "source": "타임뉴스"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-05",
    "registry": {
     "participedia": 2,
     "participedia_verified": 0,

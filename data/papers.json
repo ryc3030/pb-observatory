@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T02:55:24.176797+00:00",
- "count": 251,
+ "updated_at": "2026-12-06T02:21:47.902098+00:00",
+ "count": 252,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -3938,7 +3938,7 @@
    "published_at": "2026-01-01",
    "doi": "10.47538/ac-2026.30",
    "url": "https://doi.org/10.47538/ac-2026.30",
-   "open_access": false,
+   "open_access": true,
    "lang": "pt",
    "cited_by": 0,
    "abstract_snippet": "",
@@ -4381,6 +4381,32 @@
    "title_ko": "도시의 권력관계에서의 정치체제와 도시체제",
    "_tr_tried": true,
    "title_ko_mt": "도시의 권력관계에 있어서의 정치체제와 도시체제"
+  },
+  {
+   "id": "oa:W7242546348",
+   "title": "Тематическая типология и педагогический потенциал проектов студенческого инициативного бюджетирования",
+   "authors": [
+    "Момотенко Виктория Павловна"
+   ],
+   "venue": "Современное профессиональное образование",
+   "published_at": "2026-01-01",
+   "doi": null,
+   "url": "https://cyberleninka.ru/article/n/tematicheskaya-tipologiya-i-pedagogicheskiy-potentsial-proektov-studencheskogo-initsiativnogo-byudzhetirovaniya",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "The article is devoted to identifying the thematic structure and pedagogical potential of student initiative budgeting (SIB) projects. The relevance of the study is determined by the need to consider initiative budgeting in an educational organization not only as a mechanism for providing resource support for student initiatives, but also as a form of project-based activity. The empirical basis consists of the compet",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Higher Education Practises and Engagement",
+    "Problem and Project Based Learning",
+    "Educational Practices and Policies"
+   ],
+   "first_seen": "2026-12-06",
+   "title_ko": "주제학의 주제와 교육학의 주제",
+   "_tr_tried": true,
+   "title_ko_mt": "주제학의 주제와 교육학의 주제"
   },
   {
    "id": "doi:10.2139/ssrn.7592712",
@@ -5153,7 +5179,7 @@
    "url": "https://doi.org/10.2478/nispa-2025-0018",
    "open_access": null,
    "lang": null,
-   "cited_by": 1,
+   "cited_by": 2,
    "abstract_snippet": "Abstract The existence of active and participating citizens is an essential part of a democratic society. In recent years, the concept of political participation has expanded, and new ways of involving individuals and groups in community or local decision-making processes have emerged. Participatory budgeting is one of the ways citizens participate in public decision-making. This research provides a comparative analy",
    "source": "Crossref",
    "type": "journal-article",
