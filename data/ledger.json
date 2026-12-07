@@ -1,5 +1,105 @@
 [
  {
+  "key": "news:PRT:41db73a14b2a1e",
+  "date": "2026-12-07",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "모우라는 주민참여예산제에 대한 세 가지 제안을 투표 단계에 있다",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFpMWWdZNW5jRTN5QXJkbnNpdFVCbHZkajEzMVc0dEE0TkVWLVRiUUlMX2hnWFNIMG43NXhYXzhXd1RqaGdFRXpraWdLd2RCRzZGN3NPVHdhSWZNMW1wa29aYTJLLTB2MU5meEtVMk9PcW1ZWm1FWmNXQ2JBX04yUFN1UUd6c1prMXFvZFRPXzhfSWQ0MktYRksyVWZiZGtyY2JhWDBFRzZRUVB6MG9XS0dSdmNQV0FkY3c?oc=5",
+  "observed_at": "2026-12-07"
+ },
+ {
+  "key": "news:MEX:450096b4c7bea1",
+  "date": "2026-12-07",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "두랑고 공공사업국, 2027년 주민참여예산 사업을 1월부터 시작",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUJ5NkZ3VmlZcnNfXzF6QkhRcW4tNHdsaFk3Z2d1WGFxVzdPU1V6bWRsaS1YbWs0eXJvQ1FzbF9zbnd6MUhuTHFjdUtlWkJYMVF2TXZTcUNpbmdPVG1fS1hNMHBXbEdNbUJGT0lEYXpkaVE2VGFxQ2RwbjVDME1xaF96MTRnZmhsX3NPUW5ZTDJKSUJOMlFrRjVWeFdKUlkxSkswWno0R2haUXF0dldzbzh5Zk5BS3NaV21ZQ3JXVGVDS2RGSFp6MXAxcXk4dGowVmlERmV3?oc=5",
+  "observed_at": "2026-12-07"
+ },
+ {
+  "key": "news:KOR:ad2925e2eb9e10",
+  "date": "2026-12-07",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "미추홀구, 주민참여예산으로 공원 환경 개선 추진",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkeXFtSjBvblY3Rmd3SGJ0ZnE4QjdMaC1UcmpJVktWa3Vxa1pHT09EYW1Tc19yaWw2bXFrSzF4UExwZnFwQTF0SXlXQV8wZUc1LXpvWDNGU01IWDJrVElkNUQ4cnc4a012YWh4amtEc2J1OVVHRG9uanJTWGw?oc=5",
+  "observed_at": "2026-12-07"
+ },
+ {
+  "key": "news:FRA:0fe6888b62a3cc",
+  "date": "2026-12-07",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "2023년부터 2025년까지 참여예산제를 통해 몽펠리에 지역에서 60개의 프로젝트, 완료될 예정",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY2UwREhpcFU3ZXBibTNaWkotLWZ5dzNfV0NqYVpWVEFLZDZDY1RqWjJ1cTNCUHBwQjY2T0k3YVgzOE0xR2hLWUY2TTVkX2x4ejVzTmdFTmR1MlBubXgwQ0RRQVdtSm5td1RsakZlNElwN2Y3Q0YxVGk3NTlfanZwVkJDOTNiQkhtVjBSZU43NW44QjNxanBfNFV5WDc5enFtY1VWdVNOaU5XSk1yRzMxUjlaYWN1YmNBZXJ5YlRZZ2FsSnlxRzBxYk9LRnhYeS1LaDZwaEtlWDc4VU9NM3Axa1U1MENzc3ZzdXNJX1dUZw?oc=5",
+  "observed_at": "2026-12-06"
+ },
+ {
+  "key": "news:LVA:7da857b3d24a55",
+  "date": "2026-12-07",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "리가, 2026년 주민참여예산 투표에서 13개 프로젝트 승인",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ELUF4MUxOTWJQUnduSjMyWnBOYnhoWE9fYkx2ZFA1T2xOMG9oWnE0eThUZGJXOUdPZEk2MXBMLVl5RGlPZXpOekp6bC1fZF9WWllZN3JFYVVFTDFTd1A2Q0VVTmFIRm51WUxjQ3ZB?oc=5",
+  "observed_at": "2026-12-06"
+ },
+ {
+  "key": "news:NLD:65a49bf0406515",
+  "date": "2026-12-07",
+  "iso3": "NLD",
+  "type": "뉴스 신호",
+  "label": "네덜란드",
+  "text": "시민예산 회의",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2JXanpjYW1wNHotVWJHV19ya0VIT1Zzb1hvNHlvUjVjOUNqSm10Sno2RXh1a29kOElvN1NOSURDeTk3QnVLUkhmamgxZGNjTTBxVXduSEZ6VTZpMFc3WjI1UUY3U3NiN0ZfR3hyS0JlQ1kydEJmYXhmOS1WbGw1RA?oc=5",
+  "observed_at": "2026-12-06"
+ },
+ {
+  "key": "news:ESP:e9f0884bf83e48",
+  "date": "2026-12-07",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "126건의 제안이 접수된 주민참여예산이 막바지에 접어들었다",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWE0dzRRMV95R2NRM1RtZ0swbGZXZUJEVzlqelBYbmY5YmhUYjFzcFBlcW1CTk8zVG1nY0x2Y054UzJCVVJkVHhPUDZfZlFlNVd5UkduSUk3WHc2OExoa203cUQtdWFQRk5jQkRlODFub01fbkE2b295Y1E4cjNIajl3aDNSVkxUMXgwalpxMlNnSF82MWIySzFEWjMxQUJSVHltdzFlM2RyT0FsSFVLbUNWWGw0bTDSAbwBQVVfeXFMTXE3eTJNbUhBd3BsbG92d2Z6eGZfVVF2cWh6VGx2THVVVEJ3VmpESjdGVlFqYVRjczU3bzVmUVp0ZFhlTGtma1YwcVRib3lfMm4tMDNzNnVpZU9HTGNvVWZwdXQ1TkpzbkZsTGRIV3U0N0pRaTljbWYzUUtFU3FtbTEyTDE2Q296cjVDSXBsWDNab0RnYlJ5a080RTR4S19wZEpQUUcwQzlDRks1dDhEb3c1YnRESlVtZDZTOUw?oc=5",
+  "observed_at": "2026-12-06"
+ },
+ {
+  "key": "news:CHL:ee438baa65c2c7",
+  "date": "2026-12-07",
+  "iso3": "CHL",
+  "type": "뉴스 신호",
+  "label": "칠레",
+  "text": "카르타헤나, 산티아고 데 콤포스텔라에서 학교참여예산 모델을 발표",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWEwR1JxRlp0OUFfeUFvYlVMSVIzenMxZEdzeDFxZlJyNjNDMXoza1J2cl9rN0o1SGc4SVM1RkpPUlNIbkNia2p5b3JLZnYtangwRVNLaHExbXJzVHF5T25ISk5TanFtZVlab1lFemo0UlVGMWVFRTU4TzNWclpfYUI3czgzVndPRHg5YXNzWWJKWHhEaV9Ydnl1RVdGTXZ2SjE4aDdUcURWOG1NaTFCQ3RVd01vRGx1LTBmRmREbG1SRFB2bzBCbDJ4VnNVZ0kzSm84UkRHaFhTckMzTHRnalByOEfSAeQBQVVfeXFMTzFhMEdScUZadDlBX3lBb2JVTElSM3pzMWRHc3gxcWZScjYzQzF6M2tSdnJfazdKNUhnOElTNUZKT1JTSG5DYmtqeW9yS2Z2LWp4MEVTS2hxMW1yc1RxeU9uSEpOU2pxbWVZWm9ZRXpqNFJVRjFlRUU1OE8zVnJaX2FCN3M4M1Z3T0R4OWFzc1liSlh4RGlfWHZ5dUVXRk12dkoxOGg3VHFEVjhtTWkxQkN0VXdNb0RsdS0wZkZkRGxtUkRQdm8wQmwyeFZzVWdJM0pvOFJER2hYU3JDM0x0Z2pQcjhH?oc=5",
+  "observed_at": "2026-12-06"
+ },
+ {
+  "key": "news:COL:17e3a60a7b3b8e",
+  "date": "2026-12-07",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "수바(Suba), 2027년에 실행할 2026년 주민참여예산 사업을 선정할 예정",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWZ2RVlib2pOVDcwYmNHX3h2cU1aa2hqR01NS29nQU9sWXNNdFYxcnR2THgtay14WGdSUU4ya0tGcnZwcmJMNk1UbEc1VmNvVElsTVpGcS1HZEFRZlpWcUtCNkJoQW5mSjZCS1dsTFdGV1l2MWc0ZkJKZlhLLUZVYmwxRWoyQkcxNWR3akU3eEZlVXdranFMT2cyemNQZlZxeFhhUDJiNk1OOFJVLWFJb21IQllFOVVLci00TGEzU1FYdw?oc=5",
+  "observed_at": "2026-12-05"
+ },
+ {
+  "key": "news:LTU:54d57e7e00af05",
+  "date": "2026-12-07",
+  "iso3": "LTU",
+  "type": "뉴스 신호",
+  "label": "리투아니아",
+  "text": "참여예산: 학생들의 아이디어가 학교의 일상을 변화시킨다",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODlCYlM0VGV0a0xFZkRBY1o5RDRUOXd5YUxDQl84WGcyX1FfSXhJbDNfSHA3T2ZnUmF5aFN6QzJDbDJGaFVSLXBpOVB2WElmVHdZbG55dW1mdW9STmV5RmhQWG0telVPNTZhT3hSRFZrMG9ZMVdCRFlGa2pGZ1VlaUsxckg2NGJSdDctQmFoV0s3TExCUkpqaUpRbFFzZ2cwb3RSSDB2ZzZ3eHM?oc=5",
+  "observed_at": "2026-12-03"
+ },
+ {
   "key": "news:FRA:e18d67703fc3d6",
   "date": "2026-12-06",
   "iso3": "FRA",

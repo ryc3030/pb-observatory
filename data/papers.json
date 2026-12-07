@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:21:47.902098+00:00",
+ "updated_at": "2026-12-07T02:34:48.904327+00:00",
  "count": 252,
  "items": [
   {
@@ -40,13 +40,17 @@
    "published_at": "2026-12-05",
    "doi": "10.25142/aak.2026.009",
    "url": "https://doi.org/10.25142/aak.2026.009",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "en",
    "cited_by": 0,
-   "abstract_snippet": "",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "abstract_snippet": "The study examines how the institutional design of participatory budgeting (PB) in Brno structures citizen participation and translates citizen preferences into municipal decisions. It applies Fung’s Democracy Cube separately to proposal generation, consultation, technical assessment, voting, and implementation, rather than treating PB as a single participatory arena. The analysis combines municipal documentation and",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Public Policy and Administration Research",
+    "Local Governance and Planning"
+   ],
    "first_seen": "2026-12-05",
    "title_ko": "민주주의 큐브를 통한 참여예산: 브르노의 시민 영향과 행정 필터링",
    "_tr_tried": true,

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:21:47.902098+00:00",
+ "updated_at": "2026-12-07T02:34:48.904327+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-06T02:21:47.902098+00:00",
+    "checked_at": "2026-12-07T02:34:48.904327+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-06T02:21:47.902098+00:00",
+    "checked_at": "2026-12-07T02:34:48.904327+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1361,6 +1361,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "참여예산: 학생들의 아이디어가 학교의 일상을 변화시킨다",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODlCYlM0VGV0a0xFZkRBY1o5RDRUOXd5YUxDQl84WGcyX1FfSXhJbDNfSHA3T2ZnUmF5aFN6QzJDbDJGaFVSLXBpOVB2WElmVHdZbG55dW1mdW9STmV5RmhQWG0telVPNTZhT3hSRFZrMG9ZMVdCRFlGa2pGZ1VlaUsxckg2NGJSdDctQmFoV0s3TExCUkpqaUpRbFFzZ2cwb3RSSDB2ZzZ3eHM?oc=5",
+     "source": "Suvalkietis •"
+    },
+    {
      "title": "참여예산: 학생들의 아이디어가 마리얌폴레 학교의 일상을 변화시킨다",
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTngtcFR0azVPLUtFTGRoQ0Qtd0U1d2hTRHpVQ3lsQ1pXWDdxVzJzdE5pNGN2eGN4U2RFRDlBcU45RVI1MkVyQ21HdkhUZGE4RGFFWlVGZVJjSEV4UUFraFMwQWxSNncxZWtxSlVqeVdjUUtDQnVCOXVOMlpJZDlwZDNtdzdZRVdTOEozRElkRmlvSnp1NUNwby1jeVZRNG5BdDFVLWd3?oc=5",
@@ -1371,15 +1377,9 @@
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjhsNmxQWHNZMmxFSTR3N1BQbEZrRWlMZGU5VDFTVjRvUkhiZ3A3MUVqWE9LZmJKVENwbjRKNnA1VHdwWXdvMVNzUUhPM0dtRlFkMDZldC16Tnh2YmxZMmg5bEhrRzNuRFYwcGhyMTRueWdFMXM2NVFZcU9ULUJPaFBmRS1MSmJBeXRuZFV6VmlLcjctWEVOQy1TajcwWVlPS0k5Qkx2aXVKOGc2cTJTS05Xaw?oc=5",
      "source": "Marijampolės savivaldybė"
-    },
-    {
-     "title": "참여예산: 알리투스, 최초였지만, 오늘날에는 더 많은 주민들이 지역에 참여 중",
-     "date": "2026-11-25",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVG9TNnVyaHpxVlNkV0wwZ1hrekpRUDAxVGNWb3lUdUM3b1hlemxsd25id19SRFFLZV83eGcxZU45dHZWMEFtMFRLeTV0dUR1SGlYS2tlYWVwZzdlTzJvUDJ3akJjTlJmcU00eTZfM3dWMEdRUElIS3R5eGNLNnh2RFI5UjcxZGs1LVB6MGM4U05LbU04ekt2a1lScDk0S0MtZWlzQmVZSlI0ZkQ1UkZGZjZ1RQ?oc=5",
-     "source": "fm99.lt"
     }
    ],
-   "latest_signal_date": "2026-12-02"
+   "latest_signal_date": "2026-12-03"
   },
   {
    "id": "gbr-lancaster-pots",
@@ -1633,25 +1633,25 @@
    "cases": [],
    "related_news": [
     {
+     "title": "리가, 2026년 주민참여예산 투표에서 13개 프로젝트 승인",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ELUF4MUxOTWJQUnduSjMyWnBOYnhoWE9fYkx2ZFA1T2xOMG9oWnE0eThUZGJXOUdPZEk2MXBMLVl5RGlPZXpOekp6bC1fZF9WWllZN3JFYVVFTDFTd1A2Q0VVTmFIRm51WUxjQ3ZB?oc=5",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "2026년 리가 주민참여예산: 13개 선정 프로젝트",
+     "date": "2026-12-06",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGM1ByWWQ4TG5TREIxY0dhUHFKNEVhYjV4bVpic20wellOYUk1ZFZ1UDBhSDBSWlhfMFZiSmxOVVYyWjJGcjBzS0FuQUtKaUVneUN3RE0ydjduNTA1MERDWFI4Wjc0eEhXTE5mNXdLQlgtU3BFQk13?oc=5",
+     "source": "Riga Talk"
+    },
+    {
      "title": "리, 자치단체는 참여예산사업 공모 결과 수도권 여러 지역에서 13개 사업을 시행할 예정",
      "date": "2026-12-04",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGYtSlhXZmV4Q2dMNmMtc3prVG9zZkNZTTV0QnFsb2JjVXMyXzY5aUc5SkQ2aU8xdDlZWVJzUGJDdTF6eFpzMDAwb19rTU9fekdrMFBNSmo1YVhZOEdaVkJLbm82SmN1S19heFB0RXZ3YXNod0ZwVEQ3NkZPRGV3cms1UTVRWkl5blpqZDZrWFBMN0NOVTRuVHNYLXdxTExYcnBvTTk4dVoxYVZPbi0xbUJHdmY2MTB0NEU0czJrUUtiSFJHV1NlVklaQy1XZTBrTmZqQ1dBSHp1OFVuSTlFdU9XTVpSdzQ4MURJRkhacERsNnpNLTV3?oc=5",
      "source": "LV portāls"
-    },
-    {
-     "title": "오늘 밤 리가시 참여예산 48개 공모 아이디어에 대한 투표 마감",
-     "date": "2026-11-30",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNUJUREw4UGFUNFprSnFaVDFkZjRCRVBOMmdObHc3ZzUwb2RJSl81MTlwVWJET2pGWHRJVW9aaVAtVG4zTWdhbnY2TlpFZXU3cU1VS0xqdTMzWVU5RjBFNTZ3dWhMLWhBTXVHNlpPZS1tY1VQR2tWTlBXcWZDaWVndzNSWGJUQTlzT3NKMlVrUEE5eUhVS2pxcEpKSi1BVWpMYlFKTTFyYXJrUjM1MFBNZWNSZHBGaW9fSVhjcFE4UHo?oc=5",
-     "source": "Rīgas valstspilsētas pašvaldība"
-    },
-    {
-     "title": "내년에는 학생이 주도하는 프로젝트도 리가시 참여예산에 제출할 수 있다",
-     "date": "2026-11-26",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1hCTVdQS1pQeWJEbEVKWXY0QmtUMkFrRVdLTDk2cXJEMWg3SEZyemQ5VlBVODBKM3Y3V21OVElwWjNNb0pWYmN2cnVRdDF6eUstYmVtN0dIdjY1eUJaMU1hV081aElmTXlsWHp0T0RRWnNsT25PVHFvY2hHXzQwdlN5cWhDRV9FVTZNSmg5bVFab3JoRzZEemxJbUhJSXpqYkpKemNSUlotVk5JOW4tRS1TQ3RlWV9fSHV5bWtMeDZHdw?oc=5",
-     "source": "Rīgas valstspilsētas pašvaldība"
     }
    ],
-   "latest_signal_date": "2026-12-04"
+   "latest_signal_date": "2026-12-06"
   },
   {
    "id": "nld-maastricht",
