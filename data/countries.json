@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T02:34:48.904327+00:00",
+ "updated_at": "2026-12-08T07:07:39.199440+00:00",
  "count": 92,
  "items": [
   {
@@ -537,12 +537,19 @@
     "confirmed": true,
     "stories": 8,
     "multi_outlet": 0,
-    "stories_12m": 22,
+    "stories_12m": 23,
     "multi_outlet_12m": 0,
-    "months_12m": 11,
-    "last": "2026-11-14",
+    "months_12m": 12,
+    "last": "2026-12-04",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "오마스타디(OmaStadi)는 헬싱키를 더 나은 도시로 만든다. 주민참여예산제에 대해 알고 계십니까?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDA5TFNfX1NGZjdXV1BEY29FeV85ejZseldkUFZJVFQ3LVBHQkdLV3VMLWZ2S1B1VXpBeFNnSnB0ZE9Qd1lqLU8xOVRYaEJjVDM5a3hIYlhZekJiRVJ4U09MLTZTSjU5aEVqdEw5dGZuUVdlSl83OS1zTllqbTlHT3RuTVQySGJqb29vVmlMYXI5RzlMSk9yQ3FlSFBfZmVpZFE?oc=5",
+      "source": "Helsingin kaupunki",
+      "date": "2026-12-04",
+      "outlets": 1
+     },
      {
       "title": "곧 참여예산제에 대한 아이디어를 모집할 예정",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1BSTzEzU2F5THA4YWY1RFZaUXB1YzZBeXFvSndnaVdDblQ4MXBadi1WRzNWTXpxRzZocWhhUFhUeVZsQkpqODJ5N24yejJjNWdwaGFELV9lTnpUVi1uaXVjVnBZNGkwZWNPc3hXeng3blJCcllRSWkxYTJEZlUzUDBqMUM1NDhuTHg5eUdn?oc=5",
@@ -556,18 +563,11 @@
       "source": "Satakunnan Kansa",
       "date": "2026-11-06",
       "outlets": 1
-     },
-     {
-      "title": "참여예산제를 통해 Boxit 프로젝트가 가능해졌다. 시내 중심가에 새로 도색된 배전함 10개 설치",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1pBZU1KSkhHLWp4ZVpLbDVVc1dkeXBXVDVXUEVWR3N5UTJpTVRKOW5PRzN5TjhXYWZHS2dwRTV3NEtxZF90NlpINDFISGppQmhKYVNBa0dVUWhGN0dBU2w3dFJHUkVNYlFueVBzUXpDSk9paXg2TDdGZWZjOF9rTVJ0eHlqOVEzM1l1Zk5RWEdtVlRfX2RxVmZhN1hJT2dHMEFyZV8zRThpdEJHaDQzVU1odUJjbUlJa1JEbFR6djI3UnV2WS1KV2Zn?oc=5",
-      "source": "Riihimäki",
-      "date": "2026-10-16",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 2,
-   "news_365d": 23,
+   "news_30d": 3,
+   "news_365d": 24,
    "latest_news": {
     "title": "참여예산제도는 기록적인 174개의 아이디어에 영감을 주었다",
     "title_original": "Osallistuva budjetointi innoitti ennätykselliset 174 ideaa!",
@@ -614,14 +614,21 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 219,
-    "multi_outlet": 3,
-    "stories_12m": 307,
-    "multi_outlet_12m": 3,
+    "stories": 221,
+    "multi_outlet": 4,
+    "stories_12m": 311,
+    "multi_outlet_12m": 4,
     "months_12m": 13,
-    "last": "2026-12-06",
+    "last": "2026-12-08",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "참여예산: 여러분의 프로젝트에",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90UnN2T1o2QVBfbTlVdEJCNENpUktjcV9HNFp6Z09LNGxxVUJ3WHpFQlZra0k3a2dGSE1sRnNEeURJc092ZEFQUVJYeFJUTHdFSlJuWVoyVEhHbS04U1FZdG5ZQUthR3lFS0E?oc=5",
+      "source": "Ville de Wambrechies",
+      "date": "2026-11-30",
+      "outlets": 3
+     },
      {
       "title": "아이디어 워크숍 2 - 참여예산 - 17차 시청",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhNTENhajI4WHlKMDE1dl9YMDJlWnlnd2VINms1UmFDWkV5RTdaVjJPZTBPWHFhcmlhcldiMHJfbmV1NjNxby1GTU42WEQtZ1lNREJOWHpUQWRsRVlYVlRlVUVabzdKbjRjWTBBZ3puQkJMMDdFcFBqUU9KbjlQb0t5WV90YktJUDFOY1IwR3J1U09WYlc0am56WDVDdllGM2FaOUphRGU3NTlzN21sUW80ZElRQjlCRXc?oc=5",
@@ -635,26 +642,19 @@
       "source": "Le Progrès",
       "date": "2026-11-14",
       "outlets": 2
-     },
-     {
-      "title": "2026년 11월: 주민참여예산의 달",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMEROVEg1M2pQMll1Nkt6QXNfejNCdWw5MnVnd2R5OUp5TkxkdGR1cEFkTFAtUUhJY0ZnOHJiVHNhOGFPcWdHZmFXUVdOSlI3dmxhY2JPaHRLWXdVd0FZdGZUdDIxR1hpbUhaMm9yUElBdDNUZjJzbmFiQ1RWdkE0eE11OEtCZ2dI?oc=5",
-      "source": "Montpellier.fr",
-      "date": "2026-11-07",
-      "outlets": 2
      }
     ]
    },
-   "news_30d": 114,
-   "news_365d": 369,
+   "news_30d": 115,
+   "news_365d": 377,
    "latest_news": {
-    "title": "2023년부터 2025년까지 참여예산제를 통해 몽펠리에 지역에서 60개의 프로젝트, 완료될 예정",
-    "title_original": "Entre 2023 et 2025, 60 projets réalisés dans les quartiers à Montpellier grâce au budget participatif",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY2UwREhpcFU3ZXBibTNaWkotLWZ5dzNfV0NqYVpWVEFLZDZDY1RqWjJ1cTNCUHBwQjY2T0k3YVgzOE0xR2hLWUY2TTVkX2x4ejVzTmdFTmR1MlBubXgwQ0RRQVdtSm5td1RsakZlNElwN2Y3Q0YxVGk3NTlfanZwVkJDOTNiQkhtVjBSZU43NW44QjNxanBfNFV5WDc5enFtY1VWdVNOaU5XSk1yRzMxUjlaYWN1YmNBZXJ5YlRZZ2FsSnlxRzBxYk9LRnhYeS1LaDZwaEtlWDc4VU9NM3Axa1U1MENzc3ZzdXNJX1dUZw?oc=5",
-    "source": "Actu.fr"
+    "title": "르 투케: 주민참여예산의 첫 번째 프로젝트 실현 중",
+    "title_original": "Le Touquet : les premiers projets du budget participatif se concrétisent !",
+    "date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTNBS3N4UlhrLUQ5em1QYS04YWVuSUY3UUI3c1I2SnBPZ1V1ejAwT1F4a3FkMjZIMWNKbzZzdXNBdHNmUDRQR1ZvLVF5OTRCV3YwMWNYY1o5dUF2MlIxZUpsQWZ1RURpQ3dqYlVGZHVacE9kWjNuOU1FakNuU21XX3lLOVVKa2U2X1ZJek5KeURGVE96blhPREdJOUtEVzhMQnNLZ2FDNlpKNkl1blhuTdIBqwFBVV95cUxNWnRod1FDRC1FUFZLMUMyRzlqWmtRa1BBcmN1SHE5LVhTek1GdkVIWHZGNTJKRmI4S0VpYmJWQ0E0OHhxY1VYQU5ldzhHQ0VyaW1OXzl4Uk5IR1B3RFJBZ1JuRktsLVdHSjRUR2RHeE1SR2wxUzF5RldhMWNjM1JYempwWXZqcHJhb000TUxPX3ViQzZmZVpIVmw5U2pXZDlEN1BrU2tYeERsTEk?oc=5",
+    "source": "radio6.fr"
    },
-   "activity_date": "2026-12-06",
+   "activity_date": "2026-12-08",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -690,12 +690,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 80,
+    "stories": 82,
     "multi_outlet": 1,
-    "stories_12m": 109,
+    "stories_12m": 111,
     "multi_outlet_12m": 1,
     "months_12m": 13,
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
      {
@@ -706,31 +706,31 @@
       "outlets": 2
      },
      {
-      "title": "포츠담 시민예산: 10,000명 이상이 참여",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
-      "source": "Radio Potsdam",
-      "date": "2026-12-03",
+      "title": "라데보름발트의 정치: 의회가 시민예산을 최종적으로 결정해야 함",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE9ROGhGSXFIUVl4SFQ4T1R0dmV6Nk5zd1NXeUZmdXRJZzM0eC1SQjJkWFhpSHpENHRsZFcyWHVQLUd4ZmhaakR3ZTlDeW9GOHROOXBmbWdjaW1mQ0tXOElfUDdQcWw2YUFmM3FoclAxa2NPdU5IV0N3NGxHOW5qOVJJakhBWXNnWEtfZVp3SngtOWlvYmhBanQ3RDMtVktMaXFJLTFIamFyR1dPcHNRTGd6enA?oc=5",
+      "source": "RP Online",
+      "date": "2026-12-07",
       "outlets": 1
      },
      {
-      "title": "슈코이디츠 시의회, 신청이 쇄도하고 불신이 커져 시민예산안 거부",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZG83V2E2T3pRMlZBb2NyVVV4RkthOXR5UzFsWGh2NlUzMXRBT0RodDhpb0lZNHJ1LUZHU25FdG5kY29Qb1k5azY5LVBpV0RwVUxsei1CVVluVV9fTHNfb1FGemVnTHZKQmFmNGEwRDB3SmpkVHVNTGJoYTdyeFBybWJURHlTUGktdmNxV3FYNlBmUEZkclpXZ0VCaHNNQnZNMXNuSktCNU9uemtFYlBFSTB6U3hfSTRyTVoyV2J0eUlJZ3RsV1BnQ3VkaDN1Wmo3VVBmNHlHLUQwRnRTWm5YcW9xRzJxeV9lZndMbjB30gGKAkFVX3lxTE84aTFIbUU5cGxlcjE3azkxSzVfMEE0WEx3WThBOWNEb0pmSmYwSGdCN0VaOURBRDhlSHZVZWtiSTVyb1I1RXNmSlNYcTM2cUNRWmtfWXBHVnk4RW1OZkJ5NWp2RC1jV3J6X3hUb1o5TjFjdlVYdEN6Q1dKN25NS1JFN2p2REJGUXhLdllmeGFuN0RCTHVPaC1HZk9KTWpySW5WZjBWMHF0ejFBa3ZZYlpkWlhuWDltMjJJaGo1NnlYZjJRZUJQWHNGQzNhSkJIQWZ5ZW03QVNvLWpXUmJ1aEtWeHNVYUliWXVWY1pFamZmcld3NU1GOFNnVWNJNzYxTUtqMXBnamhRaGdR?oc=5",
-      "source": "LVZ - Leipziger Volkszeitung",
-      "date": "2026-12-02",
+      "title": "코스비히, 시민예산 편성 계획: 예산, 경기가 좋을 때만 편성",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmI4di1QMnFBLW5FVS05bHB0MGJSdlpJOVZLblJnU0pxZU4xLTBEMnFYTDNtdENDOG9BSzlqeno0a0lVb3p0MkFkWW1xMzV1V0xXdFpmc1JsQV9ZWVNsMVlzeUo2N1pRMVFQZDQyd2IwYjF5X1JJTEVwdzRYTXJwU213V1ZrcEdsbFNTSGRIcWFob0E1Y1VYSVNncm1QaFl2LXcwMXJTRmdlRnds?oc=5",
+      "source": "Die Sachsen News",
+      "date": "2026-12-07",
       "outlets": 1
      }
     ]
    },
    "news_30d": 27,
-   "news_365d": 113,
+   "news_365d": 115,
    "latest_news": {
-    "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
-    "title_original": "Stuttgart spart bei der Bürgerbeteiligung: Bürgerhaushalt wird ausgesetzt",
-    "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
-    "source": "KESSEL.TV"
+    "title": "라데보름발트의 정치: 의회가 시민예산을 최종적으로 결정해야 함",
+    "title_original": "Politik in Radevormwald: Rat soll Bürgerbudget endgültig beschließen",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE9ROGhGSXFIUVl4SFQ4T1R0dmV6Nk5zd1NXeUZmdXRJZzM0eC1SQjJkWFhpSHpENHRsZFcyWHVQLUd4ZmhaakR3ZTlDeW9GOHROOXBmbWdjaW1mQ0tXOElfUDdQcWw2YUFmM3FoclAxa2NPdU5IV0N3NGxHOW5qOVJJakhBWXNnWEtfZVp3SngtOWlvYmhBanQ3RDMtVktMaXFJLTFIamFyR1dPcHNRTGd6enA?oc=5",
+    "source": "RP Online"
    },
-   "activity_date": "2026-12-04",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 5,
     "participedia_verified": 0,
@@ -942,9 +942,9 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 52,
+    "stories": 53,
     "multi_outlet": 4,
-    "stories_12m": 70,
+    "stories_12m": 71,
     "multi_outlet_12m": 4,
     "months_12m": 13,
     "last": "2026-12-05",
@@ -973,8 +973,8 @@
      }
     ]
    },
-   "news_30d": 25,
-   "news_365d": 81,
+   "news_30d": 24,
+   "news_365d": 82,
    "latest_news": {
     "title": "참여예산, “Villaggio dei Colori” 프로젝트 건설 현장 시작",
     "title_original": "Bilancio partecipativo, al via il cantiere del progetto “Villaggio dei Colori”",
@@ -1015,12 +1015,12 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 36,
+    "stories": 37,
     "multi_outlet": 2,
-    "stories_12m": 47,
+    "stories_12m": 48,
     "multi_outlet_12m": 2,
     "months_12m": 12,
-    "last": "2026-12-06",
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
      {
@@ -1038,24 +1038,24 @@
       "outlets": 2
      },
      {
-      "title": "리, 자치단체는 참여예산사업 공모 결과 수도권 여러 지역에서 13개 사업을 시행할 예정",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcGYtSlhXZmV4Q2dMNmMtc3prVG9zZkNZTTV0QnFsb2JjVXMyXzY5aUc5SkQ2aU8xdDlZWVJzUGJDdTF6eFpzMDAwb19rTU9fekdrMFBNSmo1YVhZOEdaVkJLbm82SmN1S19heFB0RXZ3YXNod0ZwVEQ3NkZPRGV3cms1UTVRWkl5blpqZDZrWFBMN0NOVTRuVHNYLXdxTExYcnBvTTk4dVoxYVZPbi0xbUJHdmY2MTB0NEU0czJrUUtiSFJHV1NlVklaQy1XZTBrTmZqQ1dBSHp1OFVuSTlFdU9XTVpSdzQ4MURJRkhacERsNnpNLTV3?oc=5",
-      "source": "LV portāls",
-      "date": "2026-12-04",
+      "title": "참여예산 프로젝트 평가위원회에 참여할 시민 대표 투표 요청",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXZ6enVEQ3VRc2FGZGdkTDBRQmw4VlhFX0pZTE5qTUNta1dpMFRqcXg3SFlUMTgyaFFCRm9GUFZsektBX3V1ZUU5WmdSVzl5b3p0MDVNcDNlLXhSWHFCZ29ieU9GVm5PZjNjRW9xcElGUWEtOFRWU0lPeFZLXy03MlNoVQ?oc=5",
+      "source": "irLiepāja",
+      "date": "2026-12-07",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 19,
-   "news_365d": 50,
+   "news_30d": 20,
+   "news_365d": 51,
    "latest_news": {
-    "title": "리가, 2026년 주민참여예산 투표에서 13개 프로젝트 승인",
-    "title_original": "Riga Approves 13 Projects in 2026 Participatory Budget Vote",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ELUF4MUxOTWJQUnduSjMyWnBOYnhoWE9fYkx2ZFA1T2xOMG9oWnE0eThUZGJXOUdPZEk2MXBMLVl5RGlPZXpOekp6bC1fZF9WWllZN3JFYVVFTDFTd1A2Q0VVTmFIRm51WUxjQ3ZB?oc=5",
-    "source": "cwibc.co.id"
+    "title": "참여예산 프로젝트 평가위원회에 참여할 시민 대표 투표 요청",
+    "title_original": "Aicina balsot par sabiedrības pārstāvjiem Līdzdalības budžeta projektu vērtēšanas komisijā",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXZ6enVEQ3VRc2FGZGdkTDBRQmw4VlhFX0pZTE5qTUNta1dpMFRqcXg3SFlUMTgyaFFCRm9GUFZsektBX3V1ZUU5WmdSVzl5b3p0MDVNcDNlLXhSWHFCZ29ieU9GVm5PZjNjRW9xcElGUWEtOFRWU0lPeFZLXy03MlNoVQ?oc=5",
+    "source": "irLiepāja"
    },
-   "activity_date": "2026-12-06",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 244,
-    "multi_outlet": 13,
-    "stories_12m": 322,
-    "multi_outlet_12m": 13,
+    "stories": 247,
+    "multi_outlet": 14,
+    "stories_12m": 325,
+    "multi_outlet_12m": 14,
     "months_12m": 13,
-    "last": "2026-12-05",
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
      {
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 110,
-   "news_365d": 389,
+   "news_30d": 109,
+   "news_365d": 393,
    "latest_news": {
-    "title": "Nowa Sól의 참여예산",
-    "title_original": "Budżet obywatelski w Nowej Soli",
-    "date": "2026-12-05",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ1BuamY0dkhOQUlfcy14X3A1Z1dFVDNjZXozMVV6OUkwaHVFTDFraFVwQVpqS19UYXFmU3JMWmxQS1FmTnlmcVA5YjZsaENwTDNnQnNjNkRzaE9aOHVpTGtJdW14XzJqY3NfWTRQVFpIbXRHR1NIcm55SGRqZTBPR0VTM3FzcmpWOURPMlN6QjV5anY3NWszVWlmd05UbndGajh6R0sxdG94M2hGM0FCMEN4d3h1Tm15ZHhQNVhhYkRNYXFhR0hFZlhVVFJLMHBTb2kzV2ZRSTBxRi15MmxJ?oc=5",
-    "source": "Gazeta Lubuska"
+    "title": "시민예산. 투표 기간 연장",
+    "title_original": "Budżet obywatelski. Głosowanie przedłużone",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aUmw3NUstcGFlMGFYUmdLRkhXRXhvRDUwNVYxTXZoY3RDa0VpTDg4NVJNVjEyRU01NENiWUw0VXBBTTdaam9XZk1hcERmZFR6VmRTS2pEOFlKazJ1alRXeEpyOUJ2N1ZiM25Od2tjWEhTSmdMX294d1VB?oc=5",
+    "source": "Sztafeta.pl"
    },
-   "activity_date": "2026-12-05",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1541,23 +1541,23 @@
       "outlets": 5
      },
      {
+      "title": "\"발라두 인포르마(Valado Informa)\"가 2026년 나자레 주민참여예산에서 가장 많은 표를 받은 프로젝트이다",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnFLLWc2TU9GbGJDbTh1eDBtWENCWWRpWEhoSUJkR2pycTZfc3Ria2xvN0FpZWhDQU1VYmc5Q2drUGFzZjFENDBGUHdPQkdqajNQNjZ1S3VhOFpRU251MzEwU0N3d3VHYW95WEJNTnVDWHhfLXhDWVJfTVQ2UFJpTGdHSm5laExkLXBuUDVKUko2eFhoWERRRG02ZTZVWmRIMXBlVHVSUjRNS1hNbDBURQ?oc=5",
+      "source": "Alentejo TV",
+      "date": "2026-12-02",
+      "outlets": 3
+     },
+     {
       "title": "오데미라, 주민참여예산제 수상자 발표",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDJDeE5fNEZfQWRsVy1UNDdLWkZ5UFJUbTltTGhxemY2Q3NNV2Z1YzJ6eFd6b3ZfajFoYnQxb2xxN2U5VHNVa1FwU3JtclFUZ3M5d2dOQWxodzJCMUVhY2EwS2EwSDJrSkp6VFJicVphamt2bk5yYjhJMEo5R2FXcldMSjJvMnVhUWtnelFub1lYSWgySEk1NnlKM0c?oc=5",
       "source": "Sul Informação Alentejo",
       "date": "2026-11-16",
       "outlets": 3
-     },
-     {
-      "title": "'발라두 인포르마(Valado Informa)'가 2026년 나자레 주민참여예산에서 가장 많은 표를 받은 프로젝트이다",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYS1GOTdMNEVvUzZfR2lvSWlsZkk4TjZrV0VBVWdNenV0dHA2QjZTS1U0UXBrNWlpeUpFdXJRaUJHdWFDWVk1Ti1TWUpyaUxudjNnZUt0dUlRbDVITkZnNEtQNUx5VkxIUG5RQl9BUjRESG9OU1BGd2w1VDYzUFg1THNXbUZzNVNmRUo1Z29EaHAtaEppRi1DZzRYd1Q0R1BOVW1aRkJGVmM0SXVuekNLUHg3NmNjQkVKTVhVQ0lTVW5NOWgyYXRPNFRmS1Q?oc=5",
-      "source": "CM Nazaré",
-      "date": "2026-12-02",
-      "outlets": 2
      }
     ]
    },
    "news_30d": 74,
-   "news_365d": 168,
+   "news_365d": 169,
    "latest_news": {
     "title": "모우라는 주민참여예산제에 대한 세 가지 제안을 투표 단계에 있다",
     "title_original": "Moura tem três propostas do Orçamento Participativo em fase de votação",
@@ -1854,25 +1854,25 @@
    "press": {
     "confirmed": true,
     "stories": 122,
-    "multi_outlet": 4,
-    "stories_12m": 147,
-    "multi_outlet_12m": 5,
+    "multi_outlet": 5,
+    "stories_12m": 149,
+    "multi_outlet_12m": 6,
     "months_12m": 12,
-    "last": "2026-12-06",
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
-     {
-      "title": "시우다드 레알(Ciudad Real)은 참여예산 제안서 제출 마감일을 12월 1일까지 공개",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd1ByVnZYZHRzOWJJNUJmNTROZ0tYbk1FMjFUQ2tQWmtEM1BMWGNZVk9SdHpXRXJnY2VleHVSZm5iVURmdk5JLUhabElxRlpiM3pRbXZyOGpWbHNZaS1maGNRVElLdWhNZ1Y1d0JfTTQ4UWZqT0VIQmRkTDM4Vm5SbW03LThVS3lGV1lEYlhWdGpXNWdYRzMyZVppOUluOXp2VmxuQVZQRmFUTUluajM5SHB0YzMtRjYzVk9TOEphc0ppUFdlM1E0dzV0RHhkZk9GTm5LNUd1Znl5VjlIRWpSVi1NcmIyY0w3ZzNqS0V3ZkpWV0twNlVSR2xWRmJRenlP?oc=5",
-      "source": "Albaceteabierto",
-      "date": "2026-11-18",
-      "outlets": 5
-     },
      {
       "title": "로스 야노스 데 아리다네(Los Llanos de Aridane), 주민참여예산에 대한 22건의 시민 제안에 대한 투표를 시작",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOcG4zZXZRMlB6eFNsT1RVUXlhZS1XZjg1VmdPTDhDLWY5eUx3UkNZN1pMTE9qWU11LU5OTEdTZXAzcW5qOGN4aVpxWWFzbFRNZTRwYzZmWE56STAtb2NsSFdPczlHWFlQbjFaTEp5S1JqQ2RaTU5oWGphMS1VV0lZTUhzNWxzR3VmWlVuTDU0dlV2alB3VjJCMUhnTi04X0k4dUJmc0hPYjNNS0NkT2VKSUU3SnNwNENRNzI5M1hxODlPb2h3cC1YWGxlTXRhRk9rNDRlM1g2Y1pBbGpFcTNESmoxNUhWU3BnQjNNUWNzS0s0bjlOZHZESDk1RHFUQ2VDWmtSczdXeHVxSkJDQmfSAZMCQVVfeXFMTU1PdFpHWUNoTGZoMkpGdE90VlRwa1FER3dweWJRTDlLX2I5WU80bzI2dmd1Q3MzZkRQOFZMREZrNFZodDhKZ0Z6YkdxU3ZtYmE4bmhlSElRM2FBUzBMWFBhX3J5YS1rb295T2NpNEJXWUlGVHVUMUpPS3NIQzZnaDJaOURWZy1KbDYxaGNZc2VxOGk5VTN6RUlrZk12QmVXSHNZNTIyTldYaEpKZjczWmJzQ0piOWI4X19mWTVUNVJLVG8tVW1rOTV1bE8xR1FCeHFMYlVrTzl0eHZPaC1OV3p5a0RFMDRLbjFrT2JGY0hLY0xSRS1Mcm5PbEM5d1pVM1lsUWlkZ05ndnJuWVVQLWZLOEk?oc=5",
       "source": "elDiario.es",
       "date": "2026-12-03",
+      "outlets": 3
+     },
+     {
+      "title": "시우다드 레알, 40만 유로 규모의 제2회 주민참여예산제 시행",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS29EeHhWcEhIeUIxQzI0cWJjNDJ3cVNpcWNld1Q2SWFESXRCaHpsLWR5bVg5Q3NJZ2xfa25BSGpnQXBqWmhsSXhuRGFBVFY3dW82dHR6S3lhZEdJNjZsVjdMUDFrdW4wLV9fWl9GNWtZZkI4OGFTQWlpTndITHZneGlSNERGMkFyZndkX3kwZTY3RUpwZ0dNOWd0WjVwelpzMmdZX3A2VS03V1N0YmZUTlpJTldfak9tWWxQc3piWEloYk5ua3F1SHZxODYzZ3ptMEJsdTdDREE?oc=5",
+      "source": "Europa Press",
+      "date": "2026-11-18",
       "outlets": 3
      },
      {
@@ -1884,16 +1884,16 @@
      }
     ]
    },
-   "news_30d": 131,
-   "news_365d": 337,
+   "news_30d": 134,
+   "news_365d": 340,
    "latest_news": {
-    "title": "126건의 제안이 접수된 주민참여예산이 막바지에 접어들었다",
-    "title_original": "Los Presupuestos Participativos entran en su recta final tras 126 propuestas",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWE0dzRRMV95R2NRM1RtZ0swbGZXZUJEVzlqelBYbmY5YmhUYjFzcFBlcW1CTk8zVG1nY0x2Y054UzJCVVJkVHhPUDZfZlFlNVd5UkduSUk3WHc2OExoa203cUQtdWFQRk5jQkRlODFub01fbkE2b295Y1E4cjNIajl3aDNSVkxUMXgwalpxMlNnSF82MWIySzFEWjMxQUJSVHltdzFlM2RyT0FsSFVLbUNWWGw0bTDSAbwBQVVfeXFMTXE3eTJNbUhBd3BsbG92d2Z6eGZfVVF2cWh6VGx2THVVVEJ3VmpESjdGVlFqYVRjczU3bzVmUVp0ZFhlTGtma1YwcVRib3lfMm4tMDNzNnVpZU9HTGNvVWZwdXQ1TkpzbkZsTGRIV3U0N0pRaTljbWYzUUtFU3FtbTEyTDE2Q296cjVDSXBsWDNab0RnYlJ5a080RTR4S19wZEpQUUcwQzlDRks1dDhEb3c1YnRESlVtZDZTOUw?oc=5",
-    "source": "Las Provincias"
+    "title": "2027년 주민참여예산에 대한 비야마요르 주민들의 요구는 도로 및 접근성 개선, 공원 및 스포츠 시설 개선에 집중되어 있다",
+    "title_original": "Renovación de viales y accesibilidad, mejora de parques e instalaciones deportivas centran las demandas de los vecinos de Villamayor en los presupuestos participativos para 2027",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPMG9aWTFvY2F5UTB6NzVNejVQSENsaE05MzBoQWMxdTU1OFYwWXprOEJrOGdJQ0dDcHZSbkJCZlNKenRtajdfdVMxdWVaajRYZ05yTVdFZXZlQ0w5dE5fZHA5aTF0TElwZk5BX3ZPWExtVV8xajR6VUxOeWw1S01UZERvcGZfSk9qSnBWZ2ZycGlTLVlNeUViV1FHeEF3ZnYtTEZVczNOSlJ0bWFGMkJfdzJmSFp2OWgxSzZDMkRneXNVd3ZwclBodFFrSlNsSGNFTjVIeWFjWnpnZnBsODJFeTZXRk9QcndWelQ3b3ZNdHc3MjQ4Y3lsdVBFaV93Snd3NjE1ZDJLM3hmUm0tZ0xYTVVVYkhVZDkyNWktdUtvc3c3NUNFMGhqTVg1eGhrdlZqdHREdkR6UmUtZ9IBwgJBVV95cUxPQjViak9DZ1NqRndVdlI4UzA4YVhWT1BsZThCdUJFZ2wtNm51V1A1RWItWmE0SWx3Yk9fN2x6YWV0dndPRXB5bmE3T2x4MTJYMVBwdjAwbmpUeTExUHB2dzJMX21HVFU0NEtCUFRnMXhodThkcUZSVnhQSGI2Z3g3R3B1QnFhLS12VUpuTVVoZm5iWTJRYnR5WXRQM1ZyMjI0MWM1WnF2dGlPejdQWDlzNWNXSkFZSGs2NENBc1lOa2FERTZvNk1nbEFMQ2xJa20yMXJvLTRoNENZQ2NXdVhUUk5Da3dZNnNfWmFVT29oYXJkbG0yMTRkR1hQWDVkMEJING05UjMzLVdlajdqdUtDRkVkNUQtaGFaQldZdU82ajl2akNlM0d2RFlOcFJzbDNTVmdyZWNuY3I3enBaSHZOZkV3?oc=5",
+    "source": "Salamanca Diario"
    },
-   "activity_date": "2026-12-06",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2080,23 +2080,23 @@
     "multi_outlet": 8,
     "stories_12m": 63,
     "multi_outlet_12m": 8,
-    "months_12m": 5,
-    "last": "2026-11-30",
+    "months_12m": 6,
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "새로운 정류장, 펌프 트랙 및 스포츠 공간: \"2027년 공공 예산\"의 우승자, Ternopil에서 결정",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFF6S2pDVEcwMElXcGs0NDRUal9ERzRUeGJwNDR2dVBfalNEZHFEUHdNSGJSX1ROWENTcVA2YmRlbUd0bmhQZjQzdFZzeHVPdUJrcE0yWkJ4anpucGI0bkVTcEFkRTVXZE9zU2lxZWgzdVFwQUpnTDB2Tm9VendFLWlkcklhRGttZDVaakhfZ3BBeXdsbFJ3Rk4ycnBuT0ZKLU9ybTIyQTFnUkRaRXNlMXBCbUI2bzkweVBiSFlDZ0VKRlBQb3BsZVFhZVpaV1ZPb1J5T2wyVnBVd9IB2AFBVV95cUxQWmRBUThjeDRTb3hGRjZ1U21FaFE2S09Va21GUUI3b2VzUjhzc0FjdVhrZnJhZlA3T284LXpYbmdyeS1hZWR3UWl3a0w5R0JjS1B3dlhpLXF5S2NyMVFiR1oyX0QzR2hkT2FfOGdvUHlxTTNmWVg2N1VUUzI3TDQ0ZDhfMFk4eEJ0QS1nYkUtWncwVXF5QnVPOEkzdEpkQzBqM1pURUV3U2lORUpCZW5JOExzVV9hWkZXdm9ZSkJrM2ZidkhmZDhYLVlyZ2NSeU5HLTJfazR3T0E?oc=5",
+      "source": "Терен",
+      "date": "2026-11-20",
+      "outlets": 3
+     },
      {
       "title": "Ternopil에서는 어떤 공공 예산 프로젝트에 투표할 수 있나요? 목록",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmpyYzFMYnB1OHpJejlNVXg4ZVg2SmFHZHZxUXBzWXVRSUZYQ29nZWd2eVZWeTdmUkNoM3poQ0tJdGV1OTFSeGVObVNMSmVFMzhoNDFOdTJfRFRjbTg0dmx4bURObENHQ0RvdUNpQVVvLUdNTUJydm5TOWdmNG5nWWZIWVkzMVRkNlFXaERxeldpbkdwcU9ldlZyVGNJLXAxb21SUTIxbjE?oc=5",
       "source": "Новини Галас",
       "date": "2026-10-31",
       "outlets": 3
-     },
-     {
-      "title": "Ternopil의 2027년 공공예산 우승자 결정",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcFp4Q0E4clAwekVNZUI4WEcwcUJWQU1CME1SZGdoUTl0OEx6WURkTC15THR3cVBlR1dEQk1oN3g5amJlWkx4VGJGd0NSQWprWUxVVlV5STQ5N0JxeVZMSjc4VnlCdVVWRkkxdUJURnBQanNZTFRIak93VmdCdXVUekhxcW1IU21ZT2FhVFNFOFo5VlFxV0Y5N3BRSdIBoAFBVV95cUxPN1duOXlOQWZKWWlpZTNQTEtXNkxib25LU3FMdWtqR0xzVTlGU1d4TkVmbGFNWDFkWFY0Uk1jdlBPaUgyTlFObVd5Nkp3M2phWHBHaE1FMkJEODdMUktRV3pFaFBaR3JCSi1CS0NxdzRrMWJma0ZYUUJ5MWlzRWd1ZndQRXJUMWVwS3dsWHppa1NUdGZJcTVvV0sta1FOcDVw?oc=5",
-      "source": "TeNews",
-      "date": "2026-11-19",
-      "outlets": 2
      },
      {
       "title": "Ternopil의 공공 예산 중 가장 많은 표를 얻은 프로젝트는 무엇입니까?",
@@ -2107,16 +2107,16 @@
      }
     ]
    },
-   "news_30d": 35,
-   "news_365d": 101,
+   "news_30d": 34,
+   "news_365d": 102,
    "latest_news": {
-    "title": "두보비아지우스카 공동체에서 공동체예산의 승자 결정. 쿠릴리우카 마을에 추모의 거리, 조성될 예정",
-    "title_original": "У Дубов’язівській громаді визначили переможця громадського бюджету: у селі Курилівка облаштують Алею пам’яті",
-    "date": "2026-11-30",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVEJSenZqb3RvSWFJSUpHWDNrM2JKQ2RSdS1ia2NyMEFvcVFPNDBnZG4yZHd5OS1fT1JFamFqN0ZpSTc1N1RIUzRWUTJ3R08wdXRkR0VGU09GYUE?oc=5",
-    "source": "Данкор онлайн"
+    "title": "'e-테르노필', 전자 청원 및 시민예산: 2026년 도시 디지털 발전의 성과",
+    "title_original": "«е-Тернопіль», електронні петиції та Громадський бюджет: результати цифрового розвитку міста у 2026 році",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TVHdDZjRpd3N4anl0MkJPUzNRMmRBOHZYeW42UkNKVnJTamh4Si03WnlhOC1MX3NVX3FhYV9JWEo4bmpZc2xHaGczUUdBM0tqTkxTV3pYNA?oc=5",
+    "source": "ternopilcity.gov.ua"
    },
-   "activity_date": "2026-11-30",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -2290,7 +2290,7 @@
    "name_en": "Bolivia",
    "name_ko": "볼리비아",
    "region": "South America",
-   "tracking_status": "monitoring",
+   "tracking_status": "reported",
    "base_signal": "원문 근거를 찾는 중",
    "base_signal_date": null,
    "primary_source": null,
@@ -2307,20 +2307,34 @@
    ],
    "seed_status": "monitoring",
    "press": {
-    "confirmed": false,
-    "stories": 0,
+    "confirmed": true,
+    "stories": 1,
     "multi_outlet": 0,
-    "stories_12m": 0,
+    "stories_12m": 1,
     "multi_outlet_12m": 0,
-    "months_12m": 0,
-    "last": null,
+    "months_12m": 1,
+    "last": "2026-12-07",
     "window_days": 183,
-    "evidence": []
+    "evidence": [
+     {
+      "title": "참여예산에 포함되지 않았더라도 라파스(La Paz) 학교 옆 부지에서 공사를 진행할 전망",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTGNSUm9hQ3c3RUpsT1p2ZUJZSVdhQzFMbVJMclVjVndwSG5FTEk2R0lRWjBvLVZtUEh4Xy15Yk56Z2s3V2RTOThvcGVCUDRqQmVVS0h0cE42TXd2VXB0ZThaZU15cUhNQXAwVWxXVHVkQlE5WEZIRVRXQjl4SDVVdXdkblVrYTVEcjM1S0xRampXTXZHbllZZTlvYXNEV2VGZFNTQWJsS3hZZDBEYXhMSEJSMjR4czFYTFVOY0taM0xrWHB0TWxGRjNJR3NpRjFMYTlQVHdB?oc=5",
+      "source": "Voces de Cuenca",
+      "date": "2026-12-07",
+      "outlets": 1
+     }
+    ]
    },
-   "news_30d": 0,
-   "news_365d": 0,
-   "latest_news": null,
-   "activity_date": null,
+   "news_30d": 1,
+   "news_365d": 1,
+   "latest_news": {
+    "title": "참여예산에 포함되지 않았더라도 라파스(La Paz) 학교 옆 부지에서 공사를 진행할 전망",
+    "title_original": "Actuarán en el solar anejo al colegio La Paz aunque no haya salido en los presupuestos participativos",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTGNSUm9hQ3c3RUpsT1p2ZUJZSVdhQzFMbVJMclVjVndwSG5FTEk2R0lRWjBvLVZtUEh4Xy15Yk56Z2s3V2RTOThvcGVCUDRqQmVVS0h0cE42TXd2VXB0ZThaZU15cUhNQXAwVWxXVHVkQlE5WEZIRVRXQjl4SDVVdXdkblVrYTVEcjM1S0xRampXTXZHbllZZTlvYXNEV2VGZFNTQWJsS3hZZDBEYXhMSEJSMjR4czFYTFVOY0taM0xrWHB0TWxGRjNJR3NpRjFMYTlQVHdB?oc=5",
+    "source": "Voces de Cuenca"
+   },
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -2359,7 +2373,7 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 58,
+    "stories": 57,
     "multi_outlet": 3,
     "stories_12m": 76,
     "multi_outlet_12m": 3,
@@ -2390,7 +2404,7 @@
      }
     ]
    },
-   "news_30d": 12,
+   "news_30d": 11,
    "news_365d": 83,
    "latest_news": {
     "title": "지대추구에 대한 논쟁: 탈출구로서의 참여예산제도와 공공은행",
@@ -2755,12 +2769,12 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 13,
+    "stories": 16,
     "multi_outlet": 1,
-    "stories_12m": 16,
+    "stories_12m": 19,
     "multi_outlet_12m": 1,
     "months_12m": 4,
-    "last": "2026-12-01",
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
      {
@@ -2771,31 +2785,31 @@
       "outlets": 2
      },
      {
-      "title": "쿠엥카 주민참여예산에서 8개의 스포츠 관련 제안이 최종 투표에 오른다",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPanpsVkRDeUxaQzE4Z0V0MDFaQ2pFc0xlVTVfc1ZwVTJwR28wVjFjamhWM25HUlVBekhfZlZyMlQtaDBmSGRtamo5ZTVla1ZXUVBMakxlV1ZtdUoxNEtGRVlZdXdCWG91Vi1PaG9MZDJkMnFLT01GNDV2anc4eTAtUEZndVhCZGUyR05UcWZHbEhnUU9FMnNQUlEyLWFwSlRkNkV6Y0M2NG1pRURKLXJKOFg3QjduVEp4M1NyTHVSTmJyVS1aVnhBQnZBUHBMNE1aUk5WM3l0VWs4dmRpdEd0QWhnQ1hfVEptZWpEeXhBMEw?oc=5",
-      "source": "El Deporte Conquense",
-      "date": "2026-12-01",
+      "title": "라 멜고사(La Melgosa)의 주간 보호 센터 및 쿠엥카(Cuenca)의 기타 에스컬레이터: 주민참여예산제 수상작",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX2RTdklueFFKTjl5LXI3eXhnRzdkekVTU0tIMUVlU09uQncyQ1lteW1HZWdka1FpVWZwSzN2ZzJhRmN2ODFIS2o3U2ozT29PQXV6VDVEeHU1NkIyaTNxcnBxWUxLVm42ZmRyV3VXaTVsdkxxSFlJX2I4aW9BNVZRcUIxdThFUUF0ejlhSVA5aVI3U3RsZ0pPYWFyT21UOUZNanNCWTVROTZBQ3FXdWVRdFRFWVlSQV9ZYTBveFg3UlRQWlNTYzlkZGl4c0hXY0tVc2ZXblcwbnM1cDdnelViOE9zeEh3dGlNNHBqeUJCMlJJVzZ6c3BfR0FZcWd3dGx5TGVjaTFOODdHX3pmbUpIVE1qOVN1Z9IBlgJBVV95cUxOX2RTdklueFFKTjl5LXI3eXhnRzdkekVTU0tIMUVlU09uQncyQ1lteW1HZWdka1FpVWZwSzN2ZzJhRmN2ODFIS2o3U2ozT29PQXV6VDVEeHU1NkIyaTNxcnBxWUxLVm42ZmRyV3VXaTVsdkxxSFlJX2I4aW9BNVZRcUIxdThFUUF0ejlhSVA5aVI3U3RsZ0pPYWFyT21UOUZNanNCWTVROTZBQ3FXdWVRdFRFWVlSQV9ZYTBveFg3UlRQWlNTYzlkZGl4c0hXY0tVc2ZXblcwbnM1cDdnelViOE9zeEh3dGlNNHBqeUJCMlJJVzZ6c3BfR0FZcWd3dGx5TGVjaTFOODdHX3pmbUpIVE1qOVN1Zw?oc=5",
+      "source": "Cadena SER",
+      "date": "2026-12-07",
       "outlets": 1
      },
      {
-      "title": "쿠엥카시는 주민참여예산에 대한 28건의 제안을 실행 가능하다고 평가하고",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDdWMXhidEl2ejM3R0t2S3VuY0NHbU5GU2YyakFoWU11eEREbFBEX012OWpHRlA1cTRTQXNqY1ZCQnFKRUwxZDhxNXNzVGxlRUxWT1ZyTm8yMVZfZUFDTks1R0pGVVpYZHI3cGh3TVJpdzJ2X2wtcnQxd0RKUWdrSXNsY0tvYm02eG1fRENuUGVsNk5PMjJ1TlUyZGFKam41cWJBemZoR2EyMlU5b1g3VEo5TXFkUDhLZmwycC1ZSFl6WnVWTEtSV3ZrRG1mNlnSAc8BQVVfeXFMTVg3VjF4YnRJdnozN0dLdkt1bmNDR21ORlNmMmpBaFlNdXhERGxQRF9NdjlqR0ZQNXE0U0FzamNWQkJxSkVMMWQ4cTVzc1RsZUVMVk9Wck5vMjFWX2VBQ05LNUdKRlVaWGRyN3Bod01SaXcydl9sLXJ0MXdESlFna0lzbGNLb2JtNnhtX0RDblBlbDZOTzIydU5VMmRhSmpuNXFiQXpmaEdhMjJVOW9YN1RKOU1xZFA4S2ZsMnAtWUhZelp1VkxLUld2a0RtZjZZ?oc=5",
-      "source": "LaCerca.com",
-      "date": "2026-12-01",
+      "title": "쿠엥카, 주민참여예산으로 라 멜고사(La Melgosa)에 데이케어 센터를, 세로 몰리나(Cerro Molina)에 에스컬레이터를 설치할 예정",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMTZrdWNuU2RaTERXOTlOQ1RNRmdjbUItS1ktb1dnRFNrSW5HWjk3S25YYlMtNkNKQ2UzYmcxWVRxMTB3Q094c2NROXFtZjF5bTBvZEdNQzU0UEtsdlhFWVEtTEY0YzIxVkpKVVg1NjJOZkFSMmp2RjhPeXF4UFZyZGN2bHdHTGZaSkRONUtlUHoyWC15YkJQLUQ0TGhuQnhzdDROaU9uLTE0SmJDSDJpOHRrMEVFYzBtSEZTcGkzSkk1aGoxd1lTWFNaeFoybmZuYTFScEJRLWxqd2dic3F2RUZMWlgtaVE5?oc=5",
+      "source": "Liberal de Castilla",
+      "date": "2026-12-07",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 14,
-   "news_365d": 17,
+   "news_30d": 17,
+   "news_365d": 20,
    "latest_news": {
-    "title": "쿠엥카 주민참여예산에서 8개의 스포츠 관련 제안이 최종 투표에 오른다",
-    "title_original": "Ocho propuestas deportivas pasan a la votación final en los Presupuestos Participativos de Cuenca",
-    "date": "2026-12-01",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPanpsVkRDeUxaQzE4Z0V0MDFaQ2pFc0xlVTVfc1ZwVTJwR28wVjFjamhWM25HUlVBekhfZlZyMlQtaDBmSGRtamo5ZTVla1ZXUVBMakxlV1ZtdUoxNEtGRVlZdXdCWG91Vi1PaG9MZDJkMnFLT01GNDV2anc4eTAtUEZndVhCZGUyR05UcWZHbEhnUU9FMnNQUlEyLWFwSlRkNkV6Y0M2NG1pRURKLXJKOFg3QjduVEp4M1NyTHVSTmJyVS1aVnhBQnZBUHBMNE1aUk5WM3l0VWs4dmRpdEd0QWhnQ1hfVEptZWpEeXhBMEw?oc=5",
-    "source": "El Deporte Conquense"
+    "title": "라 멜고사(La Melgosa)의 주간 보호 센터 및 쿠엥카(Cuenca)의 기타 에스컬레이터: 주민참여예산제 수상작",
+    "title_original": "Centro de Día en La Melgosa y otras escaleras mecánicas en Cuenca: ganadores de los presupuestos participativos",
+    "date": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX2RTdklueFFKTjl5LXI3eXhnRzdkekVTU0tIMUVlU09uQncyQ1lteW1HZWdka1FpVWZwSzN2ZzJhRmN2ODFIS2o3U2ozT29PQXV6VDVEeHU1NkIyaTNxcnBxWUxLVm42ZmRyV3VXaTVsdkxxSFlJX2I4aW9BNVZRcUIxdThFUUF0ejlhSVA5aVI3U3RsZ0pPYWFyT21UOUZNanNCWTVROTZBQ3FXdWVRdFRFWVlSQV9ZYTBveFg3UlRQWlNTYzlkZGl4c0hXY0tVc2ZXblcwbnM1cDdnelViOE9zeEh3dGlNNHBqeUJCMlJJVzZ6c3BfR0FZcWd3dGx5TGVjaTFOODdHX3pmbUpIVE1qOVN1Z9IBlgJBVV95cUxOX2RTdklueFFKTjl5LXI3eXhnRzdkekVTU0tIMUVlU09uQncyQ1lteW1HZWdka1FpVWZwSzN2ZzJhRmN2ODFIS2o3U2ozT29PQXV6VDVEeHU1NkIyaTNxcnBxWUxLVm42ZmRyV3VXaTVsdkxxSFlJX2I4aW9BNVZRcUIxdThFUUF0ejlhSVA5aVI3U3RsZ0pPYWFyT21UOUZNanNCWTVROTZBQ3FXdWVRdFRFWVlSQV9ZYTBveFg3UlRQWlNTYzlkZGl4c0hXY0tVc2ZXblcwbnM1cDdnelViOE9zeEh3dGlNNHBqeUJCMlJJVzZ6c3BfR0FZcWd3dGx5TGVjaTFOODdHX3pmbUpIVE1qOVN1Zw?oc=5",
+    "source": "Cadena SER"
    },
-   "activity_date": "2026-12-01",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -2958,12 +2972,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 231,
-    "multi_outlet": 24,
-    "stories_12m": 293,
-    "multi_outlet_12m": 24,
+    "stories": 238,
+    "multi_outlet": 26,
+    "stories_12m": 300,
+    "multi_outlet_12m": 26,
     "months_12m": 13,
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "window_days": 183,
     "evidence": [
      {
@@ -2989,16 +3003,16 @@
      }
     ]
    },
-   "news_30d": 186,
-   "news_365d": 332,
+   "news_30d": 196,
+   "news_365d": 342,
    "latest_news": {
-    "title": "두랑고 공공사업국, 2027년 주민참여예산 사업을 1월부터 시작",
-    "title_original": "Obras Públicas de Durango inicia en enero los proyectos del Presupuesto Participativo 2027",
-    "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUJ5NkZ3VmlZcnNfXzF6QkhRcW4tNHdsaFk3Z2d1WGFxVzdPU1V6bWRsaS1YbWs0eXJvQ1FzbF9zbnd6MUhuTHFjdUtlWkJYMVF2TXZTcUNpbmdPVG1fS1hNMHBXbEdNbUJGT0lEYXpkaVE2VGFxQ2RwbjVDME1xaF96MTRnZmhsX3NPUW5ZTDJKSUJOMlFrRjVWeFdKUlkxSkswWno0R2haUXF0dldzbzh5Zk5BS3NaV21ZQ3JXVGVDS2RGSFp6MXAxcXk4dGowVmlERmV3?oc=5",
+    "title": "도시 및 교육 인프라 프로젝트가 주민참여예산의 대부분을 차지 - 엘 솔 데 두랑고(El Sol de Durango)",
+    "title_original": "Proyectos de Infraestructura urbana y educativa dominan Presupuesto Participativo - El Sol de Durango",
+    "date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZE0yQTZMRTg4T3lpNUtiTnIzWk9OOFdrVTZYMmRjSXJFcWZBUWE0ZXJ1ckZ3NWlwN1ZKYXB1VUhicDUwS3gzVU41a1lDWW1DLVQ3b1NoUTFGVVpsc05Nemhjd243UHJHNkxCTVc5Vjh3RFkwaWduRS1YVkllcUEyZ0hmRnRxSWNKcXV5S0RtQzBmenZlRnVwVWQxTUx3U0NudXFUWHJsOFpneEJYYUxWY3hBdVhRQ0syY255Q2F2Vk10NkpiZFZkeHpn?oc=5",
     "source": "El Sol de México"
    },
-   "activity_date": "2026-12-07",
+   "activity_date": "2026-12-08",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -4022,12 +4036,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 234,
-    "multi_outlet": 59,
-    "stories_12m": 293,
-    "multi_outlet_12m": 66,
+    "stories": 238,
+    "multi_outlet": 61,
+    "stories_12m": 298,
+    "multi_outlet_12m": 69,
     "months_12m": 13,
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "window_days": 183,
     "evidence": [
      {
@@ -4038,31 +4052,31 @@
       "outlets": 21
      },
      {
+      "title": "미추홀구, 주민참여예산 4.3억 투입해 공원 새단장",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQVUdybnVDQ0lSNmVhVFpXRE1WTkJhbXlQOHE4SS1iUDljT3k0MkFMNlR6UE8tX0hNRGZSeXhlYThUdjA4Y0FfVUM5c2JnYmFaX3ZGS01jSXE3NVJvMkhubkVkQy0?oc=5",
+      "source": "서울경제TV",
+      "date": "2026-12-08",
+      "outlets": 15
+     },
+     {
       "title": "완도군, '주민참여예산위원회' 출범...재정 운영 투명성 높인다",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WXhQbmUyc0ZrNDJFUkw5X1JhRF9LVHVvb1doZFBiM1dhUHNkSS1fMzF2YTBkMUUwYVp1V1g0UG9WNHFVbUdMcGk2X1lBMWQ3QV9vMHF4ZXV3YjZRY05Sdg?oc=5",
       "source": "메트로신문",
       "date": "2026-11-19",
-      "outlets": 14
-     },
-     {
-      "title": "나주시, 주민참여예산위원 모집",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ReXdweXIwUWFObE1XZzJFWGF2bFVZbXVJLUw4eTFBSWdabGdOS0tDRzRaRERBS1N1M0oxaGhKOGpPSHRwWnA2dFE3WVVjcHJSdERGcVE2X0VNVEdwUTVVYjdmdERrQXhGejNEMQ?oc=5",
-      "source": "나주투데이",
-      "date": "2026-12-04",
-      "outlets": 12
+      "outlets": 15
      }
     ]
    },
-   "news_30d": 202,
-   "news_365d": 487,
+   "news_30d": 235,
+   "news_365d": 521,
    "latest_news": {
-    "title": "미추홀구, 주민참여예산으로 공원 환경 개선 추진",
-    "title_original": "미추홀구, 주민참여예산으로 공원 환경 개선 추진",
-    "date": "2026-12-07",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkeXFtSjBvblY3Rmd3SGJ0ZnE4QjdMaC1UcmpJVktWa3Vxa1pHT09EYW1Tc19yaWw2bXFrSzF4UExwZnFwQTF0SXlXQV8wZUc1LXpvWDNGU01IWDJrVElkNUQ4cnc4a012YWh4amtEc2J1OVVHRG9uanJTWGw?oc=5",
-    "source": "코리아 이슈저널"
+    "title": "제천시, 2027년도 주민참여예산위원회 위원 24일까지 공개 모집",
+    "title_original": "제천시, 2027년도 주민참여예산위원회 위원 24일까지 공개 모집",
+    "date": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKQ0Z6WGYxTFJDaFVyQ3E1NTBkelJ0czRJRURIU3pkSmY1bkY5bnRnWWRVLXZNSktGYkExZ1ZBNW1vZ1A2cVBCOWJQTTlTOVRwOGlJVUhZNGpNaVdaSkVjdVBfV3hRVF9HTDZxVnNLamvSAXBBVV95cUxQSkNGelhmMUxSQ2hVckNxNTUwZHpSdHM0SUVESFN6ZEpmNW5GOW50Z1lkVS12TUpLRmJBMWdWQTVtb2dQNnFQQjliUE05UzlUcDhpSVVIWTRqTWlXWkpFY3VQX1d4UVRfR0w2cVZzS2pr?oc=5",
+    "source": "내외뉴스통신"
    },
-   "activity_date": "2026-12-07",
+   "activity_date": "2026-12-08",
    "registry": {
     "participedia": 2,
     "participedia_verified": 0,

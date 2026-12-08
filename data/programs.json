@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T02:34:48.904327+00:00",
+ "updated_at": "2026-12-08T07:07:39.199440+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-07T02:34:48.904327+00:00",
+    "checked_at": "2026-12-08T07:07:39.199440+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-07T02:34:48.904327+00:00",
+    "checked_at": "2026-12-08T07:07:39.199440+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -343,6 +343,12 @@
    ],
    "related_news": [
     {
+     "title": "오마스타디(OmaStadi)는 헬싱키를 더 나은 도시로 만든다. 주민참여예산제에 대해 알고 계십니까?",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDA5TFNfX1NGZjdXV1BEY29FeV85ejZseldkUFZJVFQ3LVBHQkdLV3VMLWZ2S1B1VXpBeFNnSnB0ZE9Qd1lqLU8xOVRYaEJjVDM5a3hIYlhZekJiRVJ4U09MLTZTSjU5aEVqdEw5dGZuUVdlSl83OS1zTllqbTlHT3RuTVQySGJqb29vVmlMYXI5RzlMSk9yQ3FlSFBfZmVpZFE?oc=5",
+     "source": "Helsingin kaupunki"
+    },
+    {
      "title": "헬싱키 사람들, OmaStadi의 젊은이들을 위한 사우나, 녹지 및 활동에 투표",
      "date": "2026-04-10",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0xTLUc1NmNWWURheHE5S3p3NzczYjNaTHVWX0VJZmF0bkZHQXFxbFVnRF9IS1IwdllBY3kwc0Znd1U1b09oN1VJZmI3WE84N0phQlJ5MkozOVJCU3RGaVRVVFNPN3gwM1YyWFA2NDJEd2NHSTY3V3cxOWJweVRVX2g5VndOZjFaRDgzWk9Rb1c1OWZ0MGttNm9CTi1yN2luZkRXbldYczRaRWY5MGRjLXdzTGlxVXhsREl2bVU1eDNHLU5jcEI5SUFwcDdnenhJR0JKUnlxRndjQkJVNjFGTXlB?oc=5",
@@ -355,7 +361,7 @@
      "source": "Helsingin kaupunki"
     }
    ],
-   "latest_signal_date": "2026-04-10"
+   "latest_signal_date": "2026-12-04"
   },
   {
    "id": "fra-paris-bp",
@@ -400,6 +406,12 @@
    ],
    "related_news": [
     {
+     "title": "아이디어 도출 워크숍 3 – 주민참여예산 – 파리 17구청 – 2027년 1월 23일",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTDhxV3hBeXlXQnN6bVd3T09GQmVnZ19NQUtGd1F3MjlraDF4dDZVY1QzUDlIV1d5d2RQc3cxRlk4cEVnRmxYYWVyZ3BkWkp6Rk16bE1TMzZnSUlQQmRMc1BtODRzQ2tDUmJDY2ZBZzhNRnJTR1ZhQW5wU2xtdlpSZENHRU5USG1IdGpmX0lQaFVPRmZGQ0ZQcEFkMTc5aXZXY3dvWm1zVzhNSnZlU1lOeXlCa05BbTl1MVdPcjBBX25mUE12eFM4d2swYjJ6YVFCRWxaNnQ3aDFldGNE?oc=5",
+     "source": "Unidivers"
+    },
+    {
      "title": "Seyssinet-Pariset. 개발사업부터 시민행사까지, 주민참여예산이 진화하고 있다",
      "date": "2026-11-28",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckotSVY2MW9iVU1ZYXR6N0FVeUU2N1pxQUdySmxZSVlrR0NPZ043eWxELWNyYXVCbFBpU3ZZa0xtS0dEZGltN0JTNlVUVlFBZjl5RkEwZmRnSXRjdEJraDdTampuOTVKM0tUWWltalYxNU1tTnB5UXY0SGJ6NXozSVQ3UzBSZjhTMUpHYnVHWWNCWkQ2eHRnSmhjNlF0WWVJUHU4RkZSR2xDNUlpcVE2bWZLWGExek5KWGFwckdzZVZIQ2JxdGFfZi1ER1FNYy1JSEtBOVJYUGZRSUthUHc?oc=5",
@@ -412,7 +424,7 @@
      "source": "Paris ZigZag"
     }
    ],
-   "latest_signal_date": "2026-11-28"
+   "latest_signal_date": "2026-12-07"
   },
   {
    "id": "esp-madrid-decide",
@@ -1260,6 +1272,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "코스비히, 시민예산 편성 계획: 예산, 경기가 좋을 때만 편성",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmI4di1QMnFBLW5FVS05bHB0MGJSdlpJOVZLblJnU0pxZU4xLTBEMnFYTDNtdENDOG9BSzlqeno0a0lVb3p0MkFkWW1xMzV1V0xXdFpmc1JsQV9ZWVNsMVlzeUo2N1pRMVFQZDQyd2IwYjF5X1JJTEVwdzRYTXJwU213V1ZrcEdsbFNTSGRIcWFob0E1Y1VYSVNncm1QaFl2LXcwMXJTRmdlRnds?oc=5",
+     "source": "Die Sachsen News"
+    },
+    {
      "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
      "date": "2026-12-04",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
@@ -1270,15 +1288,9 @@
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
      "source": "Radio Potsdam"
-    },
-    {
-     "title": "신규 프로젝트를 위한 30,000유로: 귀스트로, 시민예산을 위한 아이디어 공모",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYldSUmhVMk1SYjZXdUtLVFNvTHlmYzJwa1hlaTEzV0R0SExPbTZ0X0NDaGxHZ0d6SDB3cTdsS0lmSDJ2elZJQnVCVlo5eUJtcVFfREpOSFlYMzd6dVJQR0swdHNhMzVHZUJremM2OG9Od0tHb1lLWTNveE9qRUMyendpU2xDUnd5V2hYdHJUdE9XaU56SEtmeDRtQUcwS1ZqLTJZQlpjU2Q4RUpYazU0TU5FcFJOTEhicFdISkFjWWlZNmk4ODYwcFZxUEFpWm16dDl5N1F2Rnh3WTZjVVFnS3VB?oc=5",
-     "source": "Nordkurier"
     }
    ],
-   "latest_signal_date": "2026-12-04"
+   "latest_signal_date": "2026-12-07"
   },
   {
    "id": "ita-school-pb",
@@ -1317,16 +1329,16 @@
      "source": "Emilia Romagna News 24"
     },
     {
+     "title": "2026년 참여예산: 12월 23일까지 제안, 이후 온라인 투표",
+     "date": "2026-12-02",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWHhsM3N6azRZbGlQaWdEaFlDamo1VDhqMDc3YnM2OGhxMDFnOHVvSmY5SGlaTlBmM3BUczB0U3lnNC11N2lySVp3UE1rdExsSXVpUkVITnZyYnZURXJGUy0yazNNbGdoekFfampwMFdVckxtenhDYnZNZGVVMFZjS1ktYlU4Umh4NXllUlc4WnVYc0UyZUpNcXdqaGtnMUJfbW44SldIc3ZsRWd3aGZtS25VNVBRRXJPS2lfY2dLRjFnMFU?oc=5",
+     "source": "Lo Strillone News"
+    },
+    {
      "title": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXhycFE4YjRBZGxWUE5sTWpDUVQ4ZXpzdjd0cUZ6U3BRUzVNLXE1VFZkR0R0OXpBV2N5cTNaRXhZT19RQ3ZRMGU2TktPTnhSblJpS1RLUW1iMGxIYTN1M3pRUzRVN3EtLXRIVGFSeHJsYlJuU3ZKVjFKVHZUM1dmdF9ZWV9hak91RWRadFNhdDdYQ3J1eTRnVEdQaVB5S0lSeFJWcDE5OG1yT2JBSTRFaUl3?oc=5",
      "source": "Valdarno Oggi"
-    },
-    {
-     "title": "캄포바소, 2026년 참여예산: 제안서 제출 시작",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUJJVnp2Q2gyOXdsaHBnT09Yb2taMHFDMmdUU1lOTnF4R0Y0NUFYY3RfeFA3M2lWRHNGaDRkREg5NFJ3U0MzQTBVcktKdHhRVnVNOW1NbFJlNTFwd19lSjlyOVRwLWRXQXREa1ZnLV9GQXhRZXN6bzJvZkF5aUNEc084UEdmOHBjVy1oWWUzNDItSXVyM3pZYWZINW1Idkg3aHd1UEZ3blpMM2k4VERRX192bkNDal9CRHZ3?oc=5",
-     "source": "Quotidiano del Molise"
     }
    ],
    "latest_signal_date": "2026-12-05"
