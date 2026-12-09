@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-08T07:07:39.199440+00:00",
+ "updated_at": "2026-12-09T05:51:07.511573+00:00",
  "source": "Participedia",
  "source_url": "https://participedia.net/",
  "count": 240,
  "by_iso": {
+  "USA": 18,
   "HRV": 1,
   "GBR": 72,
   "BRA": 18,
   "PRT": 6,
-  "USA": 18,
   "KEN": 4,
   "POL": 3,
   "ITA": 18,
@@ -52,6 +52,19 @@
   "DOM": 1
  },
  "items": [
+  {
+   "id": "13361",
+   "title": "The Peoples Money: NYC's First City-wide Deliberative Participatory Budgeting Process (2022-2023)",
+   "city": "New York",
+   "country": "United States",
+   "iso3": "USA",
+   "lat": null,
+   "lon": null,
+   "verified": false,
+   "completeness": "stub",
+   "updated": "2026-12-08",
+   "url": "https://participedia.net/case/13361"
+  },
   {
    "id": "14987",
    "title": "\"School Participatory Budgeting - a tool to foster school democracy\" - international report",
@@ -168,19 +181,6 @@
    "completeness": "",
    "updated": "2026-03-22",
    "url": "https://participedia.net/case/14803"
-  },
-  {
-   "id": "13361",
-   "title": "The Peoples Money: NYC's First City-wide Deliberative Participatory Budgeting Process (2022-2023)",
-   "city": "New York",
-   "country": "United States",
-   "iso3": "USA",
-   "lat": null,
-   "lon": null,
-   "verified": false,
-   "completeness": "stub",
-   "updated": "2025-08-21",
-   "url": "https://participedia.net/case/13361"
   },
   {
    "id": "14405",

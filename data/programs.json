@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:07:39.199440+00:00",
+ "updated_at": "2026-12-09T05:51:07.511573+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-08T07:07:39.199440+00:00",
+    "checked_at": "2026-12-09T05:51:07.511573+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -211,7 +211,7 @@
     {
      "title": "The Peoples Money: NYC's First City-wide Deliberative Participatory Budgeting Process (2022-2023)",
      "url": "https://participedia.net/case/13361",
-     "updated": "2025-08-21"
+     "updated": "2026-12-08"
     },
     {
      "title": "NYC Participatory Budgeting: The People’s Money Initiative",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-08T07:07:39.199440+00:00",
+    "checked_at": "2026-12-09T05:51:07.511573+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -406,6 +406,12 @@
    ],
    "related_news": [
     {
+     "title": "아이디어 워크숍 1 - 참여예산 - 파리 17구 시청사 17구 시청 - 2027년 1월 13일",
+     "date": "2026-12-08",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXNJQS1RQWJoUk8tQThyRG8xZko3enlFYkdLMjNtb21xcWNsdUdXSjdlU3pOYlpWVVVSY2c5cmE2UDJyV2U0d19JV1BDTmc3Q1Y1VVFacml4eU9BQnRHR1JjNm0wbFdRb19MVGZuX0V4WU56RlVxVzg1M3F0VUJ1RGozQkNQcHlTZ0tOeVNVcnRadDlwTFROdEVBekZyaGpyWmJOR25EcGxFU1EtclpvSFdodEIxMXRlWkpVQWlxamhnTGRJVHpjYWVDcXE1RGdPdWJjWGFkcWZmWHV0?oc=5",
+     "source": "Unidivers"
+    },
+    {
      "title": "아이디어 도출 워크숍 3 – 주민참여예산 – 파리 17구청 – 2027년 1월 23일",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTDhxV3hBeXlXQnN6bVd3T09GQmVnZ19NQUtGd1F3MjlraDF4dDZVY1QzUDlIV1d5d2RQc3cxRlk4cEVnRmxYYWVyZ3BkWkp6Rk16bE1TMzZnSUlQQmRMc1BtODRzQ2tDUmJDY2ZBZzhNRnJTR1ZhQW5wU2xtdlpSZENHRU5USG1IdGpmX0lQaFVPRmZGQ0ZQcEFkMTc5aXZXY3dvWm1zVzhNSnZlU1lOeXlCa05BbTl1MVdPcjBBX25mUE12eFM4d2swYjJ6YVFCRWxaNnQ3aDFldGNE?oc=5",
@@ -416,15 +422,9 @@
      "date": "2026-11-28",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckotSVY2MW9iVU1ZYXR6N0FVeUU2N1pxQUdySmxZSVlrR0NPZ043eWxELWNyYXVCbFBpU3ZZa0xtS0dEZGltN0JTNlVUVlFBZjl5RkEwZmRnSXRjdEJraDdTampuOTVKM0tUWWltalYxNU1tTnB5UXY0SGJ6NXozSVQ3UzBSZjhTMUpHYnVHWWNCWkQ2eHRnSmhjNlF0WWVJUHU4RkZSR2xDNUlpcVE2bWZLWGExek5KWGFwckdzZVZIQ2JxdGFfZi1ER1FNYy1JSEtBOVJYUGZRSUthUHc?oc=5",
      "source": "Le Dauphiné Libéré"
-    },
-    {
-     "title": "참여예산 오드파리 2026: 프로젝트에 투표하세요",
-     "date": "2026-03-20",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOXzRfal9waFhjLUdUdUdjcXlHSlBSWi1NM2tjVFBxVGF6Sks0ZlNBZ0pRSlN3UXpDSER6UGJPRHNWR0VPWi1wbXhTNFlKWHU3eGdKeHZpMjVnb2hpbS0td19WZmdaVXJLa2pPeVYxRDE3WExvM0dzVXpwSlhPRUFZVm5qYWF6SDhhRHFjZERfcnFDVWRwSTVGMFBfSkhHQTFDTmM0?oc=5",
-     "source": "Paris ZigZag"
     }
    ],
-   "latest_signal_date": "2026-12-07"
+   "latest_signal_date": "2026-12-08"
   },
   {
    "id": "esp-madrid-decide",
