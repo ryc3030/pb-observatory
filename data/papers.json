@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T05:51:07.511573+00:00",
- "count": 255,
+ "updated_at": "2026-12-10T09:43:13.366378+00:00",
+ "count": 256,
  "items": [
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -33,24 +33,57 @@
    "id": "doi:10.30932/1992-3252-2025-23-3-6",
    "title": "Intra-Settlement Roads in Russia: Development Through the Use of Participatory Budgeting",
    "authors": [
-    "I. V. Petrova",
-    "N. A. Shapovalova"
+    "Ю.В. Петрова",
+    "Natalia Shapovalova"
    ],
    "venue": "World of Transport and Transportation",
    "published_at": "2026-12-08",
    "doi": "10.30932/1992-3252-2025-23-3-6",
    "url": "https://doi.org/10.30932/1992-3252-2025-23-3-6",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "en",
    "cited_by": 0,
-   "abstract_snippet": "Intra-settlement roads are a critical element of transport and social infrastructure, directly impacting the quality of life and economic development of small towns and rural settlements in Russia.This article provides a comprehensive analysis of the regulatory framework, funding sources, and socioeconomic significance of intra-settlement roads. Particular attention is paid to the potential of participatory budgeting",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "abstract_snippet": "Intra-settlement roads are a critical element of transport and social infrastructure, directly impacting the quality of life and economic development of small towns and rural settlements in Russia. This article provides a comprehensive analysis of the regulatory framework, funding sources, and socioeconomic significance of intra-settlement roads. Particular attention is paid to the potential of participatory budgetin",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Planning",
+    "Local Government Finance and Decentralization",
+    "Road Transport and Highway Systems"
+   ],
    "first_seen": "2026-12-08",
    "title_ko": "러시아의 마을 내 도로: 주민참여예산을 통한 개발",
    "_tr_tried": true,
    "title_ko_mt": "러시아의 마을 내 도로: 주민참여예산을 통한 개발"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.10872",
+   "title": "Strategic Merging of Project Proposals in Participatory Budgeting",
+   "authors": [
+    "Piotr Faliszewski",
+    "Łukasz Janeczko",
+    "Grzegorz Lisowski",
+    "Grzegorz Pierczyński"
+   ],
+   "venue": "arXiv",
+   "published_at": "2026-12-07",
+   "doi": "10.48550/arxiv.2612.10872",
+   "url": "https://doi.org/10.48550/arxiv.2612.10872",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "In approval-based participatory budgeting (PB), project proposers may strategically merge their proposals into bundles, thereby affecting both which projects are selected and how the resulting outcomes perform in terms of welfare and fairness. We investigate this behavior, focusing on how different voting rules shape proposers' incentives to form coalitions. In particular, we ask when an election in which all project",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Electoral Systems and Political Participation",
+    "Internet Traffic Analysis and Secure E-voting"
+   ],
+   "first_seen": "2026-12-10",
+   "title_ko": "참여예산제에서 프로젝트 제안의 전략적 통합",
+   "_tr_tried": true,
+   "title_ko_mt": "참여예산제에서 프로젝트 제안의 전략적 통합"
   },
   {
    "id": "doi:10.25142/aak.2026.009",
@@ -2557,7 +2590,7 @@
    "url": "https://doi.org/10.35643/info.31.1.9",
    "open_access": true,
    "lang": "es",
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "El artículo analiza cómo se manifiestan las brechas digitales en dos tipos de experiencias de participación ciudadana: los espacios institucionalizados Plataforma Montevideo Decide, en Uruguay, y el Presupuesto Participativo de Vicente López, en Argentina, y los no institucionalizados representadas por colectivos feministas autoorganizados de ambos países. El trabajo se centra en analizar qué tipos de brechas digital",
    "source": "OpenAlex",
    "type": "article",

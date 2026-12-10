@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:51:07.511573+00:00",
+ "updated_at": "2026-12-10T09:43:13.366378+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-09T05:51:07.511573+00:00",
+    "checked_at": "2026-12-10T09:43:13.366378+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-09T05:51:07.511573+00:00",
+    "checked_at": "2026-12-10T09:43:13.366378+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1323,6 +1323,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "도시를 위한 선택에 기여하기, 주민참여예산제가 돌아온다",
+     "date": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVNpTTJ4SDdlUGUxdGRENklyMU5TMjF4SGx2T2JLWEJrcy1YLXVqUVY1U0Rsb285R2lJQTRtNjl4cEtsTEdqb19QM3V6VlY2TFc4M1dmeEE4bktITlhiOHVEWkgtMTZwd2RmTWJJbVNkbGh0elF1Z1d1eXVuNnMyaVVJclQxQTNEd0hOMmJ3b2ZWeU5EbDg0RDZPbUkxRDJxTVk3UGZXemlKSmFlWlY3dDAwUG1SZGZhSzVWSGln?oc=5",
+     "source": "PrimoPiano Molise"
+    },
+    {
      "title": "참여예산, “Villaggio dei Colori” 프로젝트 건설 현장 시작",
      "date": "2026-12-05",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0J3VmVWQ3A1M25tWjZhbmJPQzhPdkExdVJzdU1DQlpwUXRGUXZvQ1ludWZVZ0Y5YUxaRzJDSVFoMHFDR1k5OS01ZzA5T3pTa2d1ZXo5RURhVE9aaXpRQ2ZaRlYyUnZkRGZxUkVnak5QVkdSbi1LcEgtOTQ1czExbEI5NmNSYVRHRTE1dmpUVWRwLThfR3pxamtaRWc2bS16TEFLWWRNMFJVMDA3dWNxa0Mza3I2eUhYUjlRTE5yaHl0d2g00gHEAUFVX3lxTE1HQndWZVZDcDUzbm1aNmFuYk9DOE92QTF1UnN1TUNCWnBRdEZRdm9DWW51ZlVnRjlhTFpHMkNJUWgwcUNHWTk5LTVnMDlPelNrZ3VlejlFRGFUT1ppelFDZlpGVjJSdmREZnFSRWdqTlBWR1JuLUtwSC05NDVzMTFsQjk2Y1JhVEdFMTV2alRVZHAtOF9HenFqa1pFZzZtLXpMQUtZZE0wUlUwMDd1Y3FrQzNrcjZ5SFhSOVFMTnJoeXR3aDQ?oc=5",
@@ -1333,15 +1339,9 @@
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWHhsM3N6azRZbGlQaWdEaFlDamo1VDhqMDc3YnM2OGhxMDFnOHVvSmY5SGlaTlBmM3BUczB0U3lnNC11N2lySVp3UE1rdExsSXVpUkVITnZyYnZURXJGUy0yazNNbGdoekFfampwMFdVckxtenhDYnZNZGVVMFZjS1ktYlU4Umh4NXllUlc4WnVYc0UyZUpNcXdqaGtnMUJfbW44SldIc3ZsRWd3aGZtS25VNVBRRXJPS2lfY2dLRjFnMFU?oc=5",
      "source": "Lo Strillone News"
-    },
-    {
-     "title": "리냐노, 주민참여예산제 재개: 시민들의 프로젝트를 위한 2만 유로 준비 완료",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXhycFE4YjRBZGxWUE5sTWpDUVQ4ZXpzdjd0cUZ6U3BRUzVNLXE1VFZkR0R0OXpBV2N5cTNaRXhZT19RQ3ZRMGU2TktPTnhSblJpS1RLUW1iMGxIYTN1M3pRUzRVN3EtLXRIVGFSeHJsYlJuU3ZKVjFKVHZUM1dmdF9ZWV9hak91RWRadFNhdDdYQ3J1eTRnVEdQaVB5S0lSeFJWcDE5OG1yT2JBSTRFaUl3?oc=5",
-     "source": "Valdarno Oggi"
     }
    ],
-   "latest_signal_date": "2026-12-05"
+   "latest_signal_date": "2026-12-09"
   },
   {
    "id": "ltu-school-pb",

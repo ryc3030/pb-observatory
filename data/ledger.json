@@ -1,5 +1,125 @@
 [
  {
+  "key": "news:FRA:6aa241b248925c",
+  "date": "2026-12-10",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "참여예산, 크리스마스, 교통: 이 주의 소뮈 소식 5가지",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1dZREFJRmJySkhmMV9NdmM3TGR5dTVqUWEtbkxnMWRLWURmSGhqY1pEc2NtWkhZSXNEV2stcHNBWGdCVlZ5bjRIRGlVeGI2OUJiWFg1Yzd2MlExNWpKdmc2RS1waGFxZHNhbUVMU0tjSExDQlRHVWp5dlUyVl9iTlBwdGp5azBsSzNvQ1pzSDdnZk5WZXp4aVhFRQ?oc=5",
+  "observed_at": "2026-12-10"
+ },
+ {
+  "key": "news:BRA:e0c990aa4e7163",
+  "date": "2026-12-10",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "알라고이냐스 시청, 브라질리아에서 열린 사회 참여 세미나에 참석하여 참여예산제 경험 공유",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb2RoTUxGajhpUWtvU2hTb3NFekNWUGpLSV9WVW43clF6YnFLelVsdGhxdHpsNDNmVlBHdlJSUGs0ZVYtV05ENHFwVjJyQjFjUzlZN0F3MlU3ZmZVeFBfWWN1TWQ4OGs0Y1dhV3FCcmVmYVotcmYzRTVENVRsdF84eEJsSllNclEzbUh6LXFrZWVZeE9EdGtsUkJPb0d6bUo4LVRDYjYtMmNjN1RHMDZKZHY1UzZscElScHdDczY5WHE4bmpTX0txM0Jqb2FGcUxvVVJhUnhqNUlLNjRqdTJRM0xVb3A0Q1gtazZsTFBFamNzVE9ocDV5MURKMA?oc=5",
+  "observed_at": "2026-12-10"
+ },
+ {
+  "key": "news:COL:c8aa402e035f86",
+  "date": "2026-12-10",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "레르마 캠퍼스, 대학 공간 강화를 위한 주민참여예산 검토 - 에도멕스 알 디아(Edomex Al Día)",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JS0tENjh4bXJBMEE5Qk1CaldIbGV6cEhtRnN6SWN5WDBkX3FxclQ4X1hBbVhBZkVZLUFZ?oc=5",
+  "observed_at": "2026-12-10"
+ },
+ {
+  "key": "news:MEX:fd2e68a19f4bd4",
+  "date": "2026-12-10",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "레르마 캠퍼스, 대학 공간 강화를 위한 주민참여예산 검토",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbEs5Tlc0OVJIdEJHSGNPQTRySGRWQWNDRGx4VlhfUlhKMWtFVmc2NDNtd1Q0dlg3a2JOVVR1czJIR0RjanVxODhOWlE0elBKdXQ0VFJSMmhXUTd3Um0yVGJMekwtalNTRHRZYVdwRW5oakhPZmtsLUwxZE5TN1BoT0hvd29PbkVENTFSbi0ya01hdTFYTHZwUkxoTWhNS1Jya1FsTDdMeGQ3VFJoeThLU1pkaG1SNm5BMmhBRWln?oc=5",
+  "observed_at": "2026-12-10"
+ },
+ {
+  "key": "news:KOR:e84a174c72cf7f",
+  "date": "2026-12-10",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "송지혜 시의원, 주민참여예산 축소·시민 수혜사업 감액 지적",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Z3B4NnkxeG9iOFdORFVWUThFeVRmdUthd2hsWFY3dkgxeFdfYmlneWEzcXIzaVpoanVLbHBFb2VONGhNbUpYZEs5VUdobmhGQ2JCbHhVa3Z0T0xCQkd0bV9CWUoxdmM?oc=5",
+  "observed_at": "2026-12-10"
+ },
+ {
+  "key": "news:BEL:857502409ee0b7",
+  "date": "2026-12-10",
+  "iso3": "BEL",
+  "type": "뉴스 신호",
+  "label": "벨기에",
+  "text": "위클레, 주민참여예산제 재개: 주민들의 프로젝트를 실현하기 위한 22만 유로",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3dtLWhBSGFlVTVtREtlSGVHTWEzNVo0WGU4SWFiWmxlbkFzclUtd0xlNjV3NC1ucTJZbmlPYWE3bnhobjhrSmR4b2VhT3VMQl85NlpfWW1hQzVFS2tjUExNSUp5SVhtT2RvNkctMXdwX3FQZ3RobmZscnQ3bDlwbThRWjJGTzc4XzlDVmUtVVFnOW5nM1Q4VFZhakRtNnJPNEwzNkFqSG8zemJZd0VMRTFvUVRvR2dIdFNKanA2ZTZ3Nk1MeWJRVUstT1phOWJnSmJNSEFFMmFBcmotNmFJZTVXSVVJM09ERlVxa0RWaFhNQk92NmZkaU13VVM?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "news:CZE:0a97574fd3ac8f",
+  "date": "2026-12-10",
+  "iso3": "CZE",
+  "type": "뉴스 신호",
+  "label": "체코",
+  "text": "호무토프(Chomutov), 주민들의 아이디어에 1,250만 코루나를 배분할 예정. 참여예산에 변화 예상",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRHYzOWdNTWVYcWc5R3hLTzg0bDdyMk16OGo5VFhuUWNsbi1oYzFXQTVZS0hPbjdsWEE4VWNldkRNWHVWeXgzTm5zdjVVUnhCcURGTTV6OWtIVUdCQkxYQnJKT05qVGliNlRaSWJBUnFtOTdTUmhlMGhiRlJIbzl6WDE5cnlkYldKRU1UTV9xd3hqSmxidlU1N0Ria2J1TFkzN2x3R3VOSFFObGRpVEZFNW85ZGhvVE5JTEJtS0hXNnJBR2o0cTdDOEQ4bnBpcGhEQWtn?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "news:ITA:76f0a71c17b0d7",
+  "date": "2026-12-10",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "도시를 위한 선택에 기여하기, 주민참여예산제가 돌아온다",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVNpTTJ4SDdlUGUxdGRENklyMU5TMjF4SGx2T2JLWEJrcy1YLXVqUVY1U0Rsb285R2lJQTRtNjl4cEtsTEdqb19QM3V6VlY2TFc4M1dmeEE4bktITlhiOHVEWkgtMTZwd2RmTWJJbVNkbGh0elF1Z1d1eXVuNnMyaVVJclQxQTNEd0hOMmJ3b2ZWeU5EbDg0RDZPbUkxRDJxTVk3UGZXemlKSmFlWlY3dDAwUG1SZGZhSzVWSGln?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "news:PRT:081ef954993da9",
+  "date": "2026-12-10",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "불루스 시장, 전국 참여예산제 발표 및 새로운 개발 주기 계획 수령",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUZxYUhjQjJyUWtLcTF3SXJXODEzZENsMmhrTG1JNkp0R2xfX3F4RngwUS1JVmtPZENXVWlvdUk4REJNMDZFTk5IS0RkV0FrSFBlVW1wQTNTeXM3N0RKYTIteGt0Y2NzcDh1MlNNZTV1a2YzSTFuYU5KQXl3U3lRaUJtZWNZQmpKNXZEZXdtSU1DU0taU1ZzNEhSVmhJYl9pT2ZrVmRwUG41Qzc1UW5qSDlLTWhnMWhWSVVMZFJYSTVJRG5MZzJ3QVZtYXdSNW00d2dzcXVyczc0c0U?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "news:ESP:6f00291d77608f",
+  "date": "2026-12-10",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "시우다드 레알(Ciudad Real)이 12월 21일까지 주민참여예산 52개 사업을 선정하기 위한 투표를 실시",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRnl2Q3FjLWFhb2xsNXctV3phTDB6ZTZ4aGZCeE1FdnNLeW9sR3VQLUt0eGVVY09YZ3NDTEV5SG00NXkyQmJzQldPaU1rOXJkVk1xRzFUbjRXVmRPSzR0b3NUbDB2NXgwbEVpYXQ0SW9XUnhQdy00cVN1Z25LSnpwVHZMeEtacTVBcC05NWFwb0RvanBCdllvcFJJM2M5Ti14Tl92aVdpcTczSzlKaHpkZjFLdnAzbjJleldhUVdjSFBmQXR4N2t2cFNpeGtReE5MUkpoNV9kTVNwOVFBVWc?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "news:ECU:2fe2061d3c2f18",
+  "date": "2026-12-10",
+  "iso3": "ECU",
+  "type": "뉴스 신호",
+  "label": "에콰도르",
+  "text": "스포츠 관련 제안, 쿠엥카 주민참여예산에서 제외",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVVB5RUNVaVVMQ1BmenRMZzByemNLLVhxOGhJWFhWeHhYc3lYOGdLX2d6Ulh5OWJFMkg0Zmc4cDFyd25CYkJJbUF1X09IeHl3cVlmNVlyVml3d0xzNkRnU3h1ZkJoOVJCYkNubXBfT3Y2bldrRzZkUGdqaXN5UUplUWJlX09wYmVoMVJjY3ZqV2lMWl95NXN3OHRQVENWcUhkcDN1aVpUR3dvR3BGNVNrNlQ2Rnl2OGxMMmpUNkJteS13a2tkdGtKVXVrd1k2TktLb3JhMl9peTV4M3p2RzR6LW9B?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "paper:doi:10.48550/arxiv.2612.10872",
+  "date": "2026-12-10",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "arXiv",
+  "text": "참여예산제에서 프로젝트 제안의 전략적 통합",
+  "url": "https://doi.org/10.48550/arxiv.2612.10872",
+  "observed_at": "2026-12-07"
+ },
+ {
   "key": "news:FRA:53629057e6fdce",
   "date": "2026-12-09",
   "iso3": "FRA",
