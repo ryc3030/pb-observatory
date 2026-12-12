@@ -1,5 +1,85 @@
 [
  {
+  "key": "news:POL:3e01a0d1060859",
+  "date": "2026-12-12",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "시민예산. 우리는 성공적인 프로젝트를 알고 있다",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcS1UYVpheERvd2FqZVVIaFdPUjh0Wmx2cWtfckhyQXJSVHpTUVk3akcxWVFDQ1JzeDA5T3pJa19ocUJXdDM1UGRQNU1jMmlkWnhuUzhidkg3SHp2SjlkcF9RQlhPVzQ3b1lXSm5pNEl6b2VKUEJmcGU0SlZyV3hmbkxRTUplbGJwTF9WZ1Q3WW9tSVRUMDBEMTR5djkwcGZy?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "news:MEX:a8f08b3c0084de",
+  "date": "2026-12-12",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "주민참여예산 도입은 필수는 아니다",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd21sV2cwVW5LSHpabnpPREN4ZmNEcnQySThKMmFTWjNQc3U4Z1laejZfbC1OVXZzb1Q3dDVyZE9BNUQ0OE5KaEwwNHlrdUM4VTExMmdueUF6T1NneFZXaXBQS1UwRUhWYVhxR1JUdzR3V3BqalBtR21CRjF6U2xOMU15MFIwdzJpZVdKc1REVEV4d9IBlwFBVV95cUxPaXhjbkdfd2ZVNTVnbkFvbmYxUmxfVlZCcWx0SHJ1bnBfSXA5ZU1meE1fSDNPbFY5RXM0X3NTUVQxSktoTG4ydnNxM2M3Rm9jRWlpUGlXaGU2SzlMR0pNR2JoU3ZjTjRramVWWEo1Z1pKVXhkclFjRGd5cWctdXZoVkJjaldqdHhSWWhkSTdWRU56UjVWMVo0?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "news:KOR:f768c2a08ce398",
+  "date": "2026-12-12",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "전남광주통합특별시, 시민참여예산 실효성 강화 나선다",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91UEFYd3VjVnFNa2JWX1kyVDhEWDRLdy1qeEpZOF9HZTNXczRSalpuOE54ejVUQUxxVkR3NVlyek1IUFlZWkE?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "news:FRA:c2eb8ccb468800",
+  "date": "2026-12-12",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "아이디어 워크숍 3 - 참여예산 - 17차 타운홀",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDVuR1VfbFlYeExfaEw1bzFaSGx6X243V1ltZWpZb25Kc0ExZW15MkRjZGJuYUF5VzU1V3RyMUw2RWZneWlMN0Fkdm4tR2pjSEdKcGp5ZXRJNTZ2cWlXNy1YSHNnTW5nOFNNdVplVmhmSUVPMnJnaDBzbC1XYTJhOEQ2MjNlempBXzl1OXhnUmdPS2taMTlpVlhFLTVmbEtQZlNveFVBOU00VUhZdEs1czkta2p1d0lJU0E?oc=5",
+  "observed_at": "2026-12-11"
+ },
+ {
+  "key": "news:ESP:708af18b860194",
+  "date": "2026-12-12",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "Ciudadrealeños가 참여예산 개선을 제안한 도시 구석구석",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWVIcDkxX0VxNVYxbkJMWDFhc1duM1phcFJOY1FTblpqb3Bzak1oaXlsV0w3QW53RnlYMFBpOTFTemY2aTBiSC1XcE5fTDI5NVFHdTJiV1JQVmVaZm1UamNSejYzaGJuNmtOekFJNVIxbmltczVBZm9mOFJ1RjY2N1V0UWppR0IzOS1SWFE1VmZMX3EtTDNWU2xKZ19USzhGNDdhTmRpVjFuWkJacjJZZ1VQRmx6bjh0aFYyMEo2aEhoa2lRalFxT19nR3BqalJvemg40gHnAUFVX3lxTE80LTViS0F5UWlIbEJsMXhremlkYzdYRUdjZXlCWXM4eTdfRDVfR2pldnljWWdqOTVIU3h1TTE3LVloeHh4blE3RXVObDQxdlNzaEFfZHo3SzVqaFFsb3Y1YU41SzZmYUVhTXNDNEttaXVFc1RvaHFBR0w0TUF2LTVJRUFiVjg4bGtfcGgyTDJSMUFMN1NwZ2g5ZC1ETFlaWWJJMWlFaGFnRzgyekZYMlhNWUctVHdoMnRaUjE3VXdUYmlxRFFNR2pTWUVUam5UbWxjMG02RTJQWTVtcjg2MmNaVHJybnNJbw?oc=5",
+  "observed_at": "2026-12-11"
+ },
+ {
+  "key": "news:ARG:549c109f0fe820",
+  "date": "2026-12-12",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "참여예산: San Miguel de Tucumán 주민들은 자신의 이웃을 위한 최고의 프로젝트에 투표할 수 있다",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHNfcG5jSW5WRldfQWJmYTRLQ3ZPU2F4YjJBRUtiRXV6MEo5b0ZJcDRobXkyQmtvRW1XUmlMWTNnN2ppZEc0SUpRN2Y2dkVKS2Nkdk9oRVdLUW1ldURjSUU4WU9VWi0weHYwcXc5OUk1TVBOc2xhZ2NCanFablZERE5CdUZOcEw0YXBJWXdFbFRWWEZaTUtyNTFEMTFmQzlqMXpLM0ZYMWdnSVUzWlVtZWZyX2RoV1BHOWVjZjJfZElDTVlJ0gG8AUFVX3lxTFBSdVd5b3NQZ2dNd3dHaWE0Mml6VEtmakt3WmRhLTdwcjg0NVdpRkZwM0x6RGFpcjFFV09ZS3JiS1VrdnlOYk1idzQ5SHkybmZlTmhFVThpX1RnUXFidWc2TmM0dWpFUll0QldTcEY0M3FOendfdUtjLXJvNExLMnBHTnN5MmtqOGFaQkcxcmJUaXA0VkstbHpRS0piS1h5RW5xS2tpZE8wLVRqazJLUHIzNUlLa19iY3dvR09s?oc=5",
+  "observed_at": "2026-12-11"
+ },
+ {
+  "key": "news:COL:6d961316af2b94",
+  "date": "2026-12-12",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "La Candelaria, 2026년 참여예산에서 82개의 시민 이니셔티브를 우선시",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVAtak9KLWFyMUVfSkNxMXVaak9tWkU0SzhjSGxPMnplam42ajBaQU50bzdpbTdZTmhKRlFnZ1lvNFNxRHRFMzluUGYxQlJwbUNwWVpXZERiZ2V1VjN3S3RTMnI4MWR5Z2llR0d6cnVqaDlkQ0k0Ylk2MGhoNmE2MFR3?oc=5",
+  "observed_at": "2026-12-11"
+ },
+ {
+  "key": "paper:doi:10.4324/9781003796626-12",
+  "date": "2026-12-12",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Routledge eBooks",
+  "text": "글로벌 커뮤니티 구성원을 지역 참여예산 프로세스에 통합",
+  "url": "https://doi.org/10.4324/9781003796626-12",
+  "observed_at": "2026-12-11"
+ },
+ {
   "key": "news:FRA:6c1c1c5b5fa36f",
   "date": "2026-12-11",
   "iso3": "FRA",
