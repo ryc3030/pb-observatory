@@ -1,5 +1,85 @@
 [
  {
+  "key": "news:FRA:0a4291910abf6f",
+  "date": "2026-12-13",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "'이미 성공적입니다': 랑드(Landes) 시민참여예산에 365건의 프로젝트 제출",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFhxUUNxQy10dlVXbnFpN1NqYmlKMy0tZl9MVkdDUzh6UHpvMmtYZTlGdFBzVVJzYS01RFJ4ZWJ5cEJZRTZMR0JROFZkS3daYlZpRW11aTBURDdTaFRlREZqU0hBVzM0dUFJTjFmT2pCUWI5MXR4NTV0Q2ZpV21jckdtRjNGU0Jnek4wTG5XTU9pQTVUSXdHTl9NWHg5X2tlcFd5UU4wZUVBVEFlWkYtdGN1N1c0aXM3bmNqRjBYYmdPVnZIaFJoMC1ka24?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:DEU:4fe6c8e33b63bc",
+  "date": "2026-12-13",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "민주주의 강화: 괴팅겐의 새로운 시장이 시민예산 계획",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcHlGRlZueGdHa1E0QUhDalNFYjhDWjNkWkpCdDBVRzBuNnJMenRGTnJqRnoycVV4MWY4em9ub0Z1cU9DUU5IMmtmUHZoclY2bkRTcWVvQmZnVWFhOEk4QWdIWFcxSVR0Vk5pemlTbXlEdWJub1R0Rk5rRENoWmVlUUlwX25kZEdMS1pDRkoyZFItQTV2clQxODIxTHNzaDZLMGZud1Y5b1hneUlMRGNsa2RJekl4RnFyeXpMcFlyeGUyRGplNDdaa3F0b2haaEZaekp6cFJVS0dIN1E?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:COL:393b0b14d21065",
+  "date": "2026-12-13",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "토뇨 오초아 시장, 주민참여예산 3배인 1억 5천만 페소로 증액",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWU9VazNVVUl1anVPZ3g0NHNHN3VRdDI1Y0VOLVhSM0g0c3JBYm85dDRON0hHdGxJZHlLWG04OFhiMmFvZ0JwUmkzUl8wOF96dUF4SF9mMWNrX1hlMFg0YW1XT1NUX1ZMbDhfRE5tUHpNcjRkMlI0b0VCTDlkT0MtQkJQb0EtVGJ5VXBZ?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:MEX:b25e7b54a6aa14",
+  "date": "2026-12-13",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "참여예산 사업을 통해 SN을 계속 지원",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHdsVjVrWDFrU0JpY2tSMTg2QkF2alg2cUxsSGJ6RnBiNDRrdWpTWGgtUDhPRkIwRFVDQllBaldWX2pZWThRWGVNcUc5UmlCc0kzMGpGV2tsLVM4T1NEZmV3dGpVTHZhaU1QZFdjbzNnaURfQUktY1hza1pyQmZaMTZQSVdYUFNRczJxadIBkgFBVV95cUxORTdIeXAwem1fZ19RYTdveURLNGNBZFFrRWVxQV91VHRqUk5DUkpTM1F0M3U1ZGJxY3lmZUJKUVB6VXk2Y3Mwdkg5UHJENXpnNmFzMXYyQlBYTlRfQnNTLWQwWjdtWGpzTTdRbHpZX3YtZzRrb1ZMamVGLURCcHJrNkJYNkRNTTZ6TFdGUVdUbFp3UQ?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:KOR:7848e4df858932",
+  "date": "2026-12-13",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "인천 부평구, 주민참여예산 94건에 17억 8512만 원 반영",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MSkx4N1JuMWphRlhoQzlnWWRrR2lscW5FUk1ySlAwTTJ2bHZfNTNiQ1dWemdNM2RSUzFVaVZ3WjlZYjVDMGwtY1BZOTRXYTY0bHNnbk5xdmktOElkNXE5aEdR?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:POL:cbf38d8aa2e3eb",
+  "date": "2026-12-13",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "시민예산인가, 아니면 공무원들의 저금통인가? 의원들은 선거 운동을 하고, 학교들은 돈을 받고, 평범한 활동가는 아무것도 얻지 못한다",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXlJa2FXZVZ0dXJHOWJMeEFwemh1MC1rVFREMUFGUWFEMWc1ZVhwaHJuak92OTZHTUZSb1JjRVNpUXZ2OXZlWGthd2NjYnczclFTdDc5YjBvc1B0RUpxM3c3QTFzaTBkQnViQlkzZlNTMzRGc2hrNEU3N1NrVzdycjd6Y3BlejhuSHZtZ3pyWFBQODh4NlV5U2szOWQ3d21BeWQ3QUVBdF9wWElfN0NudFJzTHoxU3RyZjVpY1Z2WGZSRF8zNFNyN0syRld6UUhlMi1VdHJ5OTU4aWhfTzdzZWJR?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "news:PRT:4009da629f6da8",
+  "date": "2026-12-13",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "제10회 토레스 베드라스 주민참여예산에서 22개의 우수 프로젝트 선정",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOczlqQl9pc1VFQWZOd2NGQ255cHJUdHlyNHFQXzlFaHRlVHFlb0EtVjJxRTdHTGhQQUNCY1lwVHNDQkpqODNHeDF3R0xUaXVGT0JGTGl1SW91S3BhOUpiT0w1VnYzckgyRVF2dVU5WlVTMlhaUmx3Qm9XbGZDenJuNkZ5dThjSFdpM1pmNm01R0JJTS1DUjNLS3dPN3M5TndCR2NwZG1XTTQ4X1ctaVI3TzBMenNKTTA?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "news:BRA:3e92580f49c8cc",
+  "date": "2026-12-13",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "참여예산제, 포르투알레그리에서 시민 참여 기록을 경신",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUzIxdkNVZFVWQW5ucFRZektnMU84REJteHJScHFpamF0MmhFQXFndzRDQWFqRmtJem0xTlBNWGVzRFlJU0ZaRG5WT2tKY0xSMEJvYUE5bnVsQWFPbDZTMUhGa01aQkYxOTJxTjAtZnBpS2sxN1RuX1hDQWZVY3E1U3F0cklOWUxpbEFPUXRpMGUwRXBtNTB3M0l3eUVoc2JBVm9EX2tMNVdWS3pSaE5hUHVqZHY0UVVGbVBZaTlTVndtWEhqRGpFa0luX1Z0RlpSdWV3a3BwSUQ5RFVOTFBDaXNVQm5jYlV1RW92anhTbklYU2PSAfMBQVVfeXFMTVMyMXZDVWRVVkFubnBUWXpLZzFPOERCbXhyUnBxaWphdDJoRUFxZ3c0Q0FhakZrSXptMU5QTVhlc0RZSVNGWkRuVk9rSmNMUjBCb2FBOW51bEFhT2w2UzFIRmtNWkJGMTkycU4wLWZwaUtrMTdUbl9YQ0FmVWNxNVNxdHJJTllMaWxBT1F0aTBlMEVwbTUwdzNJd3lFaHNiQVZvRF9rTDVXVkt6UmhOYVB1amR2NFFVRm1QWWk5U1Z3bVhIakRqRWtJbl9WdEZaUnVld2twcElEOURVTkxQQ2lzVUJuY2JVdUVvdmp4U25JWFNj?oc=5",
+  "observed_at": "2026-12-12"
+ },
+ {
   "key": "news:POL:3e01a0d1060859",
   "date": "2026-12-12",
   "iso3": "POL",

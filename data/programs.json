@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T11:10:58.381978+00:00",
+ "updated_at": "2026-12-13T09:08:09.352786+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-12T11:10:58.381978+00:00",
+    "checked_at": "2026-12-13T09:08:09.352786+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-11T10:55:31.523118+00:00",
+    "checked_at": "2026-12-13T09:08:09.352786+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -349,16 +349,16 @@
      "source": "Helsingin kaupunki"
     },
     {
+     "title": "OmaStadi는 헬싱키를 더 나은 곳으로 만든다. 주민참여예산제에 대해 알고 계신가요?",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0RzbjNmNExuald3MGU4WEp1ZXZpU2xzVXlrRHhtNDFyNXFLOU9DSUFQTXVVd01maFIySDRPNHYxYVlndnNrZzU0akVFbHNISzFxdDJ4NGVJSWxrWDlXdE1rZXRXV1pQck5QNjhfTE9GOS1YVjlEM2VCQ2FKMHVLUGtSTFdSei1oWWRjQW1Ta2tSSE1MOHAtRmJscDVpZUFXSDNV?oc=5",
+     "source": "Helsingin kaupunki"
+    },
+    {
      "title": "헬싱키 사람들, OmaStadi의 젊은이들을 위한 사우나, 녹지 및 활동에 투표",
      "date": "2026-04-10",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0xTLUc1NmNWWURheHE5S3p3NzczYjNaTHVWX0VJZmF0bkZHQXFxbFVnRF9IS1IwdllBY3kwc0Znd1U1b09oN1VJZmI3WE84N0phQlJ5MkozOVJCU3RGaVRVVFNPN3gwM1YyWFA2NDJEd2NHSTY3V3cxOWJweVRVX2g5VndOZjFaRDgzWk9Rb1c1OWZ0MGttNm9CTi1yN2luZkRXbldYczRaRWY5MGRjLXdzTGlxVXhsREl2bVU1eDNHLU5jcEI5SUFwcDdnenhJR0JKUnlxRndjQkJVNjFGTXlB?oc=5",
      "source": "STT Info"
-    },
-    {
-     "title": "만남과 함께 성장하기 – 오마스타디(OmaStadi)는 헬싱키에 공동체성을 가져왔다",
-     "date": "2026-02-09",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVp4YXFKektoVXpJeFVxTDNWc19xWUlhZGdSc0Z5Z1NVd3lmWUNVYmJTSXduMVgzMTR1dVZyNmNKTmhLc2otQ2tNdTRDSjQ2NmNONEV1eDlOSWpWN2xLT0Jma1dZZjRscGFfLWg4SzFOMWJXdTdicEg1Qk40aFdybUVmeUVmLVhEQi1pRHdLOWRDVUc4eE12VTcxZG5mdmRtT3BIZTAwNVF6dlhQNVZpZ3Bn?oc=5",
-     "source": "Helsingin kaupunki"
     }
    ],
    "latest_signal_date": "2026-12-04"
@@ -653,6 +653,12 @@
    ],
    "related_news": [
     {
+     "title": "참여예산제, 포르투알레그리에서 시민 참여 기록을 경신",
+     "date": "2026-12-12",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUzIxdkNVZFVWQW5ucFRZektnMU84REJteHJScHFpamF0MmhFQXFndzRDQWFqRmtJem0xTlBNWGVzRFlJU0ZaRG5WT2tKY0xSMEJvYUE5bnVsQWFPbDZTMUhGa01aQkYxOTJxTjAtZnBpS2sxN1RuX1hDQWZVY3E1U3F0cklOWUxpbEFPUXRpMGUwRXBtNTB3M0l3eUVoc2JBVm9EX2tMNVdWS3pSaE5hUHVqZHY0UVVGbVBZaTlTVndtWEhqRGpFa0luX1Z0RlpSdWV3a3BwSUQ5RFVOTFBDaXNVQm5jYlV1RW92anhTbklYU2PSAfMBQVVfeXFMTVMyMXZDVWRVVkFubnBUWXpLZzFPOERCbXhyUnBxaWphdDJoRUFxZ3c0Q0FhakZrSXptMU5QTVhlc0RZSVNGWkRuVk9rSmNMUjBCb2FBOW51bEFhT2w2UzFIRmtNWkJGMTkycU4wLWZwaUtrMTdUbl9YQ0FmVWNxNVNxdHJJTllMaWxBT1F0aTBlMEVwbTUwdzNJd3lFaHNiQVZvRF9rTDVXVkt6UmhOYVB1amR2NFFVRm1QWWk5U1Z3bVhIakRqRWtJbl9WdEZaUnVld2twcElEOURVTkxQQ2lzVUJuY2JVdUVvdmp4U25JWFNj?oc=5",
+     "source": "G1"
+    },
+    {
      "title": "동영상: 포르투알레그리의 참여예산제 | 동영상 - RBS 뉴스",
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblQwak4xSUJhdEdKWUtSb19JRUhYM0ZPdmZ4cGdWMklHME9weGJqTENKNTJjb1p0aGNwbWVlMDI0MVFDamVnLUJNX0VSQU85RlJRdWRucDlzZnd0WmpBVldjUy0xRGNLVUpVZUNPb3R0V0J4R0VVQS0wY3pzTnVVaVNLLWtVVVE1VGF0UTNJbTR5WmVqM1g1S0U5Q2tqMlktX0gydElVc09ndEl0SUJnaGhuajR6T2M5UW1ocWZDdw?oc=5",
@@ -663,15 +669,9 @@
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblQwak4xSUJhdEdKWUtSb19JRUhYM0ZPdmZ4cGdWMklHME9weGJqTENKNTJjb1p0aGNwbWVlMDI0MVFDamVnLUJNX0VSQU85RlJRdWRucDlzZnd0WmpBVldjUy0xRGNLVUpVZUNPb3R0V0J4R0VVQS0wY3pzTnVVaVNLLWtVVVE1VGF0UTNJbTR5WmVqM1g1S0U5Q2tqMlktX0gydElVc09ndEl0SUJnaGhuajR6T2M5UW1ocWZDd9IBzgFBVV95cUxOT2d0YUtJTE9PRVlVanl5Sl9lTC1kTDlXYXpRTXg3eWo3S3RfV0RFT19ZQmkwRDBNdUpHR3cyQnJvWlNBbUd5LUhWY1FrZk50SWEyQmVtdlVmVVJkTEVrWWhaQmV5aU9xdkVfQzJPRTNETjFaMUN3bkowcUZPVXJacW1pa0hqeE5hNThuUGNXWW1VdlJUXzZnMG0yREUtTXF1em5HRVFDejQwTlBKc0s2cWFFWGtMQ2RRV2tPcEZROS1WVHdQcXpRSFF1QUt5dw?oc=5",
      "source": "G1"
-    },
-    {
-     "title": "포르투알레그리의 참여예산의 우선순위를 이끄는 주택 협동조합",
-     "date": "2026-11-13",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnlUSEFzdUd1dDZWZGU1bGZ4ajNMdUZ1Z1F6RmtJSGJCRnZTS2lPci1vcVJ4b05BTHh2b2JYTzUyZTRmWjJzajgtUUhHdmwxRmpjYUJQX1ljd2JTbm5ZWGdoUzlQZkNCb1ZWU2FqSV9mZHFoUEVCTnVBaXZOYmlxSm9ILVVONU9tRVd2Sm0wc1M2MnR3aHMyazNzNmotZFR2RWRxRnQzLWdVSmdWU3R4UkJXZU05WmYwQ3hPNEYxZUlJT0RLTl9oZU1jTkpQQQ?oc=5",
-     "source": "MundoCoop"
     }
    ],
-   "latest_signal_date": "2026-11-18"
+   "latest_signal_date": "2026-12-12"
   },
   {
    "id": "bra-santa-catarina",
@@ -750,6 +750,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "IECM, 2026-2027년 주민참여예산 혁신 우수 프로젝트에 표창 수여",
+     "date": "2026-12-12",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUN5ZzN1cU9rX0hKelVTdHdSTkhpZ2V0ejlsU3VkMWdMemNxNEZpV0o0Y28taHdKRXNWcHc0MEpsS3RVWGZUVEhaS284TWk1M3hfb0QxbmVlQVgtRV9vSUZ0ejJTdGEyZnZoV0ttc1I2SFROUU9KVTFXejVqRnZqcnFrQkFtSjd5Mm5OUkFpUWxxdVBlOU9FY0N2UWN5WWhUU3QtcURfeUI1S2szWVNId3cyLW56MHBEMlRGRA?oc=5",
+     "source": "IECM"
+    },
+    {
      "title": "Sedeco는 CDMX 시장에 대한 참여예산 규칙을 ​​수정한다",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRElVQU9IMF9uam1VUmJRZkMtbGNCc25yX3dBNWM1TWQtV2lvRS1DN2RYekIwVmNiZHU5alJpUHVJYXJ1Z3MyTEJ0R2lCM0ZMLXdJOF9kSmRJSEx0NElEZWJMaGxPVWQ5aG1YOV9PUDlZLXBsaXJHVDNBalZMZXkxa2QzRHd2LXBjUHMtTFlGSG55X3U0dU9tWHdDYU5feVcwRUdxVF9Uemw2NUVwckZNYkZBa3NPdWZrUTM1NmxhVkozb28tb1B6Szg4ZkhQZjljOTF1WndZU1Y2Y0NFblQ1QjRMTGd5ZlBxTl9GVWNaZFZ4Yzh2dVpOZjA4ZmVyODTSAZMCQVVfeXFMTVQwXzc2LXVrOHlzZzZYVzFIMzFrb1hzSmlFb2J6aWlFQXRWLUM0bUVpNVpMYXJoT3dEYUg5RVY2X203bW9lYnE2ZjkxT3F3bHp4bzhEWVlySnQwd1RFbDVVVjN5d3A0N2wyNmN2aWtCcHhjYmJYTVQtRWl0MV92V1dMelJTM0ZDNXI5blQ0WjVfSGdRY2NtdlBmNVNiUzJNNmxKS0NSaDNhSm1QVkI1Q185T2tFbEZpVldQR3VwX2Q3THptRFhoOWFJWUNGY1YwTGhSZEtwZ1ZMSjNOWUpERExwdnllak9mMVFUanF0OWZZalkzZ3hCcVFOT0tEVUdvU0pzMXhZMjk5VlV3X19wVFd5LU0?oc=5",
@@ -760,15 +766,9 @@
      "date": "2026-11-21",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0xNQzUtOXRsTjUtTlNHelZvcElLZ1pMQjZwc1JYUFBFMDk2LXJ4WkpiWFViX3dGa0pEWE9HSTZVRHRhZ0RsZ21zZ09VU0F6a0V6QU5LYmR1NTNQeGxqR1kyZlhVN1pibXV5b3dybE9YSXdfejJoaXh1WlFBemdTamtORmZVdm9aS3pPeWhTd0llZHB1ZnVNb1NrQVozRHdQSW9lRENZWVJFOGRuMGRoeENUMA?oc=5",
      "source": "Hoja de Ruta Digital"
-    },
-    {
-     "title": "IECM, 2025년 주민참여예산협의회 통계분석 발표",
-     "date": "2026-11-19",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmJBNXhKMFhQS1JfbGhXWnhmdDVLa1E5Z1JRLThYLVBVZWxzOFIyY25naHZyUVhRWkJnQXpNZzEwc1dlTXNEWE5JcDhjQ3BvMV9pXzdpaDB5a3l1cGhhdWNuRldsdW1MdW5TMTdJZDFqLVFSZjdGdXpROHFLeWUtb0Vrd3IxbTJuRWx4LTE4VS1pZUVHT3pTWUllekNkZzRzRWhsYlVaWjZfM2ZVVTdv?oc=5",
-     "source": "Revista Zócalo"
     }
    ],
-   "latest_signal_date": "2026-12-03"
+   "latest_signal_date": "2026-12-12"
   },
   {
    "id": "per-san-borja-2026",
