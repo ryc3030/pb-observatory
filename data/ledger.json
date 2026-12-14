@@ -1,5 +1,125 @@
 [
  {
+  "key": "news:FRA:9dab95b0849ee3",
+  "date": "2026-12-14",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "참여예산: 무료 탁구",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2VpZjNCWTZpckU3VjBCV1MwYzFTeDVHY25UcVB0cGEyaUQwSEhJYjJicVgyVUtHVEg2OTB1ME5aQ0R4TGI4MmkxZkJub2RmT25IZzBlb1JHMVBVN1pfb1FqNDJzTzBSSjN2bU5MZVk1cTZ5cmNNekNXZThwSWgzMThxUExNMnFrbHVpa09kRHk4QVE?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:POL:1fa0bfee5eb462",
+  "date": "2026-12-14",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "노비타르크의 시민예산. 26개의 프로젝트 중에서 선택 가능",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scmRyREN6YlpqNm9tcHB4MGJQdWhrRlg0XzVXZUV6Q0VzeWExRThQd2F6QmJlakhTLTVJSlVyMjZUbXZHS0JhY2c0YTN2VGh4M3QzSjRvT1ZsLW1RdS1LeEoyZHhEVUZUZTdBR3BIb0l5aU4yVUNEVXBwLWZWS1k?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:ESP:b9d5878b4f54ff",
+  "date": "2026-12-14",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "메호르(Mejor) 주민들, 주민참여예산에 학부모-교사 협회(AMPA)를 위한 물품과 피크닉 공간을 요청",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZHpBT3Q5UTMtZjlDV25WLUwwS0hfcHZ1eUw2R1poMUpJbzJlZ1JXcUh6NUZDMnk5N3ZOd00yZ0ZKaFVMN0ZtTWxxSUkwZ2lHSHBrUGVzVjNXcXFZSGQ1a0FadlF6QXVqNm1iM2lQMWRPaTFqQ3RQT1RYMVYwc0tfVC00YmJQWWEwUW51dDZKelppQTM0cnlZOTMwWEtfOGlGbzVNUTZaOWNGc09qLWhIUF9SS3ItSlI0UTd5cXFVOXJjVHVad0w3eVdacFFYTzgwM0lHc1hJOGZFaFltZFlUdzFMenZTZy0zVS1xWEY1ZGJHb3Z3V0xZNzVtOFFLSUZyMld4ei1PMUdZWTJrSmc?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:MEX:15e108d52f168b",
+  "date": "2026-12-14",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "토뇨 오초아의 주민참여예산제와 함께 대가족이 단합하여 나아간다",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXl2Z3NlNy16b19IQ1loNFJ6b1FqRHgyZHZodUo5Y0swMm9QSGZQdktFeVo5bmRXdFpDZUpJVFNQNlpuX0xJVjEybXppMEhYa3BxUkZ6dXJHZnN4R0RnQ0t2VG5vRVNXZEdPOF9aV04zV2VobXBYSG5CN0pkcVpaVEpPb2lFZ3FpdlI3dVlpazM1ZmEzbzlfZkhJX2Zkc3RhaHFGUTdEZkM3ZXo3TXh4VDVuSlV0cG91clVPUWpwdGFOUQ?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:KOR:3c790f5186bb47",
+  "date": "2026-12-14",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "세종시 2027년 본예산 집행부 조정안…시민참여예산 3억3000만 원 감액",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Vbm9MRjNNMEVad1ZCMDNyd095SERIWmc4MUVDSGpTdVR2M05ma2w4MDBCSDh0NE5pemdiVjUxX1JxQlU5bEFRbW1JcXc?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:COL:80b4f457a085ab",
+  "date": "2026-12-14",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "보고타, 주민참여예산제 이니셔티브 97% 실행으로 시민 참여 촉진",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGtaR3d3dWppTDZ6VU8zaXlUbURvdXp3Skw2TjVmZ09xX1lVczNJUnp3ZkNLR3FqY3o2dlpOc1FwQ3lhQnliTGE0MjJ2ZHV1NTNiUm1mVktLbm95M2NhemhDSzhLN2Z6bW9ibGRnSXFKWGV3T3ZrTWJkMWw5ZlNVX0hLem9FX3FoUkh0d0hvZ1NoUUt0Z3YtUW10VW5vTDZPZUs4YkhielNzZ2haZ2xfVTEzaHdwcng4RmR2MEhLMm5CSVU1RE1pMGg2VXVBclBrWXQyZjl30gHbAUFVX3lxTE5sakE2eWIwQ0F0ZHBHYUhUelR2dTVlejdXQUd3QXprV21aV0luY1MtS2NzSVk4OXgwR3pOZmRmcTJab2JxQlVYMU1Ed2NUcXRybmFvejlPelpzZFhlX2ZIRHh0VFJSeTROTTgwV0FZV29oME1iY2lCUUgxMjY2cWItS2t6ZHVhSU4xZWIyc2RZeW9BSlp6a012Y2FzcmJvUWpaTEtRZnZRMkNvM3llc0ZIdFN3SVlxZ2ZsNDJwNzB1YWxxUXNXRTk1THlRcWJURGRCTlN5NFZRenFiQQ?oc=5",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "paper:doi:10.56689/proceedings.v5i3.3307",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Proceedings",
+  "text": "학교 운영 지원 기금 관리 및 재무 보고 평가: 인도네시아 가룻의 한 시골 공립 중학교의 투명성, 책임성 및 디지털 거버넌스",
+  "url": "https://doi.org/10.56689/proceedings.v5i3.3307",
+  "observed_at": "2026-12-12"
+ },
+ {
+  "key": "paper:oa:W7250826498",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Revista de Ciencias Sociales (Universidad Nacional de Mar de",
+  "text": "제도적 설계 너머: 주민참여예산 분석을 위한 정치-지역적 매트릭스",
+  "url": "http://fh.mdp.edu.ar/revistas/index.php/sudamerica/article/view/10176",
+  "observed_at": "2026-12-11"
+ },
+ {
+  "key": "paper:doi:10.17605/osf.io/9spra",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Open Science Framework",
+  "text": "시민 중심의 민주적 혁신: 참여예산 알고리즘에 대한 시민 선호도 이해",
+  "url": "https://doi.org/10.17605/osf.io/9spra",
+  "observed_at": "2026-12-09"
+ },
+ {
+  "key": "paper:doi:10.23857/pc.v11i12.13108",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Polo del Conocimiento",
+  "text": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교참여예산제 교육론: 전략에 대한 문헌 고찰",
+  "url": "https://doi.org/10.23857/pc.v11i12.13108",
+  "observed_at": "2026-12-08"
+ },
+ {
+  "key": "paper:doi:10.5281/zenodo.25165525",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Zenodo (CERN European Organization for Nuclear Research)",
+  "text": "주민을 지방 정부에 참여시키는 수단으로서의 주민참여예산제: 심켄트 사례",
+  "url": "https://doi.org/10.5281/zenodo.25165525",
+  "observed_at": "2026-12-04"
+ },
+ {
+  "key": "paper:doi:10.17323/1999-5431-2026-0-4-140-161",
+  "date": "2026-12-14",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Public Administration Issues",
+  "text": "러시아 연방 및 우즈베키스탄 공화국의 경험을 고려한 키르기스스탄 공화국을 위한 주민참여예산제 모델 개발",
+  "url": "https://doi.org/10.17323/1999-5431-2026-0-4-140-161",
+  "observed_at": "2026-12-03"
+ },
+ {
   "key": "news:FRA:0a4291910abf6f",
   "date": "2026-12-13",
   "iso3": "FRA",

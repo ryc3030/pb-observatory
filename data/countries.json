@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:08:09.352786+00:00",
+ "updated_at": "2026-12-14T09:31:45.654481+00:00",
  "count": 92,
  "items": [
   {
@@ -614,12 +614,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 231,
+    "stories": 234,
     "multi_outlet": 4,
-    "stories_12m": 323,
+    "stories_12m": 326,
     "multi_outlet_12m": 4,
     "months_12m": 13,
-    "last": "2026-12-13",
+    "last": "2026-12-14",
     "window_days": 183,
     "evidence": [
      {
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 114,
-   "news_365d": 393,
+   "news_30d": 113,
+   "news_365d": 396,
    "latest_news": {
-    "title": "'이미 성공적입니다': 랑드(Landes) 시민참여예산에 365건의 프로젝트 제출",
-    "title_original": "« C’est déjà un succès » : 365 projets déposés pour le Budget participatif citoyen des Landes",
-    "date": "2026-12-13",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFhxUUNxQy10dlVXbnFpN1NqYmlKMy0tZl9MVkdDUzh6UHpvMmtYZTlGdFBzVVJzYS01RFJ4ZWJ5cEJZRTZMR0JROFZkS3daYlZpRW11aTBURDdTaFRlREZqU0hBVzM0dUFJTjFmT2pCUWI5MXR4NTV0Q2ZpV21jckdtRjNGU0Jnek4wTG5XTU9pQTVUSXdHTl9NWHg5X2tlcFd5UU4wZUVBVEFlWkYtdGN1N1c0aXM3bmNqRjBYYmdPVnZIaFJoMC1ka24?oc=5",
-    "source": "Sud Ouest"
+    "title": "참여예산: 무료 탁구",
+    "title_original": "Budget participatif : ping-pong en libre accès",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2VpZjNCWTZpckU3VjBCV1MwYzFTeDVHY25UcVB0cGEyaUQwSEhJYjJicVgyVUtHVEg2OTB1ME5aQ0R4TGI4MmkxZkJub2RmT25IZzBlb1JHMVBVN1pfb1FqNDJzTzBSSjN2bU5MZVk1cTZ5cmNNekNXZThwSWgzMThxUExNMnFrbHVpa09kRHk4QVE?oc=5",
+    "source": "Ville de Grenoble"
    },
-   "activity_date": "2026-12-13",
+   "activity_date": "2026-12-14",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 260,
+    "stories": 265,
     "multi_outlet": 16,
-    "stories_12m": 342,
+    "stories_12m": 347,
     "multi_outlet_12m": 16,
     "months_12m": 13,
-    "last": "2026-12-12",
+    "last": "2026-12-14",
     "window_days": 183,
     "evidence": [
      {
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 126,
-   "news_365d": 424,
+   "news_30d": 128,
+   "news_365d": 429,
    "latest_news": {
-    "title": "시민예산인가, 아니면 공무원들의 저금통인가? 의원들은 선거 운동을 하고, 학교들은 돈을 받고, 평범한 활동가는 아무것도 얻지 못한다",
-    "title_original": "Budżet obywatelski czy urzędowa skarbonka? Radni robią kampanię, szkoły biorą kasę, a zwykły aktywista zostaje z niczym",
-    "date": "2026-12-12",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXlJa2FXZVZ0dXJHOWJMeEFwemh1MC1rVFREMUFGUWFEMWc1ZVhwaHJuak92OTZHTUZSb1JjRVNpUXZ2OXZlWGthd2NjYnczclFTdDc5YjBvc1B0RUpxM3c3QTFzaTBkQnViQlkzZlNTMzRGc2hrNEU3N1NrVzdycjd6Y3BlejhuSHZtZ3pyWFBQODh4NlV5U2szOWQ3d21BeWQ3QUVBdF9wWElfN0NudFJzTHoxU3RyZjVpY1Z2WGZSRF8zNFNyN0syRld6UUhlMi1VdHJ5OTU4aWhfTzdzZWJR?oc=5",
-    "source": "Gryfino Głos Miasta"
+    "title": "노비타르크의 시민예산. 26개의 프로젝트 중에서 선택 가능",
+    "title_original": "Budżet Obywatelski w Nowym Targu. Do wyboru 26 projektów",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5scmRyREN6YlpqNm9tcHB4MGJQdWhrRlg0XzVXZUV6Q0VzeWExRThQd2F6QmJlakhTLTVJSlVyMjZUbXZHS0JhY2c0YTN2VGh4M3QzSjRvT1ZsLW1RdS1LeEoyZHhEVUZUZTdBR3BIb0l5aU4yVUNEVXBwLWZWS1k?oc=5",
+    "source": "https://radioalex.com.pl/"
    },
-   "activity_date": "2026-12-12",
+   "activity_date": "2026-12-14",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1556,7 +1556,7 @@
      }
     ]
    },
-   "news_30d": 66,
+   "news_30d": 63,
    "news_365d": 175,
    "latest_news": {
     "title": "제10회 토레스 베드라스 주민참여예산에서 22개의 우수 프로젝트 선정",
@@ -1884,16 +1884,16 @@
      }
     ]
    },
-   "news_30d": 125,
-   "news_365d": 352,
+   "news_30d": 127,
+   "news_365d": 355,
    "latest_news": {
-    "title": "Ciudadrealeños가 참여예산 개선을 제안한 도시 구석구석",
-    "title_original": "Los rincones de la ciudad que los ciudadrealeños proponen mejorar en los presupuestos participativos",
-    "date": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWVIcDkxX0VxNVYxbkJMWDFhc1duM1phcFJOY1FTblpqb3Bzak1oaXlsV0w3QW53RnlYMFBpOTFTemY2aTBiSC1XcE5fTDI5NVFHdTJiV1JQVmVaZm1UamNSejYzaGJuNmtOekFJNVIxbmltczVBZm9mOFJ1RjY2N1V0UWppR0IzOS1SWFE1VmZMX3EtTDNWU2xKZ19USzhGNDdhTmRpVjFuWkJacjJZZ1VQRmx6bjh0aFYyMEo2aEhoa2lRalFxT19nR3BqalJvemg40gHnAUFVX3lxTE80LTViS0F5UWlIbEJsMXhremlkYzdYRUdjZXlCWXM4eTdfRDVfR2pldnljWWdqOTVIU3h1TTE3LVloeHh4blE3RXVObDQxdlNzaEFfZHo3SzVqaFFsb3Y1YU41SzZmYUVhTXNDNEttaXVFc1RvaHFBR0w0TUF2LTVJRUFiVjg4bGtfcGgyTDJSMUFMN1NwZ2g5ZC1ETFlaWWJJMWlFaGFnRzgyekZYMlhNWUctVHdoMnRaUjE3VXdUYmlxRFFNR2pTWUVUam5UbWxjMG02RTJQWTVtcjg2MmNaVHJybnNJbw?oc=5",
-    "source": "Cadena SER"
+    "title": "메호르(Mejor) 주민들, 주민참여예산에 학부모-교사 협회(AMPA)를 위한 물품과 피크닉 공간을 요청",
+    "title_original": "Los mejoreños piden material para las AMPAs y merenderos en los Presupuestos Participativos",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZHpBT3Q5UTMtZjlDV25WLUwwS0hfcHZ1eUw2R1poMUpJbzJlZ1JXcUh6NUZDMnk5N3ZOd00yZ0ZKaFVMN0ZtTWxxSUkwZ2lHSHBrUGVzVjNXcXFZSGQ1a0FadlF6QXVqNm1iM2lQMWRPaTFqQ3RQT1RYMVYwc0tfVC00YmJQWWEwUW51dDZKelppQTM0cnlZOTMwWEtfOGlGbzVNUTZaOWNGc09qLWhIUF9SS3ItSlI0UTd5cXFVOXJjVHVad0w3eVdacFFYTzgwM0lHc1hJOGZFaFltZFlUdzFMenZTZy0zVS1xWEY1ZGJHb3Z3V0xZNzVtOFFLSUZyMld4ei1PMUdZWTJrSmc?oc=5",
+    "source": "eltelescopiodigital"
    },
-   "activity_date": "2026-12-11",
+   "activity_date": "2026-12-14",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2404,7 +2404,7 @@
      }
     ]
    },
-   "news_30d": 46,
+   "news_30d": 44,
    "news_365d": 117,
    "latest_news": {
     "title": "참여예산제, 포르투알레그리에서 시민 참여 기록을 경신",
@@ -2595,9 +2595,9 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 44,
+    "stories": 46,
     "multi_outlet": 1,
-    "stories_12m": 63,
+    "stories_12m": 65,
     "multi_outlet_12m": 1,
     "months_12m": 13,
     "last": "2026-12-13",
@@ -2611,29 +2611,29 @@
       "outlets": 2
      },
      {
-      "title": "La Candelaria, 2026년 참여예산에서 82개의 시민 이니셔티브를 우선시",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdVAtak9KLWFyMUVfSkNxMXVaak9tWkU0SzhjSGxPMnplam42ajBaQU50bzdpbTdZTmhKRlFnZ1lvNFNxRHRFMzluUGYxQlJwbUNwWVpXZERiZ2V1VjN3S3RTMnI4MWR5Z2llR0d6cnVqaDlkQ0k0Ylk2MGhoNmE2MFR3?oc=5",
-      "source": "Secretaría Distrital de Gobierno de Bogotá",
-      "date": "2026-12-11",
+      "title": "보고타, 주민참여예산제 이니셔티브 97% 실행으로 시민 참여 촉진",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGtaR3d3dWppTDZ6VU8zaXlUbURvdXp3Skw2TjVmZ09xX1lVczNJUnp3ZkNLR3FqY3o2dlpOc1FwQ3lhQnliTGE0MjJ2ZHV1NTNiUm1mVktLbm95M2NhemhDSzhLN2Z6bW9ibGRnSXFKWGV3T3ZrTWJkMWw5ZlNVX0hLem9FX3FoUkh0d0hvZ1NoUUt0Z3YtUW10VW5vTDZPZUs4YkhielNzZ2haZ2xfVTEzaHdwcng4RmR2MEhLMm5CSVU1RE1pMGg2VXVBclBrWXQyZjl30gHbAUFVX3lxTE5sakE2eWIwQ0F0ZHBHYUhUelR2dTVlejdXQUd3QXprV21aV0luY1MtS2NzSVk4OXgwR3pOZmRmcTJab2JxQlVYMU1Ed2NUcXRybmFvejlPelpzZFhlX2ZIRHh0VFJSeTROTTgwV0FZV29oME1iY2lCUUgxMjY2cWItS2t6ZHVhSU4xZWIyc2RZeW9BSlp6a012Y2FzcmJvUWpaTEtRZnZRMkNvM3llc0ZIdFN3SVlxZ2ZsNDJwNzB1YWxxUXNXRTk1THlRcWJURGRCTlN5NFZRenFiQQ?oc=5",
+      "source": "Pulzo",
+      "date": "2026-12-13",
       "outlets": 1
      },
      {
-      "title": "Barrios Unidos를 위한 계획 수립에 6,000명 이상의 시민 참여. 이것이 2026년 참여예산의 결과였다",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ra3ZUZzM3OGlNMGFWc0F3QmRmQWN5Tm5yOUJxS1U0OHllaVJCWHU2TnY3Z3ZUU0tfdVFndnYzSnphODVQUEZMOTR0VDlzOUxIb3JJOXZZaXBzcEV5dXFTRkJzUkdXNTUzaGh5OHRRQjYzNDRRakJXakh5X0pYVGs?oc=5",
-      "source": "Secretaría Distrital de Gobierno de Bogotá",
-      "date": "2026-12-11",
+      "title": "보고타, 주민참여예산제 시행 성과 발표",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0FXSG01NHRJelNWTnY2bkI2Y21BeXFvYlY5U2l5aFZTTDgyeWZTbzExaE9Kd0UwRlZSZGFtbjNZemN1Y0ZPWWhISWI3TWx5bnRmSzF3cnNWNmpBa2dwR0RzZ2dqYlZZTi1fb1hiVFVEMWpTVG5WLXlfQ0ZxZkQtR2xsZFU3UzJVWlhOTEh0aVNyNFIzY1N4UVktMFhUbEdkNGdsanRpMl9zdWdCVHh5cTdCSVd1UFk?oc=5",
+      "source": "Bogota.gov.co",
+      "date": "2026-12-13",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 25,
-   "news_365d": 65,
+   "news_30d": 26,
+   "news_365d": 67,
    "latest_news": {
-    "title": "토뇨 오초아 시장, 주민참여예산 3배인 1억 5천만 페소로 증액",
-    "title_original": "Toño Ochoa triplica el Presupuesto Participativo a 150 mdp",
+    "title": "보고타, 주민참여예산제 이니셔티브 97% 실행으로 시민 참여 촉진",
+    "title_original": "Bogotá impulsa la participación ciudadana con la ejecución del 97 % de iniciativas de presupuestos participativos",
     "date": "2026-12-13",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWU9VazNVVUl1anVPZ3g0NHNHN3VRdDI1Y0VOLVhSM0g0c3JBYm85dDRON0hHdGxJZHlLWG04OFhiMmFvZ0JwUmkzUl8wOF96dUF4SF9mMWNrX1hlMFg0YW1XT1NUX1ZMbDhfRE5tUHpNcjRkMlI0b0VCTDlkT0MtQkJQb0EtVGJ5VXBZ?oc=5",
-    "source": "YODeportivo"
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGtaR3d3dWppTDZ6VU8zaXlUbURvdXp3Skw2TjVmZ09xX1lVczNJUnp3ZkNLR3FqY3o2dlpOc1FwQ3lhQnliTGE0MjJ2ZHV1NTNiUm1mVktLbm95M2NhemhDSzhLN2Z6bW9ibGRnSXFKWGV3T3ZrTWJkMWw5ZlNVX0hLem9FX3FoUkh0d0hvZ1NoUUt0Z3YtUW10VW5vTDZPZUs4YkhielNzZ2haZ2xfVTEzaHdwcng4RmR2MEhLMm5CSVU1RE1pMGg2VXVBclBrWXQyZjl30gHbAUFVX3lxTE5sakE2eWIwQ0F0ZHBHYUhUelR2dTVlejdXQUd3QXprV21aV0luY1MtS2NzSVk4OXgwR3pOZmRmcTJab2JxQlVYMU1Ed2NUcXRybmFvejlPelpzZFhlX2ZIRHh0VFJSeTROTTgwV0FZV29oME1iY2lCUUgxMjY2cWItS2t6ZHVhSU4xZWIyc2RZeW9BSlp6a012Y2FzcmJvUWpaTEtRZnZRMkNvM3llc0ZIdFN3SVlxZ2ZsNDJwNzB1YWxxUXNXRTk1THlRcWJURGRCTlN5NFZRenFiQQ?oc=5",
+    "source": "Pulzo"
    },
    "activity_date": "2026-12-13",
    "registry": {
@@ -2972,12 +2972,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 263,
+    "stories": 266,
     "multi_outlet": 27,
-    "stories_12m": 325,
+    "stories_12m": 328,
     "multi_outlet_12m": 27,
     "months_12m": 13,
-    "last": "2026-12-13",
+    "last": "2026-12-14",
     "window_days": 183,
     "evidence": [
      {
@@ -3003,16 +3003,16 @@
      }
     ]
    },
-   "news_30d": 214,
-   "news_365d": 370,
+   "news_30d": 212,
+   "news_365d": 373,
    "latest_news": {
-    "title": "참여예산 사업을 통해 SN을 계속 지원",
-    "title_original": "Sigue SN con obras del Presupuesto Participativo",
-    "date": "2026-12-13",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHdsVjVrWDFrU0JpY2tSMTg2QkF2alg2cUxsSGJ6RnBiNDRrdWpTWGgtUDhPRkIwRFVDQllBaldWX2pZWThRWGVNcUc5UmlCc0kzMGpGV2tsLVM4T1NEZmV3dGpVTHZhaU1QZFdjbzNnaURfQUktY1hza1pyQmZaMTZQSVdYUFNRczJxadIBkgFBVV95cUxORTdIeXAwem1fZ19RYTdveURLNGNBZFFrRWVxQV91VHRqUk5DUkpTM1F0M3U1ZGJxY3lmZUJKUVB6VXk2Y3Mwdkg5UHJENXpnNmFzMXYyQlBYTlRfQnNTLWQwWjdtWGpzTTdRbHpZX3YtZzRrb1ZMamVGLURCcHJrNkJYNkRNTTZ6TFdGUVdUbFp3UQ?oc=5",
-    "source": "El Porvenir"
+    "title": "토뇨 오초아의 주민참여예산제와 함께 대가족이 단합하여 나아간다",
+    "title_original": "Avanza unida la gran familia con el Presupuesto Participativo de Toño Ochoa",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXl2Z3NlNy16b19IQ1loNFJ6b1FqRHgyZHZodUo5Y0swMm9QSGZQdktFeVo5bmRXdFpDZUpJVFNQNlpuX0xJVjEybXppMEhYa3BxUkZ6dXJHZnN4R0RnQ0t2VG5vRVNXZEdPOF9aV04zV2VobXBYSG5CN0pkcVpaVEpPb2lFZ3FpdlI3dVlpazM1ZmEzbzlfZkhJX2Zkc3RhaHFGUTdEZkM3ZXo3TXh4VDVuSlV0cG91clVPUWpwdGFOUQ?oc=5",
+    "source": "El Sol de México"
    },
-   "activity_date": "2026-12-13",
+   "activity_date": "2026-12-14",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -3277,7 +3277,7 @@
      }
     ]
    },
-   "news_30d": 3,
+   "news_30d": 2,
    "news_365d": 24,
    "latest_news": {
     "title": "몬테비데오 시(IM), 이번 주부터 주민참여예산 사업을 시행하기 위한 작업을 시작",
@@ -4036,12 +4036,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 249,
+    "stories": 251,
     "multi_outlet": 66,
-    "stories_12m": 315,
+    "stories_12m": 318,
     "multi_outlet_12m": 74,
     "months_12m": 13,
-    "last": "2026-12-13",
+    "last": "2026-12-14",
     "window_days": 183,
     "evidence": [
      {
@@ -4067,16 +4067,16 @@
      }
     ]
    },
-   "news_30d": 258,
-   "news_365d": 574,
+   "news_30d": 268,
+   "news_365d": 584,
    "latest_news": {
-    "title": "인천 부평구, 주민참여예산 94건에 17억 8512만 원 반영",
-    "title_original": "인천 부평구, 주민참여예산 94건에 17억 8512만 원 반영",
-    "date": "2026-12-13",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MSkx4N1JuMWphRlhoQzlnWWRrR2lscW5FUk1ySlAwTTJ2bHZfNTNiQ1dWemdNM2RSUzFVaVZ3WjlZYjVDMGwtY1BZOTRXYTY0bHNnbk5xdmktOElkNXE5aEdR?oc=5",
-    "source": "경기신문"
+    "title": "세종시 2027년 본예산 집행부 조정안…시민참여예산 3억3000만 원 감액",
+    "title_original": "세종시 2027년 본예산 집행부 조정안…시민참여예산 3억3000만 원 감액",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Vbm9MRjNNMEVad1ZCMDNyd095SERIWmc4MUVDSGpTdVR2M05ma2w4MDBCSDh0NE5pemdiVjUxX1JxQlU5bEFRbW1JcXc?oc=5",
+    "source": "대전인터넷신문"
    },
-   "activity_date": "2026-12-13",
+   "activity_date": "2026-12-14",
    "registry": {
     "participedia": 2,
     "participedia_verified": 0,

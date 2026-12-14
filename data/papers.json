@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-13T09:08:09.352786+00:00",
- "count": 257,
+ "updated_at": "2026-12-14T09:31:45.654481+00:00",
+ "count": 263,
  "items": [
+  {
+   "id": "doi:10.56689/proceedings.v5i3.3307",
+   "title": "Evaluating School Operational Assistance Fund Management and Financial Reporting: Transparency, Accountability, and Digital Governance at a Rural Public Junior High School in Garut, Indonesia",
+   "authors": [
+    "Helpi Susanti"
+   ],
+   "venue": "Proceedings",
+   "published_at": "2026-12-12",
+   "doi": "10.56689/proceedings.v5i3.3307",
+   "url": "https://doi.org/10.56689/proceedings.v5i3.3307",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This study evaluates the management and reporting of School Operational Assistance (BOS) funds at SMPN Satap 2 Caringin, Garut Regency, Indonesia. A descriptive qualitative case study employed interviews, observation, and document analysis, with data reduction, display, and conclusion drawing. The findings indicate a structured process involving participatory budgeting, expenditure authorization, digital bookkeeping ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Development",
+    "Accounting and Financial Management",
+    "Financial Literacy and Behavior"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "학교 운영 지원 기금 관리 및 재무 보고 평가: 인도네시아 가룻의 한 시골 공립 중학교의 투명성, 책임성 및 디지털 거버넌스",
+   "_tr_tried": true,
+   "title_ko_mt": "학교 운영 지원 기금 관리 및 재무 보고 평가: 인도네시아 가룻의 한 시골 공립 중학교의 투명성, 책임성 및 디지털 거버넌스"
+  },
   {
    "id": "doi:10.4324/9781003796626-12",
    "title": "Integrating Global Community Members into Local Participatory Budgeting Processes",
@@ -28,6 +54,32 @@
    "title_ko": "글로벌 커뮤니티 구성원을 지역 참여예산 프로세스에 통합",
    "_tr_tried": true,
    "title_ko_mt": "글로벌 커뮤니티 구성원을 지역 참여예산 프로세스에 통합"
+  },
+  {
+   "id": "oa:W7250826498",
+   "title": "Más allá del diseño institucional: una matriz político-territorial para el análisis del Presupuesto Participativo",
+   "authors": [
+    "Melina Jakubowicz"
+   ],
+   "venue": "Revista de Ciencias Sociales (Universidad Nacional de Mar del Plata)",
+   "published_at": "2026-12-11",
+   "doi": null,
+   "url": "http://fh.mdp.edu.ar/revistas/index.php/sudamerica/article/view/10176",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "El artículo propone una matriz político-territorial como herramienta metodológica para el análisis del Presupuesto Participativo (PP), con el objetivo de integrar dimensiones habitualmente estudiadas de forma fragmentada. A partir de una revisión de la literatura sobre experiencias de América Latina y Argentina, se analizan los principales debates sobre el potencial democratizador del PP y las tensiones derivadas de ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Public Policy and Governance",
+    "Politics and Society in Latin America",
+    "Local Government Finance and Decentralization"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "제도적 설계 너머: 주민참여예산 분석을 위한 정치-지역적 매트릭스",
+   "_tr_tried": true,
+   "title_ko_mt": "제도적 설계 너머: 주민참여예산 분석을 위한 정치-지역적 매트릭스"
   },
   {
    "id": "doi:10.18572/2500-0349-2026-4-20-25",
@@ -57,6 +109,34 @@
    "title_ko_mt": "옴스크(Omsk)의 사례를 통해 참여 예산 참여의 지속 가능한 모델 식별"
   },
   {
+   "id": "doi:10.17605/osf.io/9spra",
+   "title": "Citizen-centered democratic innovation: Understanding citizen preferences for participatory budgeting algorithms",
+   "authors": [
+    "Hanna Kern",
+    "Jan Maly",
+    "Felicia Schmidt"
+   ],
+   "venue": "Open Science Framework",
+   "published_at": "2026-12-09",
+   "doi": "10.17605/osf.io/9spra",
+   "url": "https://doi.org/10.17605/osf.io/9spra",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "According to the Vienna Manifesto on Digital Humanism, digital technologies should be designed to promote democracy, inclusion and enhance civic participation. Today, the need for new forms of political participation for ordinary people is higher than ever in light of the record low levels of trust in politics and declining civic engagement. One of the most widespread and popular examples of democratic innovation is ",
+   "source": "OpenAlex",
+   "type": "study-registration",
+   "concepts": [
+    "Electoral Systems and Political Participation",
+    "Game Theory and Voting Systems",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "시민 중심의 민주적 혁신: 참여예산 알고리즘에 대한 시민 선호도 이해",
+   "_tr_tried": true,
+   "title_ko_mt": "시민 중심의 민주적 혁신: 참여예산 알고리즘에 대한 시민 선호도 이해"
+  },
+  {
    "id": "doi:10.30932/1992-3252-2025-23-3-6",
    "title": "Intra-Settlement Roads in Russia: Development Through the Use of Participatory Budgeting",
    "authors": [
@@ -82,6 +162,35 @@
    "title_ko": "러시아의 마을 내 도로: 주민참여예산을 통한 개발",
    "_tr_tried": true,
    "title_ko_mt": "러시아의 마을 내 도로: 주민참여예산을 통한 개발"
+  },
+  {
+   "id": "doi:10.23857/pc.v11i12.13108",
+   "title": "Didáctica del presupuesto participativo escolar para comprender decisiones públicas en Educación Básica Superior: revisión bibliográfica de estrategias",
+   "authors": [
+    "Carmen Vanessa Macas Armijos",
+    "Carmen Mariela Ramírez Valdez",
+    "Shayuri Vanessa Gálvez Robles",
+    "Maryuri Eleyda Gálvez Robles"
+   ],
+   "venue": "Polo del Conocimiento",
+   "published_at": "2026-12-08",
+   "doi": "10.23857/pc.v11i12.13108",
+   "url": "https://doi.org/10.23857/pc.v11i12.13108",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "El presupuesto participativo escolar ofrece oportunidades para vincular la educación ciudadana con el análisis de decisiones que afectan a una comunidad. Sin embargo, participar en votaciones o formular proyectos no garantiza comprender cómo se asignan recursos públicos. El objetivo de este artículo es analizar las estrategias didácticas y las condiciones de aplicación del presupuesto participativo escolar en Educaci",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Citizenship Education and Democracy",
+    "Educator Training and Historical Pedagogy",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교참여예산제 교육론: 전략에 대한 문헌 고찰",
+   "_tr_tried": true,
+   "title_ko_mt": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교 참여 예산제 교육론: 전략에 대한 문헌 고찰"
   },
   {
    "id": "doi:10.48550/arxiv.2612.10872",
@@ -140,6 +249,32 @@
    "title_ko_mt": "민주주의 큐브를 통한 참여 예산: 브르노의 시민 영향과 행정 필터링"
   },
   {
+   "id": "doi:10.5281/zenodo.25165525",
+   "title": "PARTICIPATORY BUDGETING AS A MEANS OF INVOLVING RESIDENTS IN LOCAL GOVERNMENT: THE CASE OF SHYMKENT",
+   "authors": [
+    "Mambetkulova Aigul Salykhankyzy"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "published_at": "2026-12-04",
+   "doi": "10.5281/zenodo.25165525",
+   "url": "https://doi.org/10.5281/zenodo.25165525",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This article examines how participatory budgeting gives Shymkent residents a say in local spending. It compares the budget request and procedures for reviewing residents' proposals with practices in Porto Alegre, Paris and Madrid. Assessing resident participation requires evidence on who submits proposals, which projects are selected and which are completed. The author recommends helping residents prepare proposals, ",
+   "source": "OpenAlex",
+   "type": "conference-paper",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Local Governance and Planning",
+    "Politics and Society in Latin America"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "주민을 지방 정부에 참여시키는 수단으로서의 주민참여예산제: 심켄트 사례",
+   "_tr_tried": true,
+   "title_ko_mt": "주민을 지방 정부에 참여시키는 수단으로서의 주민참여예산제: 심켄트 사례"
+  },
+  {
    "id": "doi:10.36367/ntqr.22.4.2026.e1372",
    "title": "Ethnomethodological Study of Actor Network and Social Identity in Budgeting",
    "authors": [
@@ -167,6 +302,32 @@
    "title_ko": "예산 편성에서 행위자 네트워크와 사회적 정체성에 관한 민족방법론적 연구",
    "_tr_tried": true,
    "title_ko_mt": "예산 편성에 있어서 행위자 네트워크와 사회적 정체성에 관한 민족방법론적 연구"
+  },
+  {
+   "id": "doi:10.17323/1999-5431-2026-0-4-140-161",
+   "title": "РАЗРАБОТКА МОДЕЛИ ИНИЦИАТИВНОГО БЮДЖЕТИРОВАНИЯ ДЛЯ КЫРГЫЗСКОЙ РЕСПУБЛИКИ С УЧЕТОМ ОПЫТА РОССИЙСКОЙ ФЕДЕРАЦИИ И РЕСПУБЛИКИ УЗБЕКИСТАН",
+   "authors": [
+    "Ю.В. Петрова"
+   ],
+   "venue": "Public Administration Issues",
+   "published_at": "2026-12-03",
+   "doi": "10.17323/1999-5431-2026-0-4-140-161",
+   "url": "https://doi.org/10.17323/1999-5431-2026-0-4-140-161",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "The Kyrgyz Republic is currently addressing the challenges of modernising urban and rural infrastructure, and the search for an adaptive model constitutes a strategic priority for territorial development in the country. The article examines approaches to forming a participatory budgeting (PB) model for the Kyrgyz Republic, drawing on the experience of other countries. To develop an adapted PB model for the Kyrgyz Rep",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Local Governance and Planning",
+    "Legal and Policy Issues"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "러시아 연방 및 우즈베키스탄 공화국의 경험을 고려한 키르기스스탄 공화국을 위한 주민참여예산제 모델 개발",
+   "_tr_tried": true,
+   "title_ko_mt": "러시아 연방 및 우즈베키스탄 공화국의 경험을 고려한 키르기스스탄 공화국을 위한 주민참여예산제 모델 개발"
   },
   {
    "id": "doi:10.1111/pbaf.70050",
