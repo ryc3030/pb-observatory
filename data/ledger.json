@@ -1,5 +1,145 @@
 [
  {
+  "key": "news:FRA:099b6dda79b085",
+  "date": "2026-12-15",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "참여예산 : 9개 프로젝트 선정, 1월 투표 개시",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUG1QS1FvSlQxcUdRcjhhSm1kSUdlYTc0SjgzS0RCdUVYTVpBM3B6OVVnWmswYWx6UTIzWXRoSnVMdjdndk5TdV9zdURYY3BqR3o2aDloODdnbmtDal9nODVkUF9DLU5tWXFDNlFxN2c0aDhKYjVOV3I5NlVzMGtibHIyTGsyWnRZV3ZZemFWdFE4UndTTDFkWDJfVlY1LXJxV1VFMnpPYUM5b2VNanYtX0lXdXVNaDhDOTFDZFc1Q1QyanhzZmtTZWhzc0tWcG1uUUZtTk9TUmRzbmE10gHiAUFVX3lxTFBMMklSa01zWUVMUFg3UXhKODhCNlZWZTR4NFNVdWU4aFhCOUN5T2g5VnVUbTZFdENsZGh3VndPSXJlMGs1Mi0zYWtjdnRqaFZNMHg1ZDFVYVJ3ZWE1Ynp2QVdYSTNURTJVWFNqZXd0ZnpvQTNEbDFGa3hzR1VGYTY5T0xheFFpeXZ0U01VX25qaUxHeDRZekR5LVYyemZWNVYyNjZZcXJMdVhtUFBpUWRlY3pUOUswNXpGRmtLbVVCSDhwMEd6RlpSTllnU0RZY2pGSGpxNmhjNFBTVWNjZmNyLXc?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:DEU:473a2982042e32",
+  "date": "2026-12-15",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "Dorsten 주민들, Lembeck과 Holsterhausen의 대조적으로 시민예산에서 60,932유로를 사용",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONktVa002Wlp1VUk2enY5RzMtdDRDNWstMFFkRlA2aXVpWS00MVlfWFBid3NGUk1Td0JJRDNqUnhRQS1VSFp5M2hjb0szRk1aMGNSdkxBa1FMeXdIMGx6OXZKQTV3elRzNFRDTUU0N0dZOVVZamVUQTQyMHhmRHRTank1OUJ2bDVrVXNXSVlCcVl4UV9aQkRuZFhwenZQdWFrSXJmODF4SERBUzlpRXZaNkNXczNPMkI0VW1fTEp0djBtT0RLejdManlxRQ?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:POL:9ca6754f39e407",
+  "date": "2026-12-15",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "Mikołów – 2026년 제11차 참여예산 설문조사",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVRJUEhScnJsb3RhemxqcWxJRU5mTHNveEZzRnNWaGl2eGc4SzJpWWJzamM2OWh3TWJEQTE1c2M5cnhyWm96dGREVVdzRlVaN215LXptQ2N5Vmh6ODUtcW5MN1BWdGc5Ul9oS2RMUDlLTm1UN2xxdDR1ODc0MkRCaU15M29TNmhxNEZXUHRvNF9EMFo5dDZFQkdTSVVENlctVktNeERsUEU5QQ?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:PRT:cab7235fb552f2",
+  "date": "2026-12-15",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "Benavente, 공개 협의를 위해 참여예산과 전기 충전기를 제공",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXV2RXp1bFlBOUhBUUE1WlZZUEJjWmxDbFhfQW9fRGYxWkgtbWZGdk9UdlIwNkdaMWpwODZZRzlZZVlmZUtzdXpwWTh6aVVNMzkyVVVZa1VxQlVRUDVpbXdpZm9fM0hUdkJZclpvb3dUX1FNQUlkQm5fMlFpVGdiTFJLMmYyQndyQ1VBVVVyV0llMGFEa0JyQlZJR3laOXhnakt6MHFTY24wLVVBSFdFQXloZkVnSExDMW85WEJyZWFjWms5dktueWhLUVBfdw?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:ESP:497c5963c87198",
+  "date": "2026-12-15",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "참여예산 Lugo 2027: 4,000 기여",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZk04b0FydEFDdmdEeFI4UkRxdkN4Ulh3UjAwaVd4aVBhWEtOUDdXWDZYc0U2ajYzekRxbC05aFd3YWJhVEFMRzAyVlBZRmZVWlF4S0xyR3YtMGFJV1Q2YkZpQWg4ZmIyYnNPaFVnR1Q4SDFCVDNrSjN6U3djUHpmbW9XU0RVUVl5VnJqVk1fby1QSlRtRnphUFoxTWlCeXV4b09RQldncXFDT2lkWm5hWTh0OWhNU04zRGprbw?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:UKR:4fe69005f10bfb",
+  "date": "2026-12-15",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "학교 공공예산: 시민들이 지역사회 기금 분배에 영향을 미칠 수 있는 방법(비디오)",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84dDdUTUI0ZG91aTF4QnpwdFVHaHhBSHhETkExWmJza2RUWE5kMy1ldHRMVjUzVVNTLWVIekxiYnVFckhRUm9raVpWYVVtTHc3Vktn?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:GBR:d215432fbe38c7",
+  "date": "2026-12-15",
+  "iso3": "GBR",
+  "type": "뉴스 신호",
+  "label": "영국",
+  "text": "자료: 메인스트림 PB 지원 - 8단계 가이드",
+  "url": "https://www.pbscotland.scot/blog/2026/12/15/resource-supporting-mainstream-pb-8-step-guide",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:BRA:fe2e3378b67235",
+  "date": "2026-12-15",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "포르투알레그리, 참여예산 부문에서 기록을 경신",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVtRTRDRm1jdEdReU5Odk1JQURhZmZmQVZMZ0FlLU1wTmxCVXdwVnlvME1MeWlTMlI1STVROFNxREZGY2pjRmZWTWJjdUstTmdSRmRxelEzSTNzRHRxa3VTbHg5VkN0R3FLTUVvNzRWb050eFBVbU14MU9rS0EzTlFSLTN1S1ZEdTMwdjBNV0ktZ255Z2dfdG1B?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:KOR:200c6c71a0bee6",
+  "date": "2026-12-15",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "마포구고용복지지원센터, 주민참여예산 ‘이모티콘 작가되기’ 마무리… 15명 작품 20개 네이버 OGQ마켓 승인",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90ejY4TThOemFpWEs2ZzZQYlJ2QmRNaG1LT2JuczZ1UGhJdjBCbndDZGNEeUZGZVFvZTBhbmFGQzBrVzBLb3hweXdCbXd5VVhQemFNaDB2c0d4LUpGdGhCT29EZFlhVldK?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:LTU:885e4ab90d0086",
+  "date": "2026-12-15",
+  "iso3": "LTU",
+  "type": "뉴스 신호",
+  "label": "리투아니아",
+  "text": "참여예산 투표 리더 - Šeštokai, Galst Lake 근처 및 지구 입구의 프로젝트",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlZWamtZdjlBVDBfT0pLekVLTEttM2hXcnVrUWc0T2VYczduYW90YlRtSjhBcF9xSTZudmhhQnFwMVFSMlJuNmxGWTlWQXZJUWhJcDFndTUwdzJsTG83N3U2ekJicy14SHFHVkJuSEViY1hERmNFazJ0M3dsTG9uU1hxRm1uVlhUWERRZUZaWkVvSlY1?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:COL:017bce02d01e38",
+  "date": "2026-12-15",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "보고타, 참여예산 집행 가속화",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWN5X0VvYUZ5T0Ntcmh6WjFhUXJuRzF3el9lNVAtSDJKLWRsM0hWXzdxV0xsTXoxempwam4wOHdQT20zeHVMYy1MWjEzR25ZSk0zSmFsU2VrSnN6MUl5YXlDN1JPODRYcWh6dnZiUUVtZDQ2WFhKelRkdUFoN19VVVBHYU8xRUJnamhtcmlRMXVhOVE?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "news:MEX:2f14f27b21b64b",
+  "date": "2026-12-15",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "109개의 시민 프로젝트, 베니토 후아레스에서 2026년 참여예산 투표에 진출",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTG5ZdGthMW9tYWdSazdyd3RmdnNpQzB0LU9XWWlTMnNCY0JvcTlKM09hT25rYWxaWUEwWUlseFVmM0VrMEtEeGV3NlRMTDVmMXdxMmd2WERrLXBCaEdKdTg4by1rbUVqcFRhelJ6UGhSdVRMeDRLc2gwLXZzNG9wVDhSQkhKN3U0WEFCdnowT0VxczlTSWRVWXdfcC1yUFI3dnFlZU1rSGpBNkRRZDU0Z29faG5COUNnZHFmZ3BEQ19MTVk?oc=5",
+  "observed_at": "2026-12-14"
+ },
+ {
+  "key": "paper:oa:W7252375404",
+  "date": "2026-12-15",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Revista Científica de Ingeniería Industrial",
+  "text": "Playa 지방자치단체를 위한 DECIDIMOS 플랫폼의 청소년참여예산 프로세스 설계",
+  "url": "https://rii.cujae.edu.cu/index.php/revistaind/article/view/1376",
+  "observed_at": "2026-12-13"
+ },
+ {
+  "key": "news:ITA:aa13f5a3fe0d3b",
+  "date": "2026-12-15",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "브레시아 참가. 참여예산",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ09sbnlETmxDaXVNcmJfdzM0RUxhamd2RVBDbmtIQmxXQmozZkUxc2FISVJUQUJZY25zS2Vpa1Vsa29BSlo3UXU1VHVlT2J2Y1BrOEpSX0YxNWV2anljNjd4Tnp1Q3A0bDgwNmhHRFNoQVpKU2RFa3BOVHZtX3hmc1NrMXA?oc=5",
+  "observed_at": "2026-12-11"
+ },
+ {
   "key": "news:FRA:9dab95b0849ee3",
   "date": "2026-12-14",
   "iso3": "FRA",

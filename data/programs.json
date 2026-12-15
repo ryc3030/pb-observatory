@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T09:31:45.654481+00:00",
+ "updated_at": "2026-12-15T15:27:17.704037+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-14T09:31:45.654481+00:00",
+    "checked_at": "2026-12-15T15:27:17.704037+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-14T09:31:45.654481+00:00",
+    "checked_at": "2026-12-15T15:27:17.704037+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -406,6 +406,12 @@
    ],
    "related_news": [
     {
+     "title": "아이디어 워크숍 2 – 참여예산 – 파리 17번째 미디어 도서관 시청 에드몬드 로스탕",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOFl3Ujdjd05uOFZLV0hRcVBqZGxPOUdIQUZWYkRBOTZSbWVtNHBkamp5aFcxdjZBcTFBS0k3OWprV1ZRZzZSX3Q2VEh5SkNDYXRDQU44dWRIS1F6WGNNb0RCeGRfRUpnZnFuQld6N3F4aWNvSXJCOWllUmIyM2RwWTROcVAxd0cwZUJrQ2FjWEZfNkRRajRPd2tyUDhLVnU2U3RkLU9GZ1ZIeWhhbFdZQmlRbkxLenBGQ3hlb29ZNXBES19HMWN2VzZ1bEcwaEJocVpHTE5hR2FRdw?oc=5",
+     "source": "Unidivers"
+    },
+    {
      "title": "아이디어 워크숍 1 - 참여예산 - 파리 17구 시청사 17구 시청 - 2027년 1월 13일",
      "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXNJQS1RQWJoUk8tQThyRG8xZko3enlFYkdLMjNtb21xcWNsdUdXSjdlU3pOYlpWVVVSY2c5cmE2UDJyV2U0d19JV1BDTmc3Q1Y1VVFacml4eU9BQnRHR1JjNm0wbFdRb19MVGZuX0V4WU56RlVxVzg1M3F0VUJ1RGozQkNQcHlTZ0tOeVNVcnRadDlwTFROdEVBekZyaGpyWmJOR25EcGxFU1EtclpvSFdodEIxMXRlWkpVQWlxamhnTGRJVHpjYWVDcXE1RGdPdWJjWGFkcWZmWHV0?oc=5",
@@ -416,15 +422,9 @@
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTDhxV3hBeXlXQnN6bVd3T09GQmVnZ19NQUtGd1F3MjlraDF4dDZVY1QzUDlIV1d5d2RQc3cxRlk4cEVnRmxYYWVyZ3BkWkp6Rk16bE1TMzZnSUlQQmRMc1BtODRzQ2tDUmJDY2ZBZzhNRnJTR1ZhQW5wU2xtdlpSZENHRU5USG1IdGpmX0lQaFVPRmZGQ0ZQcEFkMTc5aXZXY3dvWm1zVzhNSnZlU1lOeXlCa05BbTl1MVdPcjBBX25mUE12eFM4d2swYjJ6YVFCRWxaNnQ3aDFldGNE?oc=5",
      "source": "Unidivers"
-    },
-    {
-     "title": "Seyssinet-Pariset. 개발사업부터 시민행사까지, 주민참여예산이 진화하고 있다",
-     "date": "2026-11-28",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPckotSVY2MW9iVU1ZYXR6N0FVeUU2N1pxQUdySmxZSVlrR0NPZ043eWxELWNyYXVCbFBpU3ZZa0xtS0dEZGltN0JTNlVUVlFBZjl5RkEwZmRnSXRjdEJraDdTampuOTVKM0tUWWltalYxNU1tTnB5UXY0SGJ6NXozSVQ3UzBSZjhTMUpHYnVHWWNCWkQ2eHRnSmhjNlF0WWVJUHU4RkZSR2xDNUlpcVE2bWZLWGExek5KWGFwckdzZVZIQ2JxdGFfZi1ER1FNYy1JSEtBOVJYUGZRSUthUHc?oc=5",
-     "source": "Le Dauphiné Libéré"
     }
    ],
-   "latest_signal_date": "2026-12-08"
+   "latest_signal_date": "2026-12-15"
   },
   {
    "id": "esp-madrid-decide",
@@ -653,6 +653,12 @@
    ],
    "related_news": [
     {
+     "title": "포르투알레그리, 참여예산 부문에서 기록을 경신",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVtRTRDRm1jdEdReU5Odk1JQURhZmZmQVZMZ0FlLU1wTmxCVXdwVnlvME1MeWlTMlI1STVROFNxREZGY2pjRmZWTWJjdUstTmdSRmRxelEzSTNzRHRxa3VTbHg5VkN0R3FLTUVvNzRWb050eFBVbU14MU9rS0EzTlFSLTN1S1ZEdTMwdjBNV0ktZ255Z2dfdG1B?oc=5",
+     "source": "Real News"
+    },
+    {
      "title": "참여예산제, 포르투알레그리에서 시민 참여 기록을 경신",
      "date": "2026-12-12",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUzIxdkNVZFVWQW5ucFRZektnMU84REJteHJScHFpamF0MmhFQXFndzRDQWFqRmtJem0xTlBNWGVzRFlJU0ZaRG5WT2tKY0xSMEJvYUE5bnVsQWFPbDZTMUhGa01aQkYxOTJxTjAtZnBpS2sxN1RuX1hDQWZVY3E1U3F0cklOWUxpbEFPUXRpMGUwRXBtNTB3M0l3eUVoc2JBVm9EX2tMNVdWS3pSaE5hUHVqZHY0UVVGbVBZaTlTVndtWEhqRGpFa0luX1Z0RlpSdWV3a3BwSUQ5RFVOTFBDaXNVQm5jYlV1RW92anhTbklYU2PSAfMBQVVfeXFMTVMyMXZDVWRVVkFubnBUWXpLZzFPOERCbXhyUnBxaWphdDJoRUFxZ3c0Q0FhakZrSXptMU5QTVhlc0RZSVNGWkRuVk9rSmNMUjBCb2FBOW51bEFhT2w2UzFIRmtNWkJGMTkycU4wLWZwaUtrMTdUbl9YQ0FmVWNxNVNxdHJJTllMaWxBT1F0aTBlMEVwbTUwdzNJd3lFaHNiQVZvRF9rTDVXVkt6UmhOYVB1amR2NFFVRm1QWWk5U1Z3bVhIakRqRWtJbl9WdEZaUnVld2twcElEOURVTkxQQ2lzVUJuY2JVdUVvdmp4U25JWFNj?oc=5",
@@ -663,15 +669,9 @@
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblQwak4xSUJhdEdKWUtSb19JRUhYM0ZPdmZ4cGdWMklHME9weGJqTENKNTJjb1p0aGNwbWVlMDI0MVFDamVnLUJNX0VSQU85RlJRdWRucDlzZnd0WmpBVldjUy0xRGNLVUpVZUNPb3R0V0J4R0VVQS0wY3pzTnVVaVNLLWtVVVE1VGF0UTNJbTR5WmVqM1g1S0U5Q2tqMlktX0gydElVc09ndEl0SUJnaGhuajR6T2M5UW1ocWZDdw?oc=5",
      "source": "G1"
-    },
-    {
-     "title": "포르투알레그리의 참여예산제",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblQwak4xSUJhdEdKWUtSb19JRUhYM0ZPdmZ4cGdWMklHME9weGJqTENKNTJjb1p0aGNwbWVlMDI0MVFDamVnLUJNX0VSQU85RlJRdWRucDlzZnd0WmpBVldjUy0xRGNLVUpVZUNPb3R0V0J4R0VVQS0wY3pzTnVVaVNLLWtVVVE1VGF0UTNJbTR5WmVqM1g1S0U5Q2tqMlktX0gydElVc09ndEl0SUJnaGhuajR6T2M5UW1ocWZDd9IBzgFBVV95cUxOT2d0YUtJTE9PRVlVanl5Sl9lTC1kTDlXYXpRTXg3eWo3S3RfV0RFT19ZQmkwRDBNdUpHR3cyQnJvWlNBbUd5LUhWY1FrZk50SWEyQmVtdlVmVVJkTEVrWWhaQmV5aU9xdkVfQzJPRTNETjFaMUN3bkowcUZPVXJacW1pa0hqeE5hNThuUGNXWW1VdlJUXzZnMG0yREUtTXF1em5HRVFDejQwTlBKc0s2cWFFWGtMQ2RRV2tPcEZROS1WVHdQcXpRSFF1QUt5dw?oc=5",
-     "source": "G1"
     }
    ],
-   "latest_signal_date": "2026-12-12"
+   "latest_signal_date": "2026-12-15"
   },
   {
    "id": "bra-santa-catarina",
@@ -1323,6 +1323,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "브레시아 참가. 참여예산",
+     "date": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ09sbnlETmxDaXVNcmJfdzM0RUxhamd2RVBDbmtIQmxXQmozZkUxc2FISVJUQUJZY25zS2Vpa1Vsa29BSlo3UXU1VHVlT2J2Y1BrOEpSX0YxNWV2anljNjd4Tnp1Q3A0bDgwNmhHRFNoQVpKU2RFa3BOVHZtX3hmc1NrMXA?oc=5",
+     "source": "Comune di Brescia"
+    },
+    {
      "title": "주민참여예산, 투표 데이터",
      "date": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDUxUnMyR1NKMDZfQTVOUWd2TExub2doOWZNNGJVVlI0M2RUakt3MXhHTkNrZTByTGNQcEVTLTc5QVFTSzlMYzRlOUpiR2dEWHBCeFNzd2ludll3elpQOFpLYVNvSThsNEJ1V3NGWnItTDBSWDJVYkpoeFlpcHVqY0RCbw?oc=5",
@@ -1333,12 +1339,6 @@
      "date": "2026-12-09",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVNpTTJ4SDdlUGUxdGRENklyMU5TMjF4SGx2T2JLWEJrcy1YLXVqUVY1U0Rsb285R2lJQTRtNjl4cEtsTEdqb19QM3V6VlY2TFc4M1dmeEE4bktITlhiOHVEWkgtMTZwd2RmTWJJbVNkbGh0elF1Z1d1eXVuNnMyaVVJclQxQTNEd0hOMmJ3b2ZWeU5EbDg0RDZPbUkxRDJxTVk3UGZXemlKSmFlWlY3dDAwUG1SZGZhSzVWSGln?oc=5",
      "source": "PrimoPiano Molise"
-    },
-    {
-     "title": "참여예산, “Villaggio dei Colori” 프로젝트 건설 현장 시작",
-     "date": "2026-12-05",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR0J3VmVWQ3A1M25tWjZhbmJPQzhPdkExdVJzdU1DQlpwUXRGUXZvQ1ludWZVZ0Y5YUxaRzJDSVFoMHFDR1k5OS01ZzA5T3pTa2d1ZXo5RURhVE9aaXpRQ2ZaRlYyUnZkRGZxUkVnak5QVkdSbi1LcEgtOTQ1czExbEI5NmNSYVRHRTE1dmpUVWRwLThfR3pxamtaRWc2bS16TEFLWWRNMFJVMDA3dWNxa0Mza3I2eUhYUjlRTE5yaHl0d2g00gHEAUFVX3lxTE1HQndWZVZDcDUzbm1aNmFuYk9DOE92QTF1UnN1TUNCWnBRdEZRdm9DWW51ZlVnRjlhTFpHMkNJUWgwcUNHWTk5LTVnMDlPelNrZ3VlejlFRGFUT1ppelFDZlpGVjJSdmREZnFSRWdqTlBWR1JuLUtwSC05NDVzMTFsQjk2Y1JhVEdFMTV2alRVZHAtOF9HenFqa1pFZzZtLXpMQUtZZE0wUlUwMDd1Y3FrQzNrcjZ5SFhSOVFMTnJoeXR3aDQ?oc=5",
-     "source": "Emilia Romagna News 24"
     }
    ],
    "latest_signal_date": "2026-12-11"

@@ -1,7 +1,36 @@
 {
- "updated_at": "2026-12-14T09:31:45.654481+00:00",
- "count": 263,
+ "updated_at": "2026-12-15T15:27:17.704037+00:00",
+ "count": 265,
  "items": [
+  {
+   "id": "oa:W7252375404",
+   "title": "Diseño del proceso de presupuesto participativo juvenil en la plataforma DECIDIMOS para el municipio Playa",
+   "authors": [
+    "Janett Rodríguez Acosta",
+    "Marta Beatriz Infante Abreu",
+    "Patricia Suárez Fernández",
+    " Miguel Alfonso Sandelis"
+   ],
+   "venue": "Revista Científica de Ingeniería Industrial",
+   "published_at": "2026-12-13",
+   "doi": null,
+   "url": "https://rii.cujae.edu.cu/index.php/revistaind/article/view/1376",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "Playa municipality, Havana, faces weak interaction between government and citizens and limited citizen influence over budgetary decisions. This study designs a youth participatory budgeting process supported by DECIDIMOS, Cuba’s adaptation of Decidim, and assesses its potential impacts. The general problem solving method combined documentary analysis, citizen surveys, a survey of 35 delegates, community workshops, pr",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "E-Government and Public Services",
+    "Public Policy and Governance",
+    "Smart Cities and Technologies"
+   ],
+   "first_seen": "2026-12-15",
+   "title_ko": "Playa 지방자치단체를 위한 DECIDIMOS 플랫폼의 청소년참여예산 프로세스 설계",
+   "_tr_tried": true,
+   "title_ko_mt": "Playa 지방자치단체를 위한 DECIDIMOS 플랫폼의 청소년 참여 예산 프로세스 설계"
+  },
   {
    "id": "doi:10.56689/proceedings.v5i3.3307",
    "title": "Evaluating School Operational Assistance Fund Management and Financial Reporting: Transparency, Accountability, and Digital Governance at a Rural Public Junior High School in Garut, Indonesia",
@@ -1811,6 +1840,28 @@
    "title_ko_mt": "경기도 참여예산제 안전 관련 사업의 특성과 안전문화에 대한 시사점: 2022~2025년 일부 사업을 중심으로"
   },
   {
+   "id": "doi:10.66027/sdg/v4i3/sdg260314",
+   "title": "Evaluating the Contribution of Participatory Budgeting to Equitable Allocation of Community Resources",
+   "authors": [
+    "Kodirov Alijon Nuralievich"
+   ],
+   "venue": "International Journal of SDG s Prospects and Breakthroughs",
+   "published_at": "2026-09-30",
+   "doi": "10.66027/sdg/v4i3/sdg260314",
+   "url": "https://doi.org/10.66027/sdg/v4i3/sdg260314",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "The present research determines the role of participatory budgeting in promoting equitable community resource allocation by analyzing citizen participation, distributive justice, transparency of institutions, and community satisfaction in connection with SDGs. For this purpose, the quantitative comparative model was constructed using artificial data of 48 community wards and 518,725 citizens in four social classes. T",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-15",
+   "title_ko": "지역사회 자원의 공평한 할당에 대한 참여예산의 기여도 평가",
+   "_tr_tried": true,
+   "title_ko_mt": "지역사회 자원의 공평한 할당에 대한 참여예산의 기여도 평가"
+  },
+  {
    "id": "doi:10.4337/9781035340200.00008",
    "title": "Participatory budgeting",
    "authors": [
@@ -3092,11 +3143,11 @@
     "Alfredo Gustavo Mayuri Carlos",
     "Patricia Milagros Arteaga-Huarancca"
    ],
-   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "venue": "Santiago",
    "published_at": "2026-05-01",
    "doi": null,
    "url": "https://doaj.org/article/421a4e0a9cbf4c5c9210f5d53a599a67",
-   "open_access": false,
+   "open_access": true,
    "lang": "es",
    "cited_by": 0,
    "abstract_snippet": "La participación ciudadana se ha consolidado como un pilar fundamental para el fortalecimiento de la democracia local y la mejora de la gestión municipal en América Latina. En el Perú, pese a los avances normativos y a la implementación de mecanismos como el presupuesto participativo, persisten barreras significativas que limitan el involucramiento efectivo de la ciudadanía en los asuntos públicos de sus municipios. ",
@@ -3194,7 +3245,7 @@
    "authors": [
     "Augusto Alves Sardeiro"
    ],
-   "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "venue": "FGV Repositório Digital (Fundação Getulio Vargas)",
    "published_at": "2026-04-27",
    "doi": null,
    "url": "https://hdl.handle.net/10438/38831",
