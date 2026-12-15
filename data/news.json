@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T15:27:17.704037+00:00",
- "count": 1500,
+ "updated_at": "2026-12-15T23:50:45.526297+00:00",
+ "count": 1501,
  "items": [
   {
    "id": "4fe69005f10bfb",
@@ -6580,6 +6580,27 @@
    "title_ko_mt": "Włocławek 시민 예산 2027. 결과 및 프로젝트 목록",
    "story": "5659662b65fd55",
    "story_n": 1
+  },
+  {
+   "id": "02157bbb2735fc",
+   "title": "Zamik spletnega glasovanja za participativni proračun",
+   "title_ko": "Zamik spletnega glasovanja za participativni proračun",
+   "lang": "en",
+   "source": "gorenjskiglas.si",
+   "url": "https://gorenjskiglas.si/aktualno/zamik-spletnega-glasovanja-za-participativni-proracun-426890/",
+   "source_url": "https://gorenjskiglas.si",
+   "gl": "",
+   "default_iso": null,
+   "published_at": "2026-12-07T11:45:00+00:00",
+   "src_country": "Slovenia",
+   "src_country_iso": "SVN",
+   "collected_at": "2026-12-15T23:50:45.526297+00:00",
+   "kind": "signal",
+   "via": "GDELT",
+   "country_iso3": "SVN",
+   "iso_basis": "발행국",
+   "_tr_tried": true,
+   "title_ko_mt": "Zamik spletnega glasovanja za participativni proračun"
   },
   {
    "id": "c57dff5f736ea0",
