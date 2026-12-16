@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:27:17.704037+00:00",
+ "updated_at": "2026-12-16T09:30:24.609133+00:00",
  "count": 92,
  "items": [
   {
@@ -373,7 +373,7 @@
      }
     ]
    },
-   "news_30d": 10,
+   "news_30d": 9,
    "news_365d": 26,
    "latest_news": {
     "title": "호무토프(Chomutov), 주민들의 아이디어에 1,250만 코루나를 배분할 예정. 참여예산에 변화 예상",
@@ -614,12 +614,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 238,
+    "stories": 240,
     "multi_outlet": 4,
-    "stories_12m": 329,
+    "stories_12m": 331,
     "multi_outlet_12m": 4,
     "months_12m": 13,
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "window_days": 183,
     "evidence": [
      {
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 114,
-   "news_365d": 400,
+   "news_30d": 117,
+   "news_365d": 402,
    "latest_news": {
-    "title": "참여예산 : 9개 프로젝트 선정, 1월 투표 개시",
-    "title_original": "Budget participatif : neuf projets retenus, le vote s’ouvrira en janvier",
-    "date": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUG1QS1FvSlQxcUdRcjhhSm1kSUdlYTc0SjgzS0RCdUVYTVpBM3B6OVVnWmswYWx6UTIzWXRoSnVMdjdndk5TdV9zdURYY3BqR3o2aDloODdnbmtDal9nODVkUF9DLU5tWXFDNlFxN2c0aDhKYjVOV3I5NlVzMGtibHIyTGsyWnRZV3ZZemFWdFE4UndTTDFkWDJfVlY1LXJxV1VFMnpPYUM5b2VNanYtX0lXdXVNaDhDOTFDZFc1Q1QyanhzZmtTZWhzc0tWcG1uUUZtTk9TUmRzbmE10gHiAUFVX3lxTFBMMklSa01zWUVMUFg3UXhKODhCNlZWZTR4NFNVdWU4aFhCOUN5T2g5VnVUbTZFdENsZGh3VndPSXJlMGs1Mi0zYWtjdnRqaFZNMHg1ZDFVYVJ3ZWE1Ynp2QVdYSTNURTJVWFNqZXd0ZnpvQTNEbDFGa3hzR1VGYTY5T0xheFFpeXZ0U01VX25qaUxHeDRZekR5LVYyemZWNVYyNjZZcXJMdVhtUFBpUWRlY3pUOUswNXpGRmtLbVVCSDhwMEd6RlpSTllnU0RZY2pGSGpxNmhjNFBTVWNjZmNyLXc?oc=5",
-    "source": "Le Petit Journal"
+    "title": "새로운 참여예산: 1월 28일까지 프로젝트를 제출하세요",
+    "title_original": "BUDGET PARTICIPATIF DU NEUF : Déposez vos projets jusqu'au 28 janvier",
+    "date": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjViVTFlQ1lJRFlrVnBYN0YzaDJWWUdtVUpsUF9mWE8wMHRSUGpFZFZwc2tqeUZyX0tQV0s3Wm1LMXAtd0JTSjBEbURLQUxxSEx1WVNkZVpERVE1ZnRVWWo0dEItRk05eDZOcW9lMEhCVTRpbmNGMmI2OC1GTnBmemtNT3ZKT2pVa21KUUdxVktZeFJVRlkweU5YcF9wTWpzbXFGLUZZaHM?oc=5",
+    "source": "Mairie du 9ᵉ arrondissement de Paris"
    },
-   "activity_date": "2026-12-15",
+   "activity_date": "2026-12-16",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -721,7 +721,7 @@
      }
     ]
    },
-   "news_30d": 27,
+   "news_30d": 25,
    "news_365d": 117,
    "latest_news": {
     "title": "Dorsten 주민들, Lembeck과 Holsterhausen의 대조적으로 시민예산에서 60,932유로를 사용",
@@ -942,9 +942,9 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 56,
+    "stories": 57,
     "multi_outlet": 4,
-    "stories_12m": 73,
+    "stories_12m": 74,
     "multi_outlet_12m": 4,
     "months_12m": 13,
     "last": "2026-12-11",
@@ -973,8 +973,8 @@
      }
     ]
    },
-   "news_30d": 17,
-   "news_365d": 84,
+   "news_30d": 18,
+   "news_365d": 85,
    "latest_news": {
     "title": "브레시아 참가. 참여예산",
     "title_original": "Brescia Partecipa. Bilancio partecipativo",
@@ -1118,7 +1118,7 @@
      }
     ]
    },
-   "news_30d": 14,
+   "news_30d": 12,
    "news_365d": 26,
    "latest_news": {
     "title": "참여예산 투표 리더 - Šeštokai, Galst Lake 근처 및 지구 입구의 프로젝트",
@@ -1281,14 +1281,21 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 11,
+    "stories": 12,
     "multi_outlet": 0,
-    "stories_12m": 12,
+    "stories_12m": 13,
     "multi_outlet_12m": 0,
     "months_12m": 6,
-    "last": "2026-12-06",
+    "last": "2026-12-15",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "70개의 프로젝트가 2026년 마스트리히트 시민예산에서 예산을 받는다",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM1FkTHN1b0lHZjNzNm9tRDFvRlpMQmUyYkY0ZkRaRGgzaWVnSkRmclREdFMxQWJYSTJRT3VCU1hpcm5zalNiV3N6RHJZVDU4R0RGdlJtWVBieTJBT0MxbDlyMVVNQXRTVUtnbC02Q1FrTkdoeXhNNGt3NUdDNWJ4c1VJenppSGlacHQwYjZKd1BSN1hpREk0TTVrYmExVG1OY0NGTTZvT2hoalpIOVJGT2NGSVgxdnloQ25CbjVrdVVmb00tZkE?oc=5",
+      "source": "Gemeente Maastricht",
+      "date": "2026-12-15",
+      "outlets": 1
+     },
      {
       "title": "시민예산 회의",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2JXanpjYW1wNHotVWJHV19ya0VIT1Zzb1hvNHlvUjVjOUNqSm10Sno2RXh1a29kOElvN1NOSURDeTk3QnVLUkhmamgxZGNjTTBxVXduSEZ6VTZpMFc3WjI1UUY3U3NiN0ZfR3hyS0JlQ1kydEJmYXhmOS1WbGw1RA?oc=5",
@@ -1302,26 +1309,19 @@
       "source": "De Limburger",
       "date": "2026-10-10",
       "outlets": 1
-     },
-     {
-      "title": "돈이 남아돕니다: 시민예산의 실패",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHM2YlFYMGdIVnFmS2dQaGNxSWlaVXNsSnF3aHlRRFpJbENrSkpPd2toWXlHNUlFYTJ2RTZtWmlwS0pJN1dTS3dMTndDUS04dlhfenpBYmhiYl9kY2NyQnZuOFYyLUpjWm0yMmJxWEZ2V1RmN1B5THpHUF92a2QtX2NqT1g2c2d3cld2VzVNalNLX1llRklueQ?oc=5",
-      "source": "De Nieuwe Ster Maastricht",
-      "date": "2026-10-07",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 1,
-   "news_365d": 12,
+   "news_30d": 2,
+   "news_365d": 13,
    "latest_news": {
-    "title": "시민예산 회의",
-    "title_original": "Bijeenkomst Burgerbegroting",
-    "date": "2026-12-06",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2JXanpjYW1wNHotVWJHV19ya0VIT1Zzb1hvNHlvUjVjOUNqSm10Sno2RXh1a29kOElvN1NOSURDeTk3QnVLUkhmamgxZGNjTTBxVXduSEZ6VTZpMFc3WjI1UUY3U3NiN0ZfR3hyS0JlQ1kydEJmYXhmOS1WbGw1RA?oc=5",
-    "source": "Eijsden-Margraten"
+    "title": "70개의 프로젝트가 2026년 마스트리히트 시민예산에서 예산을 받는다",
+    "title_original": "70 projecten ontvangen budget vanuit Burgerbegroting Maastricht 2026",
+    "date": "2026-12-15",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM1FkTHN1b0lHZjNzNm9tRDFvRlpMQmUyYkY0ZkRaRGgzaWVnSkRmclREdFMxQWJYSTJRT3VCU1hpcm5zalNiV3N6RHJZVDU4R0RGdlJtWVBieTJBT0MxbDlyMVVNQXRTVUtnbC02Q1FrTkdoeXhNNGt3NUdDNWJ4c1VJenppSGlacHQwYjZKd1BSN1hpREk0TTVrYmExVG1OY0NGTTZvT2hoalpIOVJGT2NGSVgxdnloQ25CbjVrdVVmb00tZkE?oc=5",
+    "source": "Gemeente Maastricht"
    },
-   "activity_date": "2026-12-06",
+   "activity_date": "2026-12-15",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1448,12 +1448,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 271,
+    "stories": 273,
     "multi_outlet": 16,
-    "stories_12m": 353,
+    "stories_12m": 355,
     "multi_outlet_12m": 16,
     "months_12m": 13,
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "window_days": 183,
     "evidence": [
      {
@@ -1479,16 +1479,16 @@
      }
     ]
    },
-   "news_30d": 131,
-   "news_365d": 436,
+   "news_30d": 129,
+   "news_365d": 440,
    "latest_news": {
-    "title": "Mikołów – 2026년 제11차 참여예산 설문조사",
-    "title_original": "Mikołów – ankieta XI edycji budżetu obywatelskiego 2026",
-    "date": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVRJUEhScnJsb3RhemxqcWxJRU5mTHNveEZzRnNWaGl2eGc4SzJpWWJzamM2OWh3TWJEQTE1c2M5cnhyWm96dGREVVdzRlVaN215LXptQ2N5Vmh6ODUtcW5MN1BWdGc5Ul9oS2RMUDlLTm1UN2xxdDR1ODc0MkRCaU15M29TNmhxNEZXUHRvNF9EMFo5dDZFQkdTSVVENlctVktNeERsUEU5QQ?oc=5",
-    "source": "mojMikolow.pl"
+    "title": "2027년 학교참여예산. 학생들, 시 자금을 어디에 쓸지 결정할 전망",
+    "title_original": "Szkolny Budżet Obywatelski 2027! Uczniowie zdecydują, na co wydać miejskie pieniądze",
+    "date": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVnhnaUNSQ3pyQk9taHIwZnpIZUFjeTVxZWRLTUVzOWJjTzN1QnNOSGx1MjJZWkJOQnFlak9paGsyNXV3Mm9GUndXdVlHVXllVTJLd1JFTTY5N3pDdFEyRW4ydEg3ckM3MW1QMVllNEtzdVU3V0pFeGRxZjF1X0prNnlNTXFhU2FDeXJYVkRCdXlSMEVZUy02X0hMU194VExpRTJJU0wxSXZFY1F0ank1MG9oTWV1cWVDd3ZRTW5zWjJCUklIWk5OOElkUVVUSmhBVms1c1hXUUEwYTBJUjZzb2JzZkxvNERxQkFDdlBKSjkxckV4SUMya3NB?oc=5",
+    "source": "Mrągowo - Miasto Ludzi Aktywnych"
    },
-   "activity_date": "2026-12-15",
+   "activity_date": "2026-12-16",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1527,10 +1527,10 @@
     "confirmed": true,
     "stories": 118,
     "multi_outlet": 18,
-    "stories_12m": 134,
+    "stories_12m": 135,
     "multi_outlet_12m": 18,
     "months_12m": 12,
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "window_days": 183,
     "evidence": [
      {
@@ -1556,16 +1556,16 @@
      }
     ]
    },
-   "news_30d": 63,
-   "news_365d": 176,
+   "news_30d": 61,
+   "news_365d": 177,
    "latest_news": {
-    "title": "Benavente, 공개 협의를 위해 참여예산과 전기 충전기를 제공",
-    "title_original": "Benavente põe em consulta pública Orçamento Participativo e carregadores eléctricos",
-    "date": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXV2RXp1bFlBOUhBUUE1WlZZUEJjWmxDbFhfQW9fRGYxWkgtbWZGdk9UdlIwNkdaMWpwODZZRzlZZVlmZUtzdXpwWTh6aVVNMzkyVVVZa1VxQlVRUDVpbXdpZm9fM0hUdkJZclpvb3dUX1FNQUlkQm5fMlFpVGdiTFJLMmYyQndyQ1VBVVVyV0llMGFEa0JyQlZJR3laOXhnakt6MHFTY24wLVVBSFdFQXloZkVnSExDMW85WEJyZWFjWms5dktueWhLUVBfdw?oc=5",
-    "source": "O Mirante"
+    "title": "Ílhavo: 행정부, 참여예산의 새 판을 준비",
+    "title_original": "Ílhavo: Executivo prepara nova edição do orçamento participativo.",
+    "date": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3dGRjdsSDRTc1UzS3ZUV3hEdFR0UG43dVdqeEt5NVNXRW1fb1huOUdBOGRERURiaGE4SVJmRTE1Z3N5NjR6SG9LclQ4Z3NKUTE0NEdLU3J0QVdpcEsyZ3ZfRW1KaDVoWHNsNnNQa1F2ZGVUTzM0ejNIMWhkZEhodnlvZGFueUIxNS1mLUxENGpZSUZjdE5uMUs2ckVzcmRLV1VsQQ?oc=5",
+    "source": "TerraNova |"
    },
-   "activity_date": "2026-12-15",
+   "activity_date": "2026-12-16",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -1791,14 +1791,21 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 1,
+    "stories": 2,
     "multi_outlet": 0,
-    "stories_12m": 1,
+    "stories_12m": 2,
     "multi_outlet_12m": 0,
-    "months_12m": 1,
-    "last": "2026-10-20",
+    "months_12m": 2,
+    "last": "2026-12-07",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "Zamik spletnega glasovanja za participativni proračun",
+      "url": "https://gorenjskiglas.si/aktualno/zamik-spletnega-glasovanja-za-participativni-proracun-426890/",
+      "source": "gorenjskiglas.si",
+      "date": "2026-12-07",
+      "outlets": 1
+     },
      {
       "title": "코페르 시민들, 참여예산의 83개 제안에 대해 투표",
       "url": "https://primorske.si/primorska/istra/koprcanke-in-koprcani-bodo-glasovali-o-83-predlogih-participativnega-proracuna-744723/",
@@ -1808,16 +1815,16 @@
      }
     ]
    },
-   "news_30d": 0,
-   "news_365d": 1,
+   "news_30d": 1,
+   "news_365d": 2,
    "latest_news": {
-    "title": "코페르 시민들, 참여예산의 83개 제안에 대해 투표",
-    "title_original": "Koprčanke in Koprčani glasujejo o 83 predlogih participativnega proračuna",
-    "date": "2026-10-20",
-    "url": "https://primorske.si/primorska/istra/koprcanke-in-koprcani-bodo-glasovali-o-83-predlogih-participativnega-proracuna-744723/",
-    "source": "primorske.si"
+    "title": "Zamik spletnega glasovanja za participativni proračun",
+    "title_original": "Zamik spletnega glasovanja za participativni proračun",
+    "date": "2026-12-07",
+    "url": "https://gorenjskiglas.si/aktualno/zamik-spletnega-glasovanja-za-participativni-proracun-426890/",
+    "source": "gorenjskiglas.si"
    },
-   "activity_date": "2026-10-20",
+   "activity_date": "2026-12-07",
    "registry": {
     "participedia": 1,
     "participedia_verified": 0,
@@ -1853,9 +1860,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 125,
+    "stories": 124,
     "multi_outlet": 5,
-    "stories_12m": 155,
+    "stories_12m": 154,
     "multi_outlet_12m": 6,
     "months_12m": 12,
     "last": "2026-12-15",
@@ -1884,8 +1891,8 @@
      }
     ]
    },
-   "news_30d": 127,
-   "news_365d": 359,
+   "news_30d": 123,
+   "news_365d": 358,
    "latest_news": {
     "title": "참여예산 Lugo 2027: 4,000 기여",
     "title_original": "Presupuestos participativos Lugo 2027: 4.000 aportaciones",
@@ -2238,7 +2245,7 @@
     "confirmed": true,
     "stories": 43,
     "multi_outlet": 1,
-    "stories_12m": 50,
+    "stories_12m": 49,
     "multi_outlet_12m": 1,
     "months_12m": 11,
     "last": "2026-12-11",
@@ -2267,8 +2274,8 @@
      }
     ]
    },
-   "news_30d": 17,
-   "news_365d": 52,
+   "news_30d": 16,
+   "news_365d": 51,
    "latest_news": {
     "title": "참여예산: San Miguel de Tucumán 주민들은 자신의 이웃을 위한 최고의 프로젝트에 투표할 수 있다",
     "title_original": "Presupuesto Participativo: vecinos de San Miguel de Tucumán podrán votar por los mejores proyectos para sus barrios",
@@ -2373,10 +2380,10 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 70,
-    "multi_outlet": 11,
-    "stories_12m": 93,
-    "multi_outlet_12m": 11,
+    "stories": 71,
+    "multi_outlet": 12,
+    "stories_12m": 94,
+    "multi_outlet_12m": 12,
     "months_12m": 12,
     "last": "2026-12-15",
     "window_days": 183,
@@ -2404,14 +2411,14 @@
      }
     ]
    },
-   "news_30d": 48,
-   "news_365d": 123,
+   "news_30d": 49,
+   "news_365d": 125,
    "latest_news": {
-    "title": "포르투알레그리, 참여예산 부문에서 기록을 경신",
-    "title_original": "Porto Alegre bate recorde no Orçamento Participativo",
+    "title": "남부 지역의 지역, 참여예산 투자에 대해 다양한 우선순위를 정의",
+    "title_original": "Regiões da Zona Sul definem prioridades diferentes para investimento do Orçamento Participativo",
     "date": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVtRTRDRm1jdEdReU5Odk1JQURhZmZmQVZMZ0FlLU1wTmxCVXdwVnlvME1MeWlTMlI1STVROFNxREZGY2pjRmZWTWJjdUstTmdSRmRxelEzSTNzRHRxa3VTbHg5VkN0R3FLTUVvNzRWb050eFBVbU14MU9rS0EzTlFSLTN1S1ZEdTMwdjBNV0ktZ255Z2dfdG1B?oc=5",
-    "source": "Real News"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmF0VE5uTEJENzJMWW5raXZPTWJ1aWR2eWlyX3RYSnZJOFIyelA3TmNfdDdubVFIbVhLZGZnVl92RWI3WDBISG5VQ3VMQXdGY00zRFBtdjRFb2UyZHJ5TmJ6YnBMYURIWUxJYW9NVzNMR3MyRjRrYlZsZXh4VUtTb0hZbWZIRUFIVXNpdl9maFIyQTB0dkVHZ2hqbkJ1cmlZR3NiYnhubGVXNzgySTd5dlU3X0VSU1B4OEp1QzcwT0Z0MGlW?oc=5",
+    "source": "Jornalecão"
    },
    "activity_date": "2026-12-15",
    "registry": {
@@ -2551,7 +2558,7 @@
      }
     ]
    },
-   "news_30d": 6,
+   "news_30d": 4,
    "news_365d": 12,
    "latest_news": {
     "title": "카르타헤나, 산티아고 데 콤포스텔라에서 학교참여예산 모델을 발표",
@@ -2626,7 +2633,7 @@
      }
     ]
    },
-   "news_30d": 27,
+   "news_30d": 26,
    "news_365d": 68,
    "latest_news": {
     "title": "보고타, 참여예산 집행 가속화",
@@ -2800,7 +2807,7 @@
      }
     ]
    },
-   "news_30d": 17,
+   "news_30d": 15,
    "news_365d": 21,
    "latest_news": {
     "title": "스포츠 관련 제안, 쿠엥카 주민참여예산에서 제외",
@@ -2972,12 +2979,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 277,
-    "multi_outlet": 29,
-    "stories_12m": 339,
-    "multi_outlet_12m": 29,
+    "stories": 283,
+    "multi_outlet": 32,
+    "stories_12m": 346,
+    "multi_outlet_12m": 32,
     "months_12m": 13,
-    "last": "2026-12-14",
+    "last": "2026-12-16",
     "window_days": 183,
     "evidence": [
      {
@@ -3003,16 +3010,16 @@
      }
     ]
    },
-   "news_30d": 221,
-   "news_365d": 386,
+   "news_30d": 232,
+   "news_365d": 397,
    "latest_news": {
-    "title": "109개의 시민 프로젝트, 베니토 후아레스에서 2026년 참여예산 투표에 진출",
-    "title_original": "Avanzan 109 Proyectos Ciudadanos a la Votación del Presupuesto Participativo 2026 en Benito Juárez",
-    "date": "2026-12-14",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTG5ZdGthMW9tYWdSazdyd3RmdnNpQzB0LU9XWWlTMnNCY0JvcTlKM09hT25rYWxaWUEwWUlseFVmM0VrMEtEeGV3NlRMTDVmMXdxMmd2WERrLXBCaEdKdTg4by1rbUVqcFRhelJ6UGhSdVRMeDRLc2gwLXZzNG9wVDhSQkhKN3U0WEFCdnowT0VxczlTSWRVWXdfcC1yUFI3dnFlZU1rSGpBNkRRZDU0Z29faG5COUNnZHFmZ3BEQ19MTVk?oc=5",
-    "source": "Diario CAMBIO22"
+    "title": "30개 참여예산 작업, 1월 15일부터 시작",
+    "title_original": "Arrancarán 30 obras del Presupuesto Participativo el 15 de enero",
+    "date": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2hscld6bWpENkctOE5vMVBaaERwZm1xYUc2Nl94OVBBdkhJWVRBQTJVRFZnSzJobzgxV2FIbWhRZW9WUVdKMWFKQlR0WmszLWcweXl1N25VTTBRd2JUbTVnYmFURDlyN3FsdWRXU0JoWVhyUmRnQ1JueEpOUnVQMmhrWXVmdFAxelRWSEpTTzZ4MndnVUlmLUlQYlFHLU5uejJTQjAzcDI5aTZqMzZ1UWNoUQ?oc=5",
+    "source": "El Sol de México"
    },
-   "activity_date": "2026-12-14",
+   "activity_date": "2026-12-16",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -3367,7 +3374,7 @@
      }
     ]
    },
-   "news_30d": 3,
+   "news_30d": 2,
    "news_365d": 21,
    "latest_news": {
     "title": "뉴욕시 공립학교, 참여예산 초안 마감일 1월 4일로 연기",
@@ -4036,7 +4043,7 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 255,
+    "stories": 253,
     "multi_outlet": 67,
     "stories_12m": 322,
     "multi_outlet_12m": 75,
@@ -4067,8 +4074,8 @@
      }
     ]
    },
-   "news_30d": 280,
-   "news_365d": 596,
+   "news_30d": 271,
+   "news_365d": 598,
    "latest_news": {
     "title": "마포구고용복지지원센터, 주민참여예산 ‘이모티콘 작가되기’ 마무리… 15명 작품 20개 네이버 OGQ마켓 승인",
     "title_original": "마포구고용복지지원센터, 주민참여예산 ‘이모티콘 작가되기’ 마무리… 15명 작품 20개 네이버 OGQ마켓 승인",

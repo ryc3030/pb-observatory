@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:27:17.704037+00:00",
+ "updated_at": "2026-12-16T09:30:24.609133+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-15T15:27:17.704037+00:00",
+    "checked_at": "2026-12-16T09:30:24.609133+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-15T15:27:17.704037+00:00",
+    "checked_at": "2026-12-16T09:30:24.609133+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1695,6 +1695,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "70개의 프로젝트가 2026년 마스트리히트 시민예산에서 예산을 받는다",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM1FkTHN1b0lHZjNzNm9tRDFvRlpMQmUyYkY0ZkRaRGgzaWVnSkRmclREdFMxQWJYSTJRT3VCU1hpcm5zalNiV3N6RHJZVDU4R0RGdlJtWVBieTJBT0MxbDlyMVVNQXRTVUtnbC02Q1FrTkdoeXhNNGt3NUdDNWJ4c1VJenppSGlacHQwYjZKd1BSN1hpREk0TTVrYmExVG1OY0NGTTZvT2hoalpIOVJGT2NGSVgxdnloQ25CbjVrdVVmb00tZkE?oc=5",
+     "source": "Gemeente Maastricht"
+    },
+    {
      "title": "마스트리흐트 카니발 클럽, 시민예산 발견, 총 예산 요청액 감소",
      "date": "2026-10-10",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnBOUC1SekRBNDVsNzk5RFBqRG5vOEUzbkQ5a1pDTnlUdkJ1MjdvV2laOEgycFdpNGkwRWJJQkFWa19rN3ROem9Fb1BWRVNGZGtscGVqdXRTSm5ocGVrUU9USFgybUpIR3VkX0NTWHk3b29oSTNscDQ5Q3Z1aHd3dnhLWVdSU3dJSENPZGtMQldydXl2anltci1TcHNiOWNGaGpNU1lDbmRkODVMOEVGRGU2SGIyX0NHV1Job0N4VmhBYWMwNC1UbXBxRkVrN1lBM0k5V0thVEpLVF9tOTlob2dKdXg?oc=5",
@@ -1705,15 +1711,9 @@
      "date": "2026-08-17",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWhaYks2U3RXWmV4ZTZ2SGF5QWVqWlVRbmU1WXlLN2hEZUctNVJlbGVQNUJLbkFTalRGb1Ywb1Rhd2tOblBkQjRGUl9uMFAzUmdBSTdSMWtyOU5DSUpuLTM0WWJldmF3ZHI4TFdIMTgtU21pcnl0dlI5NFlKYVFlemZUNFRYQW1jNUVWXzM2WElIY2VaMFlUMDBTUzdOZENxN0hLa1VfVVVPWENvUGxRdw?oc=5",
      "source": "AD.nl"
-    },
-    {
-     "title": "마스트리흐트 시민예산: 이제 단체 활동에 대한 투표만 남음",
-     "date": "2025-12-03",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa3VUNi1rVWttMFlNZ0hteHZfRVNYQzZOR3FfQ0FROHJZMkEyamUySmNPLTVlRFNVd2xaSGZHZDFaLTNhMlVZT1VmSkpVazFxSlppeFRWTEhzT2dpcU1aWnA3VzFiNEJZMjBfSkhhcU02S0tabjFkZ25jbmY4VzVGR2xEZzBueEgxOTlxN3h6SEFVNjRkZkJFX1l0cF9TY2VDSk5Oa1prN3VTcmZVSk55MjdlN1N3YUhjSmJYS1FvcF9ON1NRaGx0X1N6REw?oc=5",
-     "source": "De Limburger"
     }
    ],
-   "latest_signal_date": "2026-10-10"
+   "latest_signal_date": "2026-12-15"
   },
   {
    "id": "fin-lahti",

@@ -1,5 +1,75 @@
 [
  {
+  "key": "news:FRA:b960bd6a2e439b",
+  "date": "2026-12-16",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "새로운 참여예산: 1월 28일까지 프로젝트를 제출하세요",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjViVTFlQ1lJRFlrVnBYN0YzaDJWWUdtVUpsUF9mWE8wMHRSUGpFZFZwc2tqeUZyX0tQV0s3Wm1LMXAtd0JTSjBEbURLQUxxSEx1WVNkZVpERVE1ZnRVWWo0dEItRk05eDZOcW9lMEhCVTRpbmNGMmI2OC1GTnBmemtNT3ZKT2pVa21KUUdxVktZeFJVRlkweU5YcF9wTWpzbXFGLUZZaHM?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:POL:feb16cb0233f86",
+  "date": "2026-12-16",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "2027년 학교참여예산. 학생들, 시 자금을 어디에 쓸지 결정할 전망",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVnhnaUNSQ3pyQk9taHIwZnpIZUFjeTVxZWRLTUVzOWJjTzN1QnNOSGx1MjJZWkJOQnFlak9paGsyNXV3Mm9GUndXdVlHVXllVTJLd1JFTTY5N3pDdFEyRW4ydEg3ckM3MW1QMVllNEtzdVU3V0pFeGRxZjF1X0prNnlNTXFhU2FDeXJYVkRCdXlSMEVZUy02X0hMU194VExpRTJJU0wxSXZFY1F0ank1MG9oTWV1cWVDd3ZRTW5zWjJCUklIWk5OOElkUVVUSmhBVms1c1hXUUEwYTBJUjZzb2JzZkxvNERxQkFDdlBKSjkxckV4SUMya3NB?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:PRT:c7df9fa368002b",
+  "date": "2026-12-16",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "Ílhavo: 행정부, 참여예산의 새 판을 준비",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3dGRjdsSDRTc1UzS3ZUV3hEdFR0UG43dVdqeEt5NVNXRW1fb1huOUdBOGRERURiaGE4SVJmRTE1Z3N5NjR6SG9LclQ4Z3NKUTE0NEdLU3J0QVdpcEsyZ3ZfRW1KaDVoWHNsNnNQa1F2ZGVUTzM0ejNIMWhkZEhodnlvZGFueUIxNS1mLUxENGpZSUZjdE5uMUs2ckVzcmRLV1VsQQ?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:MEX:d2b7db7b340bc5",
+  "date": "2026-12-16",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "30개 참여예산 작업, 1월 15일부터 시작",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2hscld6bWpENkctOE5vMVBaaERwZm1xYUc2Nl94OVBBdkhJWVRBQTJVRFZnSzJobzgxV2FIbWhRZW9WUVdKMWFKQlR0WmszLWcweXl1N25VTTBRd2JUbTVnYmFURDlyN3FsdWRXU0JoWVhyUmRnQ1JueEpOUnVQMmhrWXVmdFAxelRWSEpTTzZ4MndnVUlmLUlQYlFHLU5uejJTQjAzcDI5aTZqMzZ1UWNoUQ?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:NLD:5634eae784ab19",
+  "date": "2026-12-16",
+  "iso3": "NLD",
+  "type": "뉴스 신호",
+  "label": "네덜란드",
+  "text": "70개의 프로젝트가 2026년 마스트리히트 시민예산에서 예산을 받는다",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM1FkTHN1b0lHZjNzNm9tRDFvRlpMQmUyYkY0ZkRaRGgzaWVnSkRmclREdFMxQWJYSTJRT3VCU1hpcm5zalNiV3N6RHJZVDU4R0RGdlJtWVBieTJBT0MxbDlyMVVNQXRTVUtnbC02Q1FrTkdoeXhNNGt3NUdDNWJ4c1VJenppSGlacHQwYjZKd1BSN1hpREk0TTVrYmExVG1OY0NGTTZvT2hoalpIOVJGT2NGSVgxdnloQ25CbjVrdVVmb00tZkE?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:BRA:aaaffc2e7d85c8",
+  "date": "2026-12-16",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "남부 지역의 지역, 참여예산 투자에 대해 다양한 우선순위를 정의",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmF0VE5uTEJENzJMWW5raXZPTWJ1aWR2eWlyX3RYSnZJOFIyelA3TmNfdDdubVFIbVhLZGZnVl92RWI3WDBISG5VQ3VMQXdGY00zRFBtdjRFb2UyZHJ5TmJ6YnBMYURIWUxJYW9NVzNMR3MyRjRrYlZsZXh4VUtTb0hZbWZIRUFIVXNpdl9maFIyQTB0dkVHZ2hqbkJ1cmlZR3NiYnhubGVXNzgySTd5dlU3X0VSU1B4OEp1QzcwT0Z0MGlW?oc=5",
+  "observed_at": "2026-12-15"
+ },
+ {
+  "key": "news:SVN:02157bbb2735fc",
+  "date": "2026-12-16",
+  "iso3": "SVN",
+  "type": "뉴스 신호",
+  "label": "슬로베니아",
+  "text": "Zamik spletnega glasovanja za participativni proračun",
+  "url": "https://gorenjskiglas.si/aktualno/zamik-spletnega-glasovanja-za-participativni-proracun-426890/",
+  "observed_at": "2026-12-07"
+ },
+ {
   "key": "news:FRA:099b6dda79b085",
   "date": "2026-12-15",
   "iso3": "FRA",
