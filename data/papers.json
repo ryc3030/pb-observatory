@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T09:30:24.609133+00:00",
- "count": 265,
+ "updated_at": "2026-12-17T01:47:35.633264+00:00",
+ "count": 266,
  "items": [
+  {
+   "id": "doi:10.1080/14719037.2026.2779299",
+   "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
+   "authors": [
+    "Rakshya Bhattarai",
+    "Mikko Vesa",
+    "Lobna Hassan"
+   ],
+   "venue": "Public Management Review",
+   "published_at": "2026-12-16",
+   "doi": "10.1080/14719037.2026.2779299",
+   "url": "https://doi.org/10.1080/14719037.2026.2779299",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-17",
+   "title_ko": "공무원의 시각: 참여예산제에서 가치 창출의 장벽에 대한 인식",
+   "_tr_tried": true,
+   "title_ko_mt": "공무원의 시각: 참여예산제에서 가치 창출의 장벽에 대한 인식"
+  },
   {
    "id": "oa:W7252375404",
    "title": "Diseño del proceso de presupuesto participativo juvenil en la plataforma DECIDIMOS para el municipio Playa",

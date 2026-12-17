@@ -1,5 +1,95 @@
 [
  {
+  "key": "news:POL:0dcc328532022a",
+  "date": "2026-12-17",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "2027년 시민예산: 결과 및 선정된 두 개의 프로젝트",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOel9zQ2tKR0FEX3BpWl9IQWhpc2haNVRTaWV1aWdRNnA1X1FIQjF6ekRiYmI1QnktTVNraWtfamEzNWNRWDNxUFpWRlR3ek9ZWkpSQVRYd19RVC1fMzgzUW9RS0dyT2lUYUVOOGIxSDEtLTZnWnR1a0pCMi01Wmd5X0VtWEJac0VrU1NMbA?oc=5",
+  "observed_at": "2026-12-17"
+ },
+ {
+  "key": "news:KOR:4849c199d5f799",
+  "date": "2026-12-17",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "서천군 한산면, 주민참여예산 활용 태양광 가로등 설치",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MLVktT2pZUjl5M2c1SWNiaHZxSzFxZ0NYUXZPOW1qTE9oR0lMMGw3RVp0XzBEekI1WWh3TDNsZGdubXgxeU5KcGZIb0czdWk3TWRkZmNKMUdWVDA2NzVNZHBaZlJ2VTlhanZCOFNuRUtHRFE?oc=5",
+  "observed_at": "2026-12-17"
+ },
+ {
+  "key": "news:EST:5dbf367925d054",
+  "date": "2026-12-17",
+  "iso3": "EST",
+  "type": "뉴스 신호",
+  "label": "에스토니아",
+  "text": "자르바(Järva) 자치구의 참여예산 우승 프로젝트 완료",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVzI0TF93UWZWMGRmTVd0aUlvSDNmcGoxdVQzSFp6SEducmFFMUYyMnBqSW01bGVZZGRNeUtKbGdOa1hxVll0cGVPT3dfSTItbU5UT0dMcXB6dFA4V0dTSVFVQzMtaUhTTGhyVTBSYmpsazU2UkpvOS1DY0liOTlXT3hMb3FtMHdiNXFtVVlXOGE2YzZBZHEyaA?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:FRA:60cdc749238902",
+  "date": "2026-12-17",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "학생 참여예산 수상자: 툴루즈에서 학생 예산으로 구매할 수 있는 유기농 채소",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmEyTzNuXzM4eU1DU2ZRU09vOXFTZ1AtN2NZbVYtYmFqODZJdWJnZ0d6cmdSTmktMkR6d29VTFpoZmFQZFVHNV9QZlBhaEJPSDN3bnU4MG91djlNVTZLaXFtQ2tQWGxENkxGUVczVklob0E5S3BMdTJoZWlMeGk2TzBMTGJGczJTeFZTZzNkSng0M21YSVhxUkVVMUxreThJRk9mNWY1UHI2cldLR1JLeEV4R1k4ZkhCWUdXX240Nm8tV3BzODhjcHhDTVlZMU15MjR3OA?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:LVA:8215c0130e81c5",
+  "date": "2026-12-17",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "12월 17일부터 30일까지 참여예산안 아이디어에 대한 투표 진행",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3RFdUExc3MzWkxabHhNQXJTWHlNWk9zSVhPaFdxMEw5OXlKcDFkY0hwYVZMYkNxemRFb0h3cmF1RkJXRW1nVDJVVDgyODMwLUFURUFyTS11WEtiRzcxVEM2ZnFZT01YeU9ZZDU1VHZ2dmVrUS1RX3lrQmYxTDdqaWoza3o0VUxDYzFVZGVYNWk3UUlOd215T0YzOTJqV2s3a2M3ZWZ5NExvQ1JFLVBIV3MxS2hQN0VMcms4?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:PRT:982afc3324292b",
+  "date": "2026-12-17",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "OP – 폰치지-지-리마 주민참여예산 – 스포츠, 교육, 공공 공간 개선 분야의 6개 프로젝트, 제4회 주민참여예산의 선정작으로 선정",
+  "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNd2wwN3J3TUYwOEpNM1N6ZUhMR3VaSGlZNXJPSTRJTFlpU2c5b1NJeEFmR2Q2ZDhPOVZiQTEwT2VyWUlmWTdIYWRKaV9Sb2RTZW5DaGZNR0tWbVFDcDluTGRac3FLOUNxM1gwbXpYeGdXem5MTThnclVoX01oMjIyS2ZEWFg3Z21RcktpTXM0VzZjaFVRQldROExfUWdIbFJFLVVrRkozYnpqQUNPUUhTb0JlS3JZalliTjBhTFBoVzc2U3hyVmpJMG1heGVOS1F5V01RcHg0T3VtVmxMZkNPTjlfU2RUSFphNHZqSnJrVTllSTliblZIUEFDZmtmanZSRHdyMWFjOTU5TjJHNV9wOEJmYW93OW9YWTRfOFFDSjhPVUlUaktKc0FMY29UeE5FLTNTeC1KbVlfQmMxanhReUlTSFU?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:ESP:d8a3573677ffef",
+  "date": "2026-12-17",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "카세레스 시정부, 2027년 주민참여예산 편성 절차를 개시",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZmVpVF9OdDg0TkxjNGVyTXEya252ZjRaVVZaRGphdHVLREVWUWs2dnE1cEJMZlZlTC03Zkl0dTFvOEU1VHlIV2s1Nk9iLWNZaDVUSjNCQ0ppRXYzZVE5TXV3V3RNaHIxMjVmbWp1S0o5RlZ5a3VwSGw3b0RPSk95a1JNWGotbnpwamhDeTdTZVZoUFljcUdxbHZ1czlOVHVUVzdNUHZ0ek1FazhUaWtLYm84Yk5RaE9sc2prMnBMXzQ2N29Wd3A3M2dCWHJVYkZHUjdXMjBWU2xGOHAtM1VjQzdGOS1jWGNxeVJnT3htSjNEZ9IB9wFBVV95cUxOMmtrSFRVNkR2WnlHWmQtVF9FY2NwbmVMUENTY09nUXBweHNnOG1vSFpZb19SaU45bENidkVRUEQzR1VuSjhzV29XU0ZmaXctdnFjaEFndmVqSFFhNjM2NjdiNEhSV0hZV0IzTi1ZREtWY3BvOVNwaXpMU2VJMVRMZmxMbnBYZmVLSW5na1pmeGJ6Z0stdFBNdkpMd3lvM3IzanJvamtFZkxOWHhOaDJJTHltTXFSYXlDZ0lUODkxc0tfSmNIMEFHRjdFWDBRMG9IUWdtMDQyWWNUTzJiSHVwbm5kaDhLWFJFNmFXM1RpUmp1QjF1RjN3?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "news:MEX:97847ecd0a818f",
+  "date": "2026-12-17",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "2026년 주민참여예산 우승작인 산니콜라스 공사 시작",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DUDdEekNHMGREcUZEdGhhTDRPRjFaYnFka21xY0l2eVdEcXBVOEp4a0NRT3B6LXJmNlFYeEMtUzRuQW1leGl0Q1BPTlB1QmxBR0FQd2hVYlVZUlZEb256eVdVR2pKemtkMUlEaA?oc=5",
+  "observed_at": "2026-12-16"
+ },
+ {
+  "key": "paper:doi:10.1080/14719037.2026.2779299",
+  "date": "2026-12-17",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Public Management Review",
+  "text": "공무원의 시각: 참여예산제에서 가치 창출의 장벽에 대한 인식",
+  "url": "https://doi.org/10.1080/14719037.2026.2779299",
+  "observed_at": "2026-12-16"
+ },
+ {
   "key": "news:FRA:b960bd6a2e439b",
   "date": "2026-12-16",
   "iso3": "FRA",
