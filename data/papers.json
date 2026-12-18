@@ -1,30 +1,113 @@
 {
- "updated_at": "2026-12-17T01:47:35.633264+00:00",
- "count": 266,
+ "updated_at": "2026-12-18T00:38:10.412274+00:00",
+ "count": 269,
  "items": [
   {
    "id": "doi:10.1080/14719037.2026.2779299",
    "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
    "authors": [
     "Rakshya Bhattarai",
-    "Mikko Vesa",
+    "Mikko Jalmari Vesa",
     "Lobna Hassan"
    ],
    "venue": "Public Management Review",
    "published_at": "2026-12-16",
    "doi": "10.1080/14719037.2026.2779299",
    "url": "https://doi.org/10.1080/14719037.2026.2779299",
-   "open_access": null,
-   "lang": null,
+   "open_access": false,
+   "lang": "en",
    "cited_by": 0,
-   "abstract_snippet": "",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "abstract_snippet": "Over the last thirty years, Participatory Budgeting has gained global prominence as a method for enhancing citizen participation in public decision-making and resource allocation. However, facilitating this participation and ensuring public value creation outcomes present significant challenges. In this research, we conducted a qualitative study of the OmaStadi participatory budgeting process in the city of Helsinki,",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Public Policy and Administration Research",
+    "Political Theory and Democracy",
+    "Public Policy and Governance"
+   ],
    "first_seen": "2026-12-17",
    "title_ko": "공무원의 시각: 참여예산제에서 가치 창출의 장벽에 대한 인식",
    "_tr_tried": true,
    "title_ko_mt": "공무원의 시각: 참여예산제에서 가치 창출의 장벽에 대한 인식"
+  },
+  {
+   "id": "doi:10.34925/eip.2026.190.5.178",
+   "title": "Компоненты и ключевые условия развития инициативного (партисипативного) бюджетирования",
+   "authors": [
+    "Р.С. Дугар-Жабон"
+   ],
+   "venue": "Экономика и предпринимательство",
+   "published_at": "2026-12-16",
+   "doi": "10.34925/eip.2026.190.5.178",
+   "url": "https://doi.org/10.34925/eip.2026.190.5.178",
+   "open_access": false,
+   "lang": "ru",
+   "cited_by": 0,
+   "abstract_snippet": "Рассмотрены ключевые факторы, определяющие развитие инициативного (партисипативного) бюджетирования, а также его основные компоненты. Предложены принципы инициативного бюджетирования. Приведена типология инициативных проектов. Сделан вывод о влиянии механизма инициативного бюджетирования на развитие предпринимательства и повышение финансовой грамотности населения. The key factors determining the development of partic",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Political Theory and Democracy",
+    "Economic and Fiscal Studies"
+   ],
+   "first_seen": "2026-12-18",
+   "title_ko": "주도적(참여적) 예산 편성의 발전 요소 및 핵심 조건",
+   "_tr_tried": true,
+   "title_ko_mt": "주도적(참여적) 예산 편성의 발전 요소 및 핵심 조건"
+  },
+  {
+   "id": "doi:10.34925/eip.2026.190.5.106",
+   "title": "Современные тенденции развития инициативного бюджетирования в субъектах РФ",
+   "authors": [
+    "Д.И. Кошкина"
+   ],
+   "venue": "Экономика и предпринимательство",
+   "published_at": "2026-12-16",
+   "doi": "10.34925/eip.2026.190.5.106",
+   "url": "https://doi.org/10.34925/eip.2026.190.5.106",
+   "open_access": false,
+   "lang": "ru",
+   "cited_by": 0,
+   "abstract_snippet": "В статье рассматривается развитие и современное состояние инициативного бюджетирования в РФ. Анализируется правовое регулирование разработки и реализации инициативных проектов. На основе статистических данных прослеживается динамика показателей развития инициативного бюджетирования в последние годы. На примере владимирской области рассматриваются механизмы и направления финансирования инициативных проектов в 2025 год",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "E-Government and Public Services",
+    "Legal and Policy Issues"
+   ],
+   "first_seen": "2026-12-18",
+   "title_ko": "러시아 연방 구성 주체에서 주민참여예산제의 발전 동향",
+   "_tr_tried": true,
+   "title_ko_mt": "러시아 연방 구성 주체에서 주민참여예산제의 발전 동향"
+  },
+  {
+   "id": "doi:10.34925/eip.2026.194.9.097",
+   "title": "Анализ взаимосвязи объемов финансирования инициативных проектов и уровней средней заработной платы в городах Иркутской области",
+   "authors": [
+    "Р.С. Дугар-Жабон",
+    "А.Л. Кириченко"
+   ],
+   "venue": "Экономика и предпринимательство",
+   "published_at": "2026-12-16",
+   "doi": "10.34925/eip.2026.194.9.097",
+   "url": "https://doi.org/10.34925/eip.2026.194.9.097",
+   "open_access": false,
+   "lang": "ru",
+   "cited_by": 0,
+   "abstract_snippet": "В статье выполнен анализ взаимосвязи между масштабом инициативного бюджетирования и уровнем доходов населения. Сделан вывод о том, что в городах Иркутской области инициативное бюджетирование работает как механизм выравнивания – ресурсы целенаправленно перераспределяются в пользу менее обеспеченных территорий. The article analyzes the relationship between the scale of initiative budgeting and the level of population i",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Regional Public Finance and Local Taxation",
+    "Economic Issues in Ukraine"
+   ],
+   "first_seen": "2026-12-18",
+   "title_ko": "이르쿠츠크주 도시에서 자발적 프로젝트에 대한 자금 지원 규모와 평균 임금 수준 간의 상관관계 분석",
+   "_tr_tried": true,
+   "title_ko_mt": "이르쿠츠크주 도시에서 자발적 프로젝트에 대한 자금 지원 규모와 평균 임금 수준 간의 상관관계 분석"
   },
   {
    "id": "oa:W7252375404",
@@ -141,7 +224,7 @@
     "Andrey V. Bem",
     "Антон Владимирович Тимофеев"
    ],
-   "venue": "Municipal property economics law management",
+   "venue": "Municipal property: economics, law, management",
    "published_at": "2026-12-10",
    "doi": "10.18572/2500-0349-2026-4-20-25",
    "url": "https://doi.org/10.18572/2500-0349-2026-4-20-25",
@@ -1692,7 +1775,7 @@
     "Rodrigo De la Garza Treviño",
     "Paulo César Lugo Rincón"
    ],
-   "venue": "Prisma ODS Revista Multidisciplinaria sobre Desarrollo Sostenible",
+   "venue": "Prisma ODS: Revista Multidisciplinaria sobre Desarrollo Sostenible",
    "published_at": "2026-10-15",
    "doi": "10.65011/prismaods.v5.i5.368",
    "url": "https://doi.org/10.65011/prismaods.v5.i5.368",
@@ -3050,7 +3133,7 @@
    "url": "https://doi.org/10.1080/19460171.2026.2669059",
    "open_access": null,
    "lang": null,
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "",
    "source": "Crossref",
    "type": "journal-article",
@@ -4257,7 +4340,7 @@
     "V.A. Fedosov",
     "A. V. EROFEEVA"
    ],
-   "venue": "РИСК Ресурсы Информация Снабжение Конкуренция",
+   "venue": "РИСК: Ресурсы, Информация, Снабжение, Конкуренция",
    "published_at": "2026-01-01",
    "doi": "10.56584/1560-8816-2026-1-318-324",
    "url": "https://doi.org/10.56584/1560-8816-2026-1-318-324",
@@ -4606,7 +4689,7 @@
    "authors": [
     "Kirill Truba"
    ],
-   "venue": "EKONOMIKA I UPRAVLENIE PROBLEMY RESHENIYA",
+   "venue": "EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA",
    "published_at": "2026-01-01",
    "doi": "10.36871/ek.up.p.r.2026.07.05.023",
    "url": "https://doi.org/10.36871/ek.up.p.r.2026.07.05.023",
@@ -5049,7 +5132,7 @@
    "url": "https://doi.org/10.3390/su18010399",
    "open_access": null,
    "lang": null,
-   "cited_by": 5,
+   "cited_by": 6,
    "abstract_snippet": "Fiscal capacity is a core dimension of state capacity. Effective oversight of public expenditure is therefore essential for fiscal sustainability, a foundational element of sustainable development. As local government debt has steadily increased in China, participatory budgeting has emerged as an innovative mechanism for citizens to exercise such oversight and influence fiscal decisions. Our paper examines the effect",
    "source": "Crossref",
    "type": "journal-article",
@@ -5264,7 +5347,7 @@
    "url": "https://doi.org/10.21511/pmf.14(4).2025.06",
    "open_access": null,
    "lang": null,
-   "cited_by": 9,
+   "cited_by": 11,
    "abstract_snippet": "Type of the article: Research Article AbstractThe Russian invasion of Ukraine has reshaped the functioning of local budgets, creating fiscal challenges for municipalities while simultaneously testing the resilience of the decentralization reform launched in the pre-war period. This study examines the dynamics of local public finance in Ukraine during wartime (2022–2024), focusing on revenue fluctuations, expenditure ",
    "source": "Crossref",
    "type": "journal-article",
@@ -5904,7 +5987,7 @@
     "O. A. Kalenitsky",
     "I. I. Khikhlya"
    ],
-   "venue": "THE TIDINGS of the Baltic State Fishing Fleet Academy Psychological and pedagogical sciences (Theory and methods of professional education)",
+   "venue": "THE TIDINGS of the Baltic State Fishing Fleet Academy: Psychological and pedagogical sciences (Theory and methods of professional education)",
    "published_at": "2025-09-27",
    "doi": "10.46845/2071-5331-2025-3-73-77-82",
    "url": "https://doi.org/10.46845/2071-5331-2025-3-73-77-82",

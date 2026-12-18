@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:47:35.633264+00:00",
+ "updated_at": "2026-12-18T00:38:10.412274+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-17T01:47:35.633264+00:00",
+    "checked_at": "2026-12-18T00:38:10.412274+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-17T01:47:35.633264+00:00",
+    "checked_at": "2026-12-18T00:38:10.412274+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -406,6 +406,12 @@
    ],
    "related_news": [
     {
+     "title": "파리 시민참여예산: 1월 28일 마감 전에 프로젝트를 제출하는 방법",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWdvb25DeVRtRmdRMGl1UUxSR0hfODI4bExCUHE3Ym5BWW4yQ1lybFY4ZnFSYm1ONXpMMm9aS1lTUThqRlV5RE9JZXNqM1p0YVRJODNGSjBRbmtyYWdNZTRxWWlJQ0xnN2g5cEYzOHdnd0NrT1BPbDlIeG5Oemc1VEVPSl9KazByWVZV?oc=5",
+     "source": "Économie Matin"
+    },
+    {
      "title": "아이디어 워크숍 2 – 참여예산 – 파리 17번째 미디어 도서관 시청 에드몬드 로스탕",
      "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOFl3Ujdjd05uOFZLV0hRcVBqZGxPOUdIQUZWYkRBOTZSbWVtNHBkamp5aFcxdjZBcTFBS0k3OWprV1ZRZzZSX3Q2VEh5SkNDYXRDQU44dWRIS1F6WGNNb0RCeGRfRUpnZnFuQld6N3F4aWNvSXJCOWllUmIyM2RwWTROcVAxd0cwZUJrQ2FjWEZfNkRRajRPd2tyUDhLVnU2U3RkLU9GZ1ZIeWhhbFdZQmlRbkxLenBGQ3hlb29ZNXBES19HMWN2VzZ1bEcwaEJocVpHTE5hR2FRdw?oc=5",
@@ -416,15 +422,9 @@
      "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXNJQS1RQWJoUk8tQThyRG8xZko3enlFYkdLMjNtb21xcWNsdUdXSjdlU3pOYlpWVVVSY2c5cmE2UDJyV2U0d19JV1BDTmc3Q1Y1VVFacml4eU9BQnRHR1JjNm0wbFdRb19MVGZuX0V4WU56RlVxVzg1M3F0VUJ1RGozQkNQcHlTZ0tOeVNVcnRadDlwTFROdEVBekZyaGpyWmJOR25EcGxFU1EtclpvSFdodEIxMXRlWkpVQWlxamhnTGRJVHpjYWVDcXE1RGdPdWJjWGFkcWZmWHV0?oc=5",
      "source": "Unidivers"
-    },
-    {
-     "title": "아이디어 도출 워크숍 3 – 주민참여예산 – 파리 17구청 – 2027년 1월 23일",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTDhxV3hBeXlXQnN6bVd3T09GQmVnZ19NQUtGd1F3MjlraDF4dDZVY1QzUDlIV1d5d2RQc3cxRlk4cEVnRmxYYWVyZ3BkWkp6Rk16bE1TMzZnSUlQQmRMc1BtODRzQ2tDUmJDY2ZBZzhNRnJTR1ZhQW5wU2xtdlpSZENHRU5USG1IdGpmX0lQaFVPRmZGQ0ZQcEFkMTc5aXZXY3dvWm1zVzhNSnZlU1lOeXlCa05BbTl1MVdPcjBBX25mUE12eFM4d2swYjJ6YVFCRWxaNnQ3aDFldGNE?oc=5",
-     "source": "Unidivers"
     }
    ],
-   "latest_signal_date": "2026-12-15"
+   "latest_signal_date": "2026-12-17"
   },
   {
    "id": "esp-madrid-decide",
@@ -1272,6 +1272,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "취소된 시민예산, 2027년에 보완될 예정",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmdicDZVR0QwR1oyUkpfblg0alQ4Qk9BLURVeWQxM2hEeWp3VlQ5NkN3QzU0T29hQVJBYWtQOTFoSW9nT0FFeEVLN0pZTHRoMkVMVE5tckxLbjMyRXo4UURUM0MyTnBkclNjSHFUeUZmUUgxRUg1MXhlNGZFLTEzRGdPSUVxRU9HUUU3bDRZS09HQQ?oc=5",
+     "source": "Taucha kompakt"
+    },
+    {
      "title": "코스비히, 시민예산 편성 계획: 예산, 경기가 좋을 때만 편성",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmI4di1QMnFBLW5FVS05bHB0MGJSdlpJOVZLblJnU0pxZU4xLTBEMnFYTDNtdENDOG9BSzlqeno0a0lVb3p0MkFkWW1xMzV1V0xXdFpmc1JsQV9ZWVNsMVlzeUo2N1pRMVFQZDQyd2IwYjF5X1JJTEVwdzRYTXJwU213V1ZrcEdsbFNTSGRIcWFob0E1Y1VYSVNncm1QaFl2LXcwMXJTRmdlRnds?oc=5",
@@ -1282,15 +1288,9 @@
      "date": "2026-12-04",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
      "source": "KESSEL.TV"
-    },
-    {
-     "title": "포츠담 시민예산: 10,000명 이상이 참여",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC1Tb18wVExVTWpVNktrNXhfdXdQUm1vU202MXhMVjNBdXJKZmdYd1ItdDA0Q1hJM2Z5S1JBelJTenJXdWRQTU9hMDlfVVY1bHIyMDQyOEpFSDh6c1BjOHQtYWFvbEJESGE4M2ozUTRaazNvUDRVYlJHd0VySjZwZUh4OGNfRDE1SlBjZVNtM0JzRTdZZzhZ?oc=5",
-     "source": "Radio Potsdam"
     }
    ],
-   "latest_signal_date": "2026-12-07"
+   "latest_signal_date": "2026-12-17"
   },
   {
    "id": "ita-school-pb",
@@ -1323,25 +1323,25 @@
    "cases": [],
    "related_news": [
     {
+     "title": "2026년 주민참여예산: 12월 23일까지 제안서를 제출할 수 있다",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnFRVjlTdlF1RmFkd0VkZlpoVW5SWFQ0NjdadGRzX3FUbnlteHBMQXJVUVF3UkdiREVlQlpiNzR0dFRxb0JHZzU2eUxDU0U2SWd4TDR5ZEVqOGxmZ3hBS0NsaDQ4SklfTWpHcS1ka1M3bEphdWNCYmdoSVNoWW52aVRDWThaVFBxTnBlekE4V3J1ajFkWGRKV3dYQ3BRbDVrcmx0SHJKX2hVX0FlamN3WEc5UmFRU21fV3U4UXNqZzBzb2tsWVNuVmZDQWdzZw?oc=5",
+     "source": "Lo Strillone News"
+    },
+    {
+     "title": "참여예산: 내일 산토 스테파노(Santo Stefano)와 나빌레(Navile)에서 두 번의 행사 개최",
+     "date": "2026-12-16",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3pwV3MyczFDTDlCbk8tbUlBdjZ6MjVDNXRMZjlCS2duZVZaUXI5RnJCN2d5U1Zud3JLNW9nMzFGQ0RLaThjejNkVm0yRjlJXzMzdXVBNF9WVjhhbVJZR0hsR3F5dGxjTjNnaDhnbFBSal9MUUVvQ2R3aHFnRUNlOUJTRTh6STJwbHpHT2pKTXhJdW9IcXdZZEFURTRUak55ajU2ZUdRRWFMc20wcTd1Yk16eUZtTEIzb200bGZn0gHDAUFVX3lxTE1Yak5rOGtJUGhOcVBXRTZLMmxpSnM4V01zXzZnbnFPZEtPbW94eEwxZHZaZEczOVhBcHRhWGZSTFVRZUlVZngySnFlUmM0c1BSYzJuSDNDT0lDbHhJVkljelBhRW9ZTVhJNV9uLU9hdW1xbnFWdVg2VEVZQWtvVGVyLXRMM3BELWd1ZENmenlLd2YzTkhBLXJyZHRKS1V3U3JYdE1zaEw4NTdZZjM0eWp1WTN5NXAzMHc1TUIydzFHZlNFcw?oc=5",
+     "source": "Emilia Romagna News 24"
+    },
+    {
      "title": "브레시아 참가. 참여예산",
      "date": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ09sbnlETmxDaXVNcmJfdzM0RUxhamd2RVBDbmtIQmxXQmozZkUxc2FISVJUQUJZY25zS2Vpa1Vsa29BSlo3UXU1VHVlT2J2Y1BrOEpSX0YxNWV2anljNjd4Tnp1Q3A0bDgwNmhHRFNoQVpKU2RFa3BOVHZtX3hmc1NrMXA?oc=5",
      "source": "Comune di Brescia"
-    },
-    {
-     "title": "주민참여예산, 투표 데이터",
-     "date": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDUxUnMyR1NKMDZfQTVOUWd2TExub2doOWZNNGJVVlI0M2RUakt3MXhHTkNrZTByTGNQcEVTLTc5QVFTSzlMYzRlOUpiR2dEWHBCeFNzd2ludll3elpQOFpLYVNvSThsNEJ1V3NGWnItTDBSWDJVYkpoeFlpcHVqY0RCbw?oc=5",
-     "source": "Comune di Bologna"
-    },
-    {
-     "title": "도시를 위한 선택에 기여하기, 주민참여예산제가 돌아온다",
-     "date": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTVNpTTJ4SDdlUGUxdGRENklyMU5TMjF4SGx2T2JLWEJrcy1YLXVqUVY1U0Rsb285R2lJQTRtNjl4cEtsTEdqb19QM3V6VlY2TFc4M1dmeEE4bktITlhiOHVEWkgtMTZwd2RmTWJJbVNkbGh0elF1Z1d1eXVuNnMyaVVJclQxQTNEd0hOMmJ3b2ZWeU5EbDg0RDZPbUkxRDJxTVk3UGZXemlKSmFlWlY3dDAwUG1SZGZhSzVWSGln?oc=5",
-     "source": "PrimoPiano Molise"
     }
    ],
-   "latest_signal_date": "2026-12-11"
+   "latest_signal_date": "2026-12-17"
   },
   {
    "id": "ltu-school-pb",
@@ -1373,6 +1373,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "알리투스(Alytus) 지역의 참여예산: 지금까지 무엇을 성취했나요?",
+     "date": "2026-12-17",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYl9wUml6U0c5bVJjV0EtdC1WZW84Y2hqM0pYWVdTTm9mSGtoTGY2aVpveWM2QjhGenNSS01QZmRLRUZFeXZJeDJmSGdNbUkza1FQN09ORVdRVkkyT2R0QTBRNnM0aUpfeUJUVTEwbGVwTFB6b05mQThBUm1WQkpFSFNOcTRoZw?oc=5",
+     "source": "fm99.lt"
+    },
+    {
      "title": "참여예산: 학생들의 아이디어가 학교의 일상을 변화시킨다",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODlCYlM0VGV0a0xFZkRBY1o5RDRUOXd5YUxDQl84WGcyX1FfSXhJbDNfSHA3T2ZnUmF5aFN6QzJDbDJGaFVSLXBpOVB2WElmVHdZbG55dW1mdW9STmV5RmhQWG0telVPNTZhT3hSRFZrMG9ZMVdCRFlGa2pGZ1VlaUsxckg2NGJSdDctQmFoV0s3TExCUkpqaUpRbFFzZ2cwb3RSSDB2ZzZ3eHM?oc=5",
@@ -1383,15 +1389,9 @@
      "date": "2026-12-02",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTngtcFR0azVPLUtFTGRoQ0Qtd0U1d2hTRHpVQ3lsQ1pXWDdxVzJzdE5pNGN2eGN4U2RFRDlBcU45RVI1MkVyQ21HdkhUZGE4RGFFWlVGZVJjSEV4UUFraFMwQWxSNncxZWtxSlVqeVdjUUtDQnVCOXVOMlpJZDlwZDNtdzdZRVdTOEozRElkRmlvSnp1NUNwby1jeVZRNG5BdDFVLWd3?oc=5",
      "source": "Infoerdve.lt"
-    },
-    {
-     "title": "참여예산: 학생들의 아이디어가 학교의 일상을 변화시킨다",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjhsNmxQWHNZMmxFSTR3N1BQbEZrRWlMZGU5VDFTVjRvUkhiZ3A3MUVqWE9LZmJKVENwbjRKNnA1VHdwWXdvMVNzUUhPM0dtRlFkMDZldC16Tnh2YmxZMmg5bEhrRzNuRFYwcGhyMTRueWdFMXM2NVFZcU9ULUJPaFBmRS1MSmJBeXRuZFV6VmlLcjctWEVOQy1TajcwWVlPS0k5Qkx2aXVKOGc2cTJTS05Xaw?oc=5",
-     "source": "Marijampolės savivaldybė"
     }
    ],
-   "latest_signal_date": "2026-12-03"
+   "latest_signal_date": "2026-12-17"
   },
   {
    "id": "gbr-lancaster-pots",
