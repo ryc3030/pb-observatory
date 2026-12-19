@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:32:15.675136+00:00",
+ "updated_at": "2026-12-19T23:53:28.876034+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-19T00:32:15.675136+00:00",
+    "checked_at": "2026-12-19T23:53:28.876034+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-19T00:32:15.675136+00:00",
+    "checked_at": "2026-12-19T23:53:28.876034+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -653,6 +653,12 @@
    ],
    "related_news": [
     {
+     "title": "포르투알레그리, 2027년 참여예산 자문위원 임명",
+     "date": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamJJcHRTOTJ2bnVaSTJLU295QlJIcm9VUEc5bzlPWVVkZi1tLU9zQnpZemNJVTdBVGFZSGNDWTRfbzBLdE5zMFFsMzhxT2JDdjVaUkstUi04Q2tIcFNJNWFBSkNkQzROQU1IdG95R1otMThyRG9nbGotOFlCSW1US0c2akMtb1FlSXVUX2d3M05Lbzl0QXJEQXFrTmJJaTI3TENFQ0FIa1owYUFBN1F6Zw?oc=5",
+     "source": "Prefeitura de Porto Alegre"
+    },
+    {
      "title": "포르투알레그리, 참여예산 부문에서 기록을 경신",
      "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVtRTRDRm1jdEdReU5Odk1JQURhZmZmQVZMZ0FlLU1wTmxCVXdwVnlvME1MeWlTMlI1STVROFNxREZGY2pjRmZWTWJjdUstTmdSRmRxelEzSTNzRHRxa3VTbHg5VkN0R3FLTUVvNzRWb050eFBVbU14MU9rS0EzTlFSLTN1S1ZEdTMwdjBNV0ktZ255Z2dfdG1B?oc=5",
@@ -663,15 +669,9 @@
      "date": "2026-12-12",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUzIxdkNVZFVWQW5ucFRZektnMU84REJteHJScHFpamF0MmhFQXFndzRDQWFqRmtJem0xTlBNWGVzRFlJU0ZaRG5WT2tKY0xSMEJvYUE5bnVsQWFPbDZTMUhGa01aQkYxOTJxTjAtZnBpS2sxN1RuX1hDQWZVY3E1U3F0cklOWUxpbEFPUXRpMGUwRXBtNTB3M0l3eUVoc2JBVm9EX2tMNVdWS3pSaE5hUHVqZHY0UVVGbVBZaTlTVndtWEhqRGpFa0luX1Z0RlpSdWV3a3BwSUQ5RFVOTFBDaXNVQm5jYlV1RW92anhTbklYU2PSAfMBQVVfeXFMTVMyMXZDVWRVVkFubnBUWXpLZzFPOERCbXhyUnBxaWphdDJoRUFxZ3c0Q0FhakZrSXptMU5QTVhlc0RZSVNGWkRuVk9rSmNMUjBCb2FBOW51bEFhT2w2UzFIRmtNWkJGMTkycU4wLWZwaUtrMTdUbl9YQ0FmVWNxNVNxdHJJTllMaWxBT1F0aTBlMEVwbTUwdzNJd3lFaHNiQVZvRF9rTDVXVkt6UmhOYVB1amR2NFFVRm1QWWk5U1Z3bVhIakRqRWtJbl9WdEZaUnVld2twcElEOURVTkxQQ2lzVUJuY2JVdUVvdmp4U25JWFNj?oc=5",
      "source": "G1"
-    },
-    {
-     "title": "동영상: 포르투알레그리의 참여예산제 | 동영상 - RBS 뉴스",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblQwak4xSUJhdEdKWUtSb19JRUhYM0ZPdmZ4cGdWMklHME9weGJqTENKNTJjb1p0aGNwbWVlMDI0MVFDamVnLUJNX0VSQU85RlJRdWRucDlzZnd0WmpBVldjUy0xRGNLVUpVZUNPb3R0V0J4R0VVQS0wY3pzTnVVaVNLLWtVVVE1VGF0UTNJbTR5WmVqM1g1S0U5Q2tqMlktX0gydElVc09ndEl0SUJnaGhuajR6T2M5UW1ocWZDdw?oc=5",
-     "source": "G1"
     }
    ],
-   "latest_signal_date": "2026-12-15"
+   "latest_signal_date": "2026-12-19"
   },
   {
    "id": "bra-santa-catarina",
@@ -1272,6 +1272,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "Bützowers는 결정. 이 프로젝트, 참여예산을 사용하여 시행될 전망",
+     "date": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSnRTRmQ3MTEtQnBOdk1wYkF1VVpheEdkbDZyR3pXT3hCRXRibXU2d3VjUVJiMWlJY3VpLUlYWlMzQ1RFQVRwa3ZBdkpLQUxfSXRKb3A1TGVrY2h4dDJQT2c5bDd0eEpCU3hBbHd5R00xeWlOX1huOUxvT29nSWJKbmNIeEs2SmFYUmhkaDVWUEhCSHBNWmpHYkp6SlZFWTJhaXoxVFZrNlVaSl90aDBqenByemdncENpVF9zMV9TdjJWRVZvR25pQ3NtNk52VWhZ?oc=5",
+     "source": "Nordkurier"
+    },
+    {
      "title": "취소된 시민예산, 2027년에 보완될 예정",
      "date": "2026-12-17",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmdicDZVR0QwR1oyUkpfblg0alQ4Qk9BLURVeWQxM2hEeWp3VlQ5NkN3QzU0T29hQVJBYWtQOTFoSW9nT0FFeEVLN0pZTHRoMkVMVE5tckxLbjMyRXo4UURUM0MyTnBkclNjSHFUeUZmUUgxRUg1MXhlNGZFLTEzRGdPSUVxRU9HUUU3bDRZS09HQQ?oc=5",
@@ -1282,15 +1288,9 @@
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmI4di1QMnFBLW5FVS05bHB0MGJSdlpJOVZLblJnU0pxZU4xLTBEMnFYTDNtdENDOG9BSzlqeno0a0lVb3p0MkFkWW1xMzV1V0xXdFpmc1JsQV9ZWVNsMVlzeUo2N1pRMVFQZDQyd2IwYjF5X1JJTEVwdzRYTXJwU213V1ZrcEdsbFNTSGRIcWFob0E1Y1VYSVNncm1QaFl2LXcwMXJTRmdlRnds?oc=5",
      "source": "Die Sachsen News"
-    },
-    {
-     "title": "슈투트가르트, 시민 참여를 절약. 참여예산 제도 중단",
-     "date": "2026-12-04",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYUM0TUJ2RTg0bFhtRHpIbXBiZEVUdlY5VjhfN2l0QWt6SzFoSU11NUo4YmVBaHJSV0RVc0lPTGJvRkt0MEwzNjhWWTNmY18zMW1IWjZjZkM1ZnhQQUFTQllOTHdlUQ?oc=5",
-     "source": "KESSEL.TV"
     }
    ],
-   "latest_signal_date": "2026-12-17"
+   "latest_signal_date": "2026-12-19"
   },
   {
    "id": "ita-school-pb",

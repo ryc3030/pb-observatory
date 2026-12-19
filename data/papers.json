@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T00:32:15.675136+00:00",
- "count": 271,
+ "updated_at": "2026-12-19T23:53:28.876034+00:00",
+ "count": 272,
  "items": [
   {
    "id": "doi:10.55555/ep.9.90",
@@ -9,21 +9,54 @@
     "Leonardo Javier León Aguilar",
     "Ana Karina Sánchez Cervantes"
    ],
-   "venue": "Esfera Pública. Revista en Gobernanza y Sociedad",
+   "venue": "Esfera Pública Revista en Gobernanza y Sociedad",
    "published_at": "2026-12-17",
    "doi": "10.55555/ep.9.90",
    "url": "https://doi.org/10.55555/ep.9.90",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "es",
    "cited_by": 0,
    "abstract_snippet": "Este artículo analiza las capacidades institucionales y los desafíos de la gobernanza multinivel en la implementación del presupuesto participativo en los nueve municipios del Área Metropolitana de Guadalajara (AMG), Jalisco, durante el periodo 2021–2026. Aunque este mecanismo cuenta con respaldo legal y presenta avances significativos en municipios como Guadalajara y Zapopan, su aplicación continúa siendo limitada y",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Public Policy and Governance",
+    "Local Government Finance and Decentralization",
+    "Politics and Society in Latin America"
+   ],
    "first_seen": "2026-12-19",
    "title_ko": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
    "_tr_tried": true,
    "title_ko_mt": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara"
+  },
+  {
+   "id": "doi:10.48550/arxiv.2612.28894",
+   "title": "The Cost-Sensitivity of Participatory Budgeting Rules",
+   "authors": [
+    "Bailey Flanigan",
+    "Jan Maly",
+    "Oliviero Nardi",
+    "Felicia Schmidt"
+   ],
+   "venue": "arXiv",
+   "published_at": "2026-12-17",
+   "doi": "10.48550/arxiv.2612.28894",
+   "url": "https://doi.org/10.48550/arxiv.2612.28894",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Many new voting rules have been introduced for participatory budgeting in recent years, promising to make the project selection fairer and more representative. However, changing the voting rule might entail unintended consequences. In particular, empirical observations suggest that proportional voting rules tend to favor cheaper projects relative to majoritarian rules. In this paper, we systematically study this phen",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Electoral Systems and Political Participation",
+    "Internet Traffic Analysis and Secure E-voting"
+   ],
+   "first_seen": "2026-12-19",
+   "title_ko": "참여예산 규칙의 비용 민감도",
+   "_tr_tried": true,
+   "title_ko_mt": "참여예산 규칙의 비용 민감도"
   },
   {
    "id": "doi:10.1080/14719037.2026.2779299",

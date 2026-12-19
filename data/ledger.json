@@ -1,5 +1,55 @@
 [
  {
+  "key": "news:CZE:66e2d3e3b5ce78",
+  "date": "2026-12-19",
+  "iso3": "CZE",
+  "type": "뉴스 신호",
+  "label": "체코",
+  "text": "Bruntál은 참여예산을 개시. 주민들이 프로젝트를 제안할 수 있다",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc25jNFRTbnFlSGg0ajczTjZJaVBseUtIajlyR2g0SEdwcHNBcURfQWlkQXhtZ1AtMUhxek9ZOHdSTmY4d1Vyc1VadFdaNGlMZUdJSTFVLWZHTmRvR3cwVTZSNXZNWXA5elhJZkxxdnI2VEhjWlZ1bDRDTlJDd1hncF9vaXdlUEkzckM0RnlnN0ZSMEJ4WVAtaU5GSjJFRXg2ei1ISHFn?oc=5",
+  "observed_at": "2026-12-19"
+ },
+ {
+  "key": "news:DEU:1ab57ebfb28457",
+  "date": "2026-12-19",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "Bützowers는 결정. 이 프로젝트, 참여예산을 사용하여 시행될 전망",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSnRTRmQ3MTEtQnBOdk1wYkF1VVpheEdkbDZyR3pXT3hCRXRibXU2d3VjUVJiMWlJY3VpLUlYWlMzQ1RFQVRwa3ZBdkpLQUxfSXRKb3A1TGVrY2h4dDJQT2c5bDd0eEpCU3hBbHd5R00xeWlOX1huOUxvT29nSWJKbmNIeEs2SmFYUmhkaDVWUEhCSHBNWmpHYkp6SlZFWTJhaXoxVFZrNlVaSl90aDBqenByemdncENpVF9zMV9TdjJWRVZvR25pQ3NtNk52VWhZ?oc=5",
+  "observed_at": "2026-12-19"
+ },
+ {
+  "key": "news:PRT:500a07b55ae00b",
+  "date": "2026-12-19",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "“Conecta Almada”, 2026년 청소년참여예산에서 우승",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1RySlBpMGd5SzNpT2JZdHpla1hkeDZmenh0R09wVVNwYWRXaDBrYmxUVXZZSnFLa21DdEd5blFlTGZxQkxHRm42SVQ2dlJsSUItMUpIYzVxazlMOV9feDRUUl9oOGtBNWFMZzV1dHVySXlXTmloSGt3bUtrSHJWM2Y1RmtmSTg?oc=5",
+  "observed_at": "2026-12-19"
+ },
+ {
+  "key": "news:UKR:9a99586ca9f4b6",
+  "date": "2026-12-19",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "Katlabuz 커뮤니티에서는 \"학교 공공 예산\" 프로그램에 따라 경쟁적인 학생 프로젝트 시행",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMjZGWlRKQ1RoM0JMRVllUHRxTnh2WktDMTFKaXVqOUNyaksxOWlvRnVDTWZYaGs2T2dJdVNhVUZNVTBpZ3VpeWdVQUNucS0zTG1CTmdSMWY5X3BrYzRVUVA5UkR6TlpCRjFLY0ZrTmNJcktDZU1pLVBNZndTOTN2SnlETlJQTm9NVUt5aVkxWVZNdGM1Zm9NMjZSUmt1VzJPb0E4QVVfMV9FaGRpeFhETlZTNFhBZG42azZjQl9lSnNpTUVXdnFOV1NPMi0ydGVobVFxbVpvbDM2djJ6OGFr?oc=5",
+  "observed_at": "2026-12-19"
+ },
+ {
+  "key": "news:BRA:f173f3c783010e",
+  "date": "2026-12-19",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "포르투알레그리, 2027년 참여예산 자문위원 임명",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamJJcHRTOTJ2bnVaSTJLU295QlJIcm9VUEc5bzlPWVVkZi1tLU9zQnpZemNJVTdBVGFZSGNDWTRfbzBLdE5zMFFsMzhxT2JDdjVaUkstUi04Q2tIcFNJNWFBSkNkQzROQU1IdG95R1otMThyRG9nbGotOFlCSW1US0c2akMtb1FlSXVUX2d3M05Lbzl0QXJEQXFrTmJJaTI3TENFQ0FIa1owYUFBN1F6Zw?oc=5",
+  "observed_at": "2026-12-19"
+ },
+ {
   "key": "news:FRA:679cacf7f72ab9",
   "date": "2026-12-19",
   "iso3": "FRA",
@@ -87,6 +137,16 @@
   "label": "Esfera Pública. Revista en Gobernanza y Sociedad",
   "text": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
   "url": "https://doi.org/10.55555/ep.9.90",
+  "observed_at": "2026-12-17"
+ },
+ {
+  "key": "paper:doi:10.48550/arxiv.2612.28894",
+  "date": "2026-12-19",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "arXiv",
+  "text": "참여예산 규칙의 비용 민감도",
+  "url": "https://doi.org/10.48550/arxiv.2612.28894",
   "observed_at": "2026-12-17"
  },
  {
