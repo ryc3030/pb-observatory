@@ -1,7 +1,30 @@
 {
- "updated_at": "2026-12-18T00:38:10.412274+00:00",
- "count": 269,
+ "updated_at": "2026-12-19T00:32:15.675136+00:00",
+ "count": 271,
  "items": [
+  {
+   "id": "doi:10.55555/ep.9.90",
+   "title": "Capacidades institucionales y gobernanza multinivel en la implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
+   "authors": [
+    "Leonardo Javier León Aguilar",
+    "Ana Karina Sánchez Cervantes"
+   ],
+   "venue": "Esfera Pública. Revista en Gobernanza y Sociedad",
+   "published_at": "2026-12-17",
+   "doi": "10.55555/ep.9.90",
+   "url": "https://doi.org/10.55555/ep.9.90",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "Este artículo analiza las capacidades institucionales y los desafíos de la gobernanza multinivel en la implementación del presupuesto participativo en los nueve municipios del Área Metropolitana de Guadalajara (AMG), Jalisco, durante el periodo 2021–2026. Aunque este mecanismo cuenta con respaldo legal y presenta avances significativos en municipios como Guadalajara y Zapopan, su aplicación continúa siendo limitada y",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-19",
+   "title_ko": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
+   "_tr_tried": true,
+   "title_ko_mt": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara"
+  },
   {
    "id": "doi:10.1080/14719037.2026.2779299",
    "title": "Through the public servants’ eyes: perceptions of value creation barriers in participatory budgeting",
@@ -108,6 +131,33 @@
    "title_ko": "이르쿠츠크주 도시에서 자발적 프로젝트에 대한 자금 지원 규모와 평균 임금 수준 간의 상관관계 분석",
    "_tr_tried": true,
    "title_ko_mt": "이르쿠츠크주 도시에서 자발적 프로젝트에 대한 자금 지원 규모와 평균 임금 수준 간의 상관관계 분석"
+  },
+  {
+   "id": "doi:10.4467/24497800rap.26.024.24357",
+   "title": "Social Media and Web 2.0 Tools as Communication Support for Local Participation in Participatory Budgeting: Evidence from Polish Cities",
+   "authors": [
+    "Aleksandra Laska",
+    "Dominika Wojnar"
+   ],
+   "venue": "Rocznik Administracji Publicznej",
+   "published_at": "2026-12-15",
+   "doi": "10.4467/24497800rap.26.024.24357",
+   "url": "https://doi.org/10.4467/24497800rap.26.024.24357",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "The article examines the role of social media and Web 2.0 tools in supporting communication for local participation in participatory budgeting in Polish cities. The analysis is placed within the broader context of governance in the European Union, where transparency, inclusiveness, multi-level governance and citizens’ participation in decision-making processes are of particular importance. The research problem concer",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "E-Government and Public Services",
+    "Social Media and Politics",
+    "Smart Cities and Technologies"
+   ],
+   "first_seen": "2026-12-19",
+   "title_ko": "주민참여예산에 대한 지역 참여를 위한 커뮤니케이션 지원으로서의 소셜 미디어 및 웹 2.0 도구: 폴란드 도시의 증거",
+   "_tr_tried": true,
+   "title_ko_mt": "주민참여예산에 대한 지역 참여를 위한 커뮤니케이션 지원으로서의 소셜 미디어 및 웹 2.0 도구: 폴란드 도시의 증거"
   },
   {
    "id": "oa:W7252375404",

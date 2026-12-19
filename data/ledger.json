@@ -1,5 +1,105 @@
 [
  {
+  "key": "news:FRA:679cacf7f72ab9",
+  "date": "2026-12-19",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "투렌. 2026년 참여예산: 투렌(Touraine)에서 69개 청소년 프로젝트 선정",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFl2WjF1RlVoei0wMXZzUzNVOE5TNjExV0VwT3RPV281ZjFuR09USm9INEJjWUllaFJhaG1KamdMVTNyOGltb3k0Q2ViWWZWTUswQ1ZEV0RkSzdlaF8zS1lrWnNhR0YxWTRUTUNqN2x2WWJVTjM1UkZOQ0JvcWxoZVY2NmVoZlRiTE5BRWJ1OXQ0SVVzaXhLSjM5N2txWG9oN3M1RGdIc3o0WlhIM2pWQUZ0QzFNLWFwME9jdjd6NWloUQ?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:POL:c54aab707038a6",
+  "date": "2026-12-19",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "Praga-Południe의 참여예산",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uOEY0S3RUamlXbmVSTXBXNUxCbkRPTzQtYzhFd1UtVnhMUWNHX3hKV2RWQUx0Mi1mcmlmRnMwbGQtekQ1NEU2ajZZc0NpOEhnRkJSQTJ3V1BBZFJGMlhvcEdYbTV6eFhRVGhzLUpR?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:PRT:6e901db744291e",
+  "date": "2026-12-19",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "참여예산 2027: 시민 및 기관 양식의 우승 제안이 알려져 있다",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByM05NbUxzSkdqZEFuSnZCRGVvejd6S2t5M0plbVE4QUUzMl9PbTRzZ05VSVVZNDZoVW91X0gxX0xwbnpaNjQtSTNnN3ZjRkQtX1pPeEU4V0swSXVDX0c3WGhRNzh2UEctRlYteGtzYjFGU2FVQW5iWmdR?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:SVK:c4ed1762e651c2",
+  "date": "2026-12-19",
+  "iso3": "SVK",
+  "type": "뉴스 신호",
+  "label": "슬로바키아",
+  "text": "Trnava 카운티의 참여예산에서 25개 프로젝트가 성공했으며, 150,000유로를 공유하게 된다",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDhPdXIzQTZhT1hBN1B5eC1TS0d1WHh6UTI5QllsTjRKMVJQWUY3dzdZWmx4eEZxRmc0X2trcFBiWXRxNmNoT2llamw3ejA0Z0tSWWNnTVZDU2V0VGJmSkVJbUwwbHgxWm1kN2lLdlAyYkx5Zkx4M0tvMFRfWU1CVzdsMEFwRWJnVzZtNnVEYW5pV2thR3dXd0wwb0ZIUXFyVmI0X1NSZWdpdkV1cmFkaGdR?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:ESP:8050cb3b648805",
+  "date": "2026-12-19",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "José Antonio Pérez 주의 공용 구역 리모델링으로 2027년 참여예산 획득",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQazJOY2VwSUZfeEF2Y0lVeUhsZ0YyeE1VbWJmRHZBelFsSXhXYVR5MFd5blhtUXJ2eHB4YU9kN2dzYUpYNFZpT2wycVBaYWV4ei1YOTMzeVBJVlZRd01CTnowVVotOUpvVFZSdlRhdzNsUjlvWGdiSEh1T0ptS3AwZzNfZjdpZXlHdFJReFFPMVVuS08wWTZfQnFrT0dXZVd0SW40RnhTRWhVc1FNZ1JkMU1VWXhPclRJYjNIaFBrcXZ5d1YwZ1pwUnl4X0dKTll5VVpJNVh2WTdqNHJWZl8zdnItbnpDYmlkX1p2SjA1cUJXbE1TbWNRel9IejJTMHRo?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:UKR:8c0ec54b33eade",
+  "date": "2026-12-19",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "폴타바 지역 학교 공공예산: 2026년 결과",
+  "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE50Zmt5X0hNUC01eEZtNDZoMGxUejFlZnhsUmZKd082dHg3Uk1NTnBXSk05U1hrVG1lOGdxbDZR?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:BRA:fe7bc67e027839",
+  "date": "2026-12-19",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "Alagoinhas, 연방 정부와의 협력 계약을 체결하여 2026년 참여예산 주기를 종료",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZkR2WXFtYUJUQWl0VUlWT3JGbkFlck9fbVFQd1FYZU4wdDI0OVQ2d0wzSXBLNHdzVTVoc2hyQjYzdWxITVk5R2MxOHFULVFESy00SzE0S3QtNUd5cmNHYloyR25FdzJIUWpUcEtZaU1tMVB3cFFHZmRuQmc2R1AzY2JnM3pua3h1ZkVKNEE5ZWdWVExEN1NDVU5pNUFxek1EWE5DN28xc200NEtlQXBfdUlyMTVncmxVNEg3V3VjMWZvZ21LMzVzNFZjNWhZSnpjcXVpMUlFWlBKcHZTdGVmajJ1bHB4RTlKenV0RGlGVGRKTzg?oc=5",
+  "observed_at": "2026-12-18"
+ },
+ {
+  "key": "news:MEX:c3d9230f8f5ff1",
+  "date": "2026-12-19",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "2026년 동안 쿠에르나바카에서 참여예산으로 186개 작업을 수행",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV09uS0hBNGNaN3E4MzlXUXBXdFN3NlZiSmo2elZYY18wOVNoWG5MV0lMY1M5ZW9IbEZfWnNKQnc1R29DMjQ4S29yVUZHb2RQQ2NncHNQak1HX3NCOThMX01zaWhkZFhTSUlGRjlYenJuSk9mc2VzSFhsV1NTZzhoQkxndFMzZUoxbFJucElMUXJfemVyZ2RyNHo4Rmp2Qjlsc3ZaSXhHS0M1Zw?oc=5",
+  "observed_at": "2026-12-17"
+ },
+ {
+  "key": "paper:doi:10.55555/ep.9.90",
+  "date": "2026-12-19",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Esfera Pública. Revista en Gobernanza y Sociedad",
+  "text": "Capacidades institucionales y gobernanza multinivel en la Implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
+  "url": "https://doi.org/10.55555/ep.9.90",
+  "observed_at": "2026-12-17"
+ },
+ {
+  "key": "paper:doi:10.4467/24497800rap.26.024.24357",
+  "date": "2026-12-19",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Rocznik Administracji Publicznej",
+  "text": "주민참여예산에 대한 지역 참여를 위한 커뮤니케이션 지원으로서의 소셜 미디어 및 웹 2.0 도구: 폴란드 도시의 증거",
+  "url": "https://doi.org/10.4467/24497800rap.26.024.24357",
+  "observed_at": "2026-12-15"
+ },
+ {
   "key": "news:CZE:91fdf5f765a101",
   "date": "2026-12-18",
   "iso3": "CZE",

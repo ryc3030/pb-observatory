@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:38:10.412274+00:00",
+ "updated_at": "2026-12-19T00:32:15.675136+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-18T00:38:10.412274+00:00",
+    "checked_at": "2026-12-19T00:32:15.675136+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-18T00:38:10.412274+00:00",
+    "checked_at": "2026-12-19T00:32:15.675136+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1701,16 +1701,16 @@
      "source": "Gemeente Maastricht"
     },
     {
+     "title": "70개 프로젝트는 2026년 마스트리히트 시민예산에서 예산을 받게 된다",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnpaWEpIaHhpYjFXcTZjTFpKeHQ2dExWODZsTHdBQmdTcmh5VElwbzdwMXgyVVpuZjdXWEwwQ2FTVUNkaHp3WjNPYmVBanp6ckp5YmYycTFpd0xWWkp4c0dIMEM5MUVWS1JkSFdxcEdyWjIzQkZoWmxhVnJNOHFoLWVNVGRoZmJQQVByWE45dkNhSUVwVzJYMFJnbVEyTUJHamF4QmFtRWtiVXR1QW0xSDNOakhRUnlLcGVWTzd5eFdLbnc?oc=5",
+     "source": "Gemeente Maastricht"
+    },
+    {
      "title": "마스트리흐트 카니발 클럽, 시민예산 발견, 총 예산 요청액 감소",
      "date": "2026-10-10",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnBOUC1SekRBNDVsNzk5RFBqRG5vOEUzbkQ5a1pDTnlUdkJ1MjdvV2laOEgycFdpNGkwRWJJQkFWa19rN3ROem9Fb1BWRVNGZGtscGVqdXRTSm5ocGVrUU9USFgybUpIR3VkX0NTWHk3b29oSTNscDQ5Q3Z1aHd3dnhLWVdSU3dJSENPZGtMQldydXl2anltci1TcHNiOWNGaGpNU1lDbmRkODVMOEVGRGU2SGIyX0NHV1Job0N4VmhBYWMwNC1UbXBxRkVrN1lBM0k5V0thVEpLVF9tOTlob2dKdXg?oc=5",
      "source": "De Limburger"
-    },
-    {
-     "title": "마스트리히트, 주민들에게 시민예산에 대한 아이디어를 제출할 것을 촉구",
-     "date": "2026-08-17",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWhaYks2U3RXWmV4ZTZ2SGF5QWVqWlVRbmU1WXlLN2hEZUctNVJlbGVQNUJLbkFTalRGb1Ywb1Rhd2tOblBkQjRGUl9uMFAzUmdBSTdSMWtyOU5DSUpuLTM0WWJldmF3ZHI4TFdIMTgtU21pcnl0dlI5NFlKYVFlemZUNFRYQW1jNUVWXzM2WElIY2VaMFlUMDBTUzdOZENxN0hLa1VfVVVPWENvUGxRdw?oc=5",
-     "source": "AD.nl"
     }
    ],
    "latest_signal_date": "2026-12-15"
