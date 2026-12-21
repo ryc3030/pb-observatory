@@ -1,5 +1,35 @@
 [
  {
+  "key": "news:FRA:109e1a86d1f8aa",
+  "date": "2026-12-21",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "아야. 제6차 국민참여예산 수혜단체 공개",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZDBTYXRDM0Nic3BIcGt5QWpCZmxZOFlSclByb0tYOG5JU3hmTDdWZDV6UUtYMDdlN2xnYzVxel8yLXNTeWdyT09ndWpYVmJ5UDl5ZlkzNmlmT0M2dUUwZ0ZqOUhCVmhONG5Edno5ejJsQmkzWlU2Sy12TG9NaG9CblVaSWJsYWZfUHhpS2xzNG5Tck5ybEpib3JLWHVQSmkwNk14TnFGU0NweE5XUEYwOGNzR05RVHdsZE1wUlU5a0xXdw?oc=5",
+  "observed_at": "2026-12-20"
+ },
+ {
+  "key": "news:KOR:ea0a755853e381",
+  "date": "2026-12-21",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "아산시, 주민참여예산 성과공유회…시민 참여·재정 투명성 강화",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4VzRhWE4zSV84UVR0UXJ3VG9hZGFBQTR4alg2blZZekFBTnNNUVhwNG1rLWtVN25iTXZiX0stSl9ZRXoyRGc?oc=5",
+  "observed_at": "2026-12-20"
+ },
+ {
+  "key": "news:ARG:5582bdccaacbfd",
+  "date": "2026-12-21",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "참여예산 2026: 구역 7, 8, 9 및 Young PP에 자료 전달",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlsY1VNWHRwZnVzWE9CRFN3QjJNazhFb0JXVU5STkExREswOFdkVTBwdXBiUUN0ODB3N0JodmlrOGVrc3JXRmJ0ak1TVDR1Uk9STHBhV2N0VEQxZldFVS15SmVsMjFpcXY4dWVxS1hUaTRCUnB2N2tIVkVxSE5KYWJZRWtKOVhEVUpJYWloWkJ3Sm1hcVJYMjVmeG1nUExqVDQ5ZEtPendjeWNNSXppT3VybHBWd1RNRW9aZUxnMlhNTW5nZ0NJelpMWEhsOTBQRUhnOA?oc=5",
+  "observed_at": "2026-12-17"
+ },
+ {
   "key": "news:CZE:66e2d3e3b5ce78",
   "date": "2026-12-19",
   "iso3": "CZE",

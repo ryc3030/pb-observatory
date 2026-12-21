@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:53:28.876034+00:00",
+ "updated_at": "2026-12-21T00:24:50.606784+00:00",
  "count": 92,
  "items": [
   {
@@ -373,7 +373,7 @@
      }
     ]
    },
-   "news_30d": 10,
+   "news_30d": 9,
    "news_365d": 28,
    "latest_news": {
     "title": "Bruntál은 참여예산을 개시. 주민들이 프로젝트를 제안할 수 있다",
@@ -614,12 +614,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 249,
+    "stories": 250,
     "multi_outlet": 5,
     "stories_12m": 341,
     "multi_outlet_12m": 5,
     "months_12m": 13,
-    "last": "2026-12-18",
+    "last": "2026-12-20",
     "window_days": 183,
     "evidence": [
      {
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 117,
+   "news_30d": 111,
    "news_365d": 420,
    "latest_news": {
-    "title": "투렌. 2026년 참여예산: 투렌(Touraine)에서 69개 청소년 프로젝트 선정",
-    "title_original": "Touraine. Budget participatif 2026 : 69 projets jeunesse retenus en Touraine",
-    "date": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFl2WjF1RlVoei0wMXZzUzNVOE5TNjExV0VwT3RPV281ZjFuR09USm9INEJjWUllaFJhaG1KamdMVTNyOGltb3k0Q2ViWWZWTUswQ1ZEV0RkSzdlaF8zS1lrWnNhR0YxWTRUTUNqN2x2WWJVTjM1UkZOQ0JvcWxoZVY2NmVoZlRiTE5BRWJ1OXQ0SVVzaXhLSjM5N2txWG9oN3M1RGdIc3o0WlhIM2pWQUZ0QzFNLWFwME9jdjd6NWloUQ?oc=5",
-    "source": "renaissancelochoise.com"
+    "title": "아야. 제6차 국민참여예산 수혜단체 공개",
+    "title_original": "Ouches. Les associations bénéficiaires de la 6e édition du budget participatif dévoilées",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZDBTYXRDM0Nic3BIcGt5QWpCZmxZOFlSclByb0tYOG5JU3hmTDdWZDV6UUtYMDdlN2xnYzVxel8yLXNTeWdyT09ndWpYVmJ5UDl5ZlkzNmlmT0M2dUUwZ0ZqOUhCVmhONG5Edno5ejJsQmkzWlU2Sy12TG9NaG9CblVaSWJsYWZfUHhpS2xzNG5Tck5ybEpib3JLWHVQSmkwNk14TnFGU0NweE5XUEYwOGNzR05RVHdsZE1wUlU5a0xXdw?oc=5",
+    "source": "Le Progrès"
    },
-   "activity_date": "2026-12-18",
+   "activity_date": "2026-12-20",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1046,7 +1046,7 @@
      }
     ]
    },
-   "news_30d": 21,
+   "news_30d": 19,
    "news_365d": 55,
    "latest_news": {
     "title": "참여예산 프로젝트 평가위원회에 참여할 시민 대표자 선정",
@@ -1245,7 +1245,7 @@
      }
     ]
    },
-   "news_30d": 1,
+   "news_30d": 0,
    "news_365d": 1,
    "latest_news": {
     "title": "Soroca: 4개의 주민참여예산사업 완료. 프로그램 규정 변경",
@@ -1456,9 +1456,9 @@
    "press": {
     "confirmed": true,
     "stories": 291,
-    "multi_outlet": 17,
+    "multi_outlet": 18,
     "stories_12m": 373,
-    "multi_outlet_12m": 17,
+    "multi_outlet_12m": 18,
     "months_12m": 13,
     "last": "2026-12-18",
     "window_days": 183,
@@ -1486,8 +1486,8 @@
      }
     ]
    },
-   "news_30d": 124,
-   "news_365d": 460,
+   "news_30d": 121,
+   "news_365d": 462,
    "latest_news": {
     "title": "Praga-Południe의 참여예산",
     "title_original": "Budżet Obywatelski na Pradze-Południe",
@@ -1563,7 +1563,7 @@
      }
     ]
    },
-   "news_30d": 59,
+   "news_30d": 56,
    "news_365d": 190,
    "latest_news": {
     "title": "“Conecta Almada”, 2026년 청소년참여예산에서 우승",
@@ -1867,9 +1867,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 128,
+    "stories": 126,
     "multi_outlet": 5,
-    "stories_12m": 158,
+    "stories_12m": 157,
     "multi_outlet_12m": 6,
     "months_12m": 12,
     "last": "2026-12-17",
@@ -1883,22 +1883,22 @@
       "outlets": 3
      },
      {
+      "title": "El Paso, 6개 프로젝트에 대해 344,000유로로 2026년 참여예산을 마무리",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWlBeVNIRnVOWlhZUjRmQ3ljdm9oM3U5TS1GVHRxcG9KWGNlTGRvc2dtSS1Td1JTelZEUXdwT05hbmYtM3VwaEJpTkxrRWRaNlhNWnlNVGpFOTNJY3BQRkllMVdPeXZfY2k4alBxQTN5bkNpMzVLa2xSaHh4NkFhZ2Z3NnBxdDU1MVJlUDNMbS1UQS1wWmFaMW9TWEZQLWtBVU16OUNYR2FhR3dOMUhpOWFTVmZwdW43TUE?oc=5",
+      "source": "www.mundolapalma.es",
+      "date": "2026-11-20",
+      "outlets": 3
+     },
+     {
       "title": "시우다드 레알, 40만 유로 규모의 제2회 주민참여예산제 시행",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS29EeHhWcEhIeUIxQzI0cWJjNDJ3cVNpcWNld1Q2SWFESXRCaHpsLWR5bVg5Q3NJZ2xfa25BSGpnQXBqWmhsSXhuRGFBVFY3dW82dHR6S3lhZEdJNjZsVjdMUDFrdW4wLV9fWl9GNWtZZkI4OGFTQWlpTndITHZneGlSNERGMkFyZndkX3kwZTY3RUpwZ0dNOWd0WjVwelpzMmdZX3A2VS03V1N0YmZUTlpJTldfak9tWWxQc3piWEloYk5ua3F1SHZxODYzZ3ptMEJsdTdDREE?oc=5",
       "source": "Europa Press",
       "date": "2026-11-18",
       "outlets": 3
-     },
-     {
-      "title": "El Paso, 6개 프로젝트에 대해 344,000유로로 2026년 참여예산을 마무리",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTWlBeVNIRnVOWlhZUjRmQ3ljdm9oM3U5TS1GVHRxcG9KWGNlTGRvc2dtSS1Td1JTelZEUXdwT05hbmYtM3VwaEJpTkxrRWRaNlhNWnlNVGpFOTNJY3BQRkllMVdPeXZfY2k4alBxQTN5bkNpMzVLa2xSaHh4NkFhZ2Z3NnBxdDU1MVJlUDNMbS1UQS1wWmFaMW9TWEZQLWtBVU16OUNYR2FhR3dOMUhpOWFTVmZwdW43TUE?oc=5",
-      "source": "www.mundolapalma.es",
-      "date": "2026-11-20",
-      "outlets": 2
      }
     ]
    },
-   "news_30d": 99,
+   "news_30d": 96,
    "news_365d": 367,
    "latest_news": {
     "title": "José Antonio Pérez 주의 공용 구역 리모델링으로 2027년 참여예산 획득",
@@ -2121,7 +2121,7 @@
      }
     ]
    },
-   "news_30d": 19,
+   "news_30d": 16,
    "news_365d": 108,
    "latest_news": {
     "title": "Katlabuz 커뮤니티에서는 \"학교 공공 예산\" 프로그램에 따라 경쟁적인 학생 프로젝트 시행",
@@ -2250,12 +2250,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 43,
+    "stories": 44,
     "multi_outlet": 2,
-    "stories_12m": 48,
+    "stories_12m": 49,
     "multi_outlet_12m": 2,
     "months_12m": 10,
-    "last": "2026-12-11",
+    "last": "2026-12-17",
     "window_days": 183,
     "evidence": [
      {
@@ -2273,24 +2273,24 @@
       "outlets": 2
      },
      {
-      "title": "참여예산: San Miguel de Tucumán 주민들은 자신의 이웃을 위한 최고의 프로젝트에 투표할 수 있다",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHNfcG5jSW5WRldfQWJmYTRLQ3ZPU2F4YjJBRUtiRXV6MEo5b0ZJcDRobXkyQmtvRW1XUmlMWTNnN2ppZEc0SUpRN2Y2dkVKS2Nkdk9oRVdLUW1ldURjSUU4WU9VWi0weHYwcXc5OUk1TVBOc2xhZ2NCanFablZERE5CdUZOcEw0YXBJWXdFbFRWWEZaTUtyNTFEMTFmQzlqMXpLM0ZYMWdnSVUzWlVtZWZyX2RoV1BHOWVjZjJfZElDTVlJ0gG8AUFVX3lxTFBSdVd5b3NQZ2dNd3dHaWE0Mml6VEtmakt3WmRhLTdwcjg0NVdpRkZwM0x6RGFpcjFFV09ZS3JiS1VrdnlOYk1idzQ5SHkybmZlTmhFVThpX1RnUXFidWc2TmM0dWpFUll0QldTcEY0M3FOendfdUtjLXJvNExLMnBHTnN5MmtqOGFaQkcxcmJUaXA0VkstbHpRS0piS1h5RW5xS2tpZE8wLVRqazJLUHIzNUlLa19iY3dvR09s?oc=5",
-      "source": "Ciudad San Miguel de Tucumán",
-      "date": "2026-12-11",
+      "title": "참여예산 2026: 구역 7, 8, 9 및 Young PP에 자료 전달",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlsY1VNWHRwZnVzWE9CRFN3QjJNazhFb0JXVU5STkExREswOFdkVTBwdXBiUUN0ODB3N0JodmlrOGVrc3JXRmJ0ak1TVDR1Uk9STHBhV2N0VEQxZldFVS15SmVsMjFpcXY4dWVxS1hUaTRCUnB2N2tIVkVxSE5KYWJZRWtKOVhEVUpJYWloWkJ3Sm1hcVJYMjVmeG1nUExqVDQ5ZEtPendjeWNNSXppT3VybHBWd1RNRW9aZUxnMlhNTW5nZ0NJelpMWEhsOTBQRUhnOA?oc=5",
+      "source": "gualeguaychu.gov.ar",
+      "date": "2026-12-17",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 9,
-   "news_365d": 51,
+   "news_30d": 8,
+   "news_365d": 52,
    "latest_news": {
-    "title": "참여예산: San Miguel de Tucumán 주민들은 자신의 이웃을 위한 최고의 프로젝트에 투표할 수 있다",
-    "title_original": "Presupuesto Participativo: vecinos de San Miguel de Tucumán podrán votar por los mejores proyectos para sus barrios",
-    "date": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHNfcG5jSW5WRldfQWJmYTRLQ3ZPU2F4YjJBRUtiRXV6MEo5b0ZJcDRobXkyQmtvRW1XUmlMWTNnN2ppZEc0SUpRN2Y2dkVKS2Nkdk9oRVdLUW1ldURjSUU4WU9VWi0weHYwcXc5OUk1TVBOc2xhZ2NCanFablZERE5CdUZOcEw0YXBJWXdFbFRWWEZaTUtyNTFEMTFmQzlqMXpLM0ZYMWdnSVUzWlVtZWZyX2RoV1BHOWVjZjJfZElDTVlJ0gG8AUFVX3lxTFBSdVd5b3NQZ2dNd3dHaWE0Mml6VEtmakt3WmRhLTdwcjg0NVdpRkZwM0x6RGFpcjFFV09ZS3JiS1VrdnlOYk1idzQ5SHkybmZlTmhFVThpX1RnUXFidWc2TmM0dWpFUll0QldTcEY0M3FOendfdUtjLXJvNExLMnBHTnN5MmtqOGFaQkcxcmJUaXA0VkstbHpRS0piS1h5RW5xS2tpZE8wLVRqazJLUHIzNUlLa19iY3dvR09s?oc=5",
-    "source": "Ciudad San Miguel de Tucumán"
+    "title": "참여예산 2026: 구역 7, 8, 9 및 Young PP에 자료 전달",
+    "title_original": "Presupuesto Participativo 2026: se entregan los materiales para las zonas 7, 8 y 9 y el PP Joven",
+    "date": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlsY1VNWHRwZnVzWE9CRFN3QjJNazhFb0JXVU5STkExREswOFdkVTBwdXBiUUN0ODB3N0JodmlrOGVrc3JXRmJ0ak1TVDR1Uk9STHBhV2N0VEQxZldFVS15SmVsMjFpcXY4dWVxS1hUaTRCUnB2N2tIVkVxSE5KYWJZRWtKOVhEVUpJYWloWkJ3Sm1hcVJYMjVmeG1nUExqVDQ5ZEtPendjeWNNSXppT3VybHBWd1RNRW9aZUxnMlhNTW5nZ0NJelpMWEhsOTBQRUhnOA?oc=5",
+    "source": "gualeguaychu.gov.ar"
    },
-   "activity_date": "2026-12-11",
+   "activity_date": "2026-12-17",
    "registry": {
     "participedia": 6,
     "participedia_verified": 0,
@@ -2640,7 +2640,7 @@
      }
     ]
    },
-   "news_30d": 28,
+   "news_30d": 23,
    "news_365d": 70,
    "latest_news": {
     "title": "보고타, 참여예산 집행 가속화",
@@ -2986,9 +2986,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 305,
+    "stories": 307,
     "multi_outlet": 35,
-    "stories_12m": 368,
+    "stories_12m": 370,
     "multi_outlet_12m": 35,
     "months_12m": 13,
     "last": "2026-12-17",
@@ -3017,8 +3017,8 @@
      }
     ]
    },
-   "news_30d": 218,
-   "news_365d": 424,
+   "news_30d": 211,
+   "news_365d": 427,
    "latest_news": {
     "title": "2026년 동안 쿠에르나바카에서 참여예산으로 186개 작업을 수행",
     "title_original": "Realizan 186 obras con presupuesto participativo en Cuernavaca durante 2026",
@@ -4042,12 +4042,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 252,
-    "multi_outlet": 68,
-    "stories_12m": 322,
-    "multi_outlet_12m": 76,
+    "stories": 253,
+    "multi_outlet": 69,
+    "stories_12m": 323,
+    "multi_outlet_12m": 77,
     "months_12m": 13,
-    "last": "2026-12-17",
+    "last": "2026-12-20",
     "window_days": 183,
     "evidence": [
      {
@@ -4073,16 +4073,16 @@
      }
     ]
    },
-   "news_30d": 250,
-   "news_365d": 609,
+   "news_30d": 245,
+   "news_365d": 611,
    "latest_news": {
-    "title": "고영찬 금천구의원, 복지사업 중복 편성 지적…주민참여예산 운영 형평성 따져",
-    "title_original": "고영찬 금천구의원, 복지사업 중복 편성 지적…주민참여예산 운영 형평성 따져",
-    "date": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wNmtsMEtxWC1lcDZWbHdtWWJVSGVJdmZtb1ozY29BWFIwX09ScExfa1RpZE44NFdKYUtlSVdtVXE3cEoxQUdSamdIYTM5R2k5WEN1LU5rRVo3aHpNaEpn?oc=5",
-    "source": "자치의정브리핑"
+    "title": "아산시, 주민참여예산 성과공유회…시민 참여·재정 투명성 강화",
+    "title_original": "아산시, 주민참여예산 성과공유회…시민 참여·재정 투명성 강화",
+    "date": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4VzRhWE4zSV84UVR0UXJ3VG9hZGFBQTR4alg2blZZekFBTnNNUVhwNG1rLWtVN25iTXZiX0stSl9ZRXoyRGc?oc=5",
+    "source": "뉴스충청인"
    },
-   "activity_date": "2026-12-17",
+   "activity_date": "2026-12-20",
    "registry": {
     "participedia": 2,
     "participedia_verified": 0,

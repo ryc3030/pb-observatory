@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:53:28.876034+00:00",
+ "updated_at": "2026-12-21T00:24:50.606784+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-19T23:53:28.876034+00:00",
+    "checked_at": "2026-12-21T00:24:50.606784+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-19T23:53:28.876034+00:00",
+    "checked_at": "2026-12-21T00:24:50.606784+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
