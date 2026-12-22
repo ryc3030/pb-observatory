@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:24:50.606784+00:00",
+ "updated_at": "2026-12-22T02:41:54.852560+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-21T00:24:50.606784+00:00",
+    "checked_at": "2026-12-22T02:41:54.852560+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -1323,6 +1323,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "Licodia Eubea: 참여예산 2026, 6개 프로젝트에 대한 투표 시작",
+     "date": "2026-12-21",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0Z5Q1duREJpb0FDTnVSQjk2clpEQUtqb3NTMWw3YXhndVRMeXFtcVJWR0xVZWVQTmVyM1R2QjJSMkpDN1huUnBSNHhMRGhXay14d3YtcmRrcHpOVk5UdTBWR0N5ajBmd3RSYWJTYmNYVnpRNHdvcThYMndIMXZQWndld2RKUTRXRDRxWnhnSHFycWxaY1I1a1lCV2JoWmhnTW1MdEFvbk1mV3hjVDhuNUJnelJFQ3BiOHc?oc=5",
+     "source": "La Gazzetta del Calatino"
+    },
+    {
      "title": "2026년 주민참여예산: 12월 23일까지 제안서를 제출할 수 있다",
      "date": "2026-12-17",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnFRVjlTdlF1RmFkd0VkZlpoVW5SWFQ0NjdadGRzX3FUbnlteHBMQXJVUVF3UkdiREVlQlpiNzR0dFRxb0JHZzU2eUxDU0U2SWd4TDR5ZEVqOGxmZ3hBS0NsaDQ4SklfTWpHcS1ka1M3bEphdWNCYmdoSVNoWW52aVRDWThaVFBxTnBlekE4V3J1ajFkWGRKV3dYQ3BRbDVrcmx0SHJKX2hVX0FlamN3WEc5UmFRU21fV3U4UXNqZzBzb2tsWVNuVmZDQWdzZw?oc=5",
@@ -1333,15 +1339,9 @@
      "date": "2026-12-16",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3pwV3MyczFDTDlCbk8tbUlBdjZ6MjVDNXRMZjlCS2duZVZaUXI5RnJCN2d5U1Zud3JLNW9nMzFGQ0RLaThjejNkVm0yRjlJXzMzdXVBNF9WVjhhbVJZR0hsR3F5dGxjTjNnaDhnbFBSal9MUUVvQ2R3aHFnRUNlOUJTRTh6STJwbHpHT2pKTXhJdW9IcXdZZEFURTRUak55ajU2ZUdRRWFMc20wcTd1Yk16eUZtTEIzb200bGZn0gHDAUFVX3lxTE1Yak5rOGtJUGhOcVBXRTZLMmxpSnM4V01zXzZnbnFPZEtPbW94eEwxZHZaZEczOVhBcHRhWGZSTFVRZUlVZngySnFlUmM0c1BSYzJuSDNDT0lDbHhJVkljelBhRW9ZTVhJNV9uLU9hdW1xbnFWdVg2VEVZQWtvVGVyLXRMM3BELWd1ZENmenlLd2YzTkhBLXJyZHRKS1V3U3JYdE1zaEw4NTdZZjM0eWp1WTN5NXAzMHc1TUIydzFHZlNFcw?oc=5",
      "source": "Emilia Romagna News 24"
-    },
-    {
-     "title": "브레시아 참가. 참여예산",
-     "date": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ09sbnlETmxDaXVNcmJfdzM0RUxhamd2RVBDbmtIQmxXQmozZkUxc2FISVJUQUJZY25zS2Vpa1Vsa29BSlo3UXU1VHVlT2J2Y1BrOEpSX0YxNWV2anljNjd4Tnp1Q3A0bDgwNmhHRFNoQVpKU2RFa3BOVHZtX3hmc1NrMXA?oc=5",
-     "source": "Comune di Brescia"
     }
    ],
-   "latest_signal_date": "2026-12-17"
+   "latest_signal_date": "2026-12-21"
   },
   {
    "id": "ltu-school-pb",

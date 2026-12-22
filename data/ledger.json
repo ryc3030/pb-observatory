@@ -1,5 +1,85 @@
 [
  {
+  "key": "news:KOR:51316397cf0256",
+  "date": "2026-12-22",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "2026년 파주시 주민참여예산 성과공유회 개최",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Id3htNENQVzFCS0V5UkZUQzkzdnNXMUJvZWoyZzEzbm9acm9hS2hSZkppOTA4aUxLR2ZtWGl3dmRqbmh0QW43bXNxNFU5S2FjS1lDZm0tQ2RXd2py?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:CZE:9123e3374d85f6",
+  "date": "2026-12-22",
+  "iso3": "CZE",
+  "type": "뉴스 신호",
+  "label": "체코",
+  "text": "젊은 사람들을 참여시키는 것이 목표이다. Prachatice는 학생 참여예산을 가지고 있으며 올해는 등산용 돌을 만들었다",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWjNHRE5aOGVzbzYwOTBUZ2FEQlQtbWdGMVVXcVpYOTFFTklocENYdi01ZmJnRng3OUt4aWdNOENkNjVYSjBvVTdoZW4wQXJoeEVWVmFEZkFBOWtPclR5NGZuVnBpS2FzNFA3Q3RURVcwZmduTk50ZFI3Nzc0ckdOMTBzVVVqUXRPQVFLWkRCaVdhRVdlSTEwMzBZMDVkQ01takVNTFZ6cUpRbzU4MjIxcTVINjBfTXZ0aXl0T1JTRE5YNHRvd1FpYXBiZw?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:DEU:7e7673e633d417",
+  "date": "2026-12-22",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "Storkow의 시민예산: 4개 도시, 프로젝트에 대해 각각 5,000유로를 기념 중",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM05QUm1GNHZGb1B2YTdvQktGS1lpeEJuQVRoaHpJdG1XLUZGcGRrUVh1eFkzX2t5TlhpWnE5blBXN3lFZG1fWE5ZQnlyN2oxOXg4SmNhQ3FpdnFRejJKZ240emI5bV9Ed1U4ZkZzalNzWG5kYTNLalFTTFpoQU9ubHptWTdFQnAwbEZKaWtWemM0RU1hOXByal9XRkxCVmhlNmRwQUpnZzZwbUpVQTZjbndiN25XZUUza2dvRjNpMGtFdkNvZmNr?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:ITA:2a7c8a673355b4",
+  "date": "2026-12-22",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "Licodia Eubea: 참여예산 2026, 6개 프로젝트에 대한 투표 시작",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0Z5Q1duREJpb0FDTnVSQjk2clpEQUtqb3NTMWw3YXhndVRMeXFtcVJWR0xVZWVQTmVyM1R2QjJSMkpDN1huUnBSNHhMRGhXay14d3YtcmRrcHpOVk5UdTBWR0N5ajBmd3RSYWJTYmNYVnpRNHdvcThYMndIMXZQWndld2RKUTRXRDRxWnhnSHFycWxaY1I1a1lCV2JoWmhnTW1MdEFvbk1mV3hjVDhuNUJnelJFQ3BiOHc?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:POL:6235d7afcc5409",
+  "date": "2026-12-22",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "10개의 아이디어, 7명의 우승자. 드레스데넥. 시민예산 해결",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUERLMzMxX3d6MHV3amJvQUZVYndmT0dHeVJicVZSRnE0UTBNdzBESnVmTDNLQmtMREZ2Z0JPNWdpd2NUR05nLXJtemNGR2FfQzJ4Q3JkazEtNXdHakJwdGs1R1Y0LV9zTG5SRUxQYUtOUjkzSUlGZ2p0ekhmajJpV05vd0FBV3BkeUJYQUdQSmdkRGFiM21CTzlMb0tjZVRsRWRN?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:PRT:8c2fa53d03c94d",
+  "date": "2026-12-22",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "Carregal do Sal: 참여예산 2027에는 세 가지 프로젝트 포함",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tMFRaMXIyMkdYdWtHUlgwYkpZYnlpZ2kwWWdMdFp5eXBiZW1lcWRBTUtjYUF1MXZzaXR6YVh2dnNTQV90OG5vZmRyTWFoSG1hZGFKZQ?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:ESP:af9d61fd5c9573",
+  "date": "2026-12-22",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "거인의 복원, Ansoáin의 참여예산을 획득",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYnNvZjFWX1Fydlo1NVpic3pxSGJiZHNjUEhVcldpZXhwbVhBSml5WVlDako0TDZHVXYtdHVkQmxhckk5MTJQcW5rNEpMSzZsdGdwd1Vqc2RJTnFKTXVENXdTcTUyUUtZeXhDY3BhLTFsdW41XzZfSVhLOXZ1WG1vcWFqa0VEaWdNUVlBaVJiTllRQ1JkVDdEdDNFUXNPWU5MeDgwUUNrR2tuT0JnUUF0VFBNenpuN1huVFJJUXZGLUp6eGtUVWh3OVpaYU5oRldfb1hGUWt6RTfSAd4BQVVfeXFMUGtacy1nLWg2UW5oakFxLW1OUWtkWWxmalJTd2IzcGpzSGUyTUo5cXZPeTBTNXpxUmw3QVhtRkxlNDFTNjE4cVBhWmJ1V2h5dHlVZzFXT0stRFVGckhoY1JfLXk2MnoyRm1Mcm5kSHZGUjZpNS1pYWVLLWJXRTdEcGxkaHFaX01zTUNwOF85bjJ1ZG9TNWQ2MHprSlEtNDNvNHE1a2dIY05KcUpDQWJuTGhHWDUyeDdqNWNmX1RrVUp4ZlhPQ1VWak1NWmdEMl96MmhUX1VBUmFHdlV2bzZB?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "news:MEX:5d6124d4e792a3",
+  "date": "2026-12-22",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "오늘부터 2026년 참여예산 10개 당선작 작업 시작",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFp2eEFnNHhwbGVUSjBRcVJ2bTk0V0wybXBhSC1mTFhVSV93NFZoLTdENlh2X1hYTG5oeHp4LVF2cE85M2dsUHd0aXBsc1Q0c0UtQjlnYllnenVGcjhUR3RDRV95NlpjWFJ3VDJhR3d1Q0pLT2ZxRkVkN2NkWXlPeDdJYW96SHltekZOWC1EY1FGM2VfbDgyZWFXcG5WelZWT01IelR2RzFRU0NnZHJxWERlSHFCelFFT3J2QlhiLVEzMHNMVlEtU29rRlhrbnZQ?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
   "key": "news:FRA:109e1a86d1f8aa",
   "date": "2026-12-21",
   "iso3": "FRA",

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T00:24:50.606784+00:00",
- "count": 272,
+ "updated_at": "2026-12-22T02:41:54.852560+00:00",
+ "count": 273,
  "items": [
   {
    "id": "doi:10.55555/ep.9.90",
@@ -2684,7 +2684,7 @@
     "Liszeth Paola Cerna Ruiz",
     "Gonzalo Girón Román"
    ],
-   "venue": "Impulso Revista de Administración",
+   "venue": "Impulso, Revista de Administración",
    "published_at": "2026-07-01",
    "doi": "10.59659/impulso.v.6i15.365",
    "url": "https://doi.org/10.59659/impulso.v.6i15.365",
@@ -3970,6 +3970,33 @@
    "title_ko_mt": "기획과 민주주의 사이: 예산, 주민 참여 및 GIS 주기"
   },
   {
+   "id": "doi:10.37885/260121129",
+   "title": "CONTROLE SOCIAL NA CONSTRUÇÃO DO ORÇAMENTO PARTICIPATIVO: BARREIRAS À EFETIVIDADE E PROPOSIÇÕES ESTRATÉGICAS",
+   "authors": [
+    "Gabriela Maria Cardoso da Cunha",
+    "Bruno José Marques Silva"
+   ],
+   "venue": "Editora Científica Digital eBooks",
+   "published_at": "2026-03-09",
+   "doi": "10.37885/260121129",
+   "url": "https://doi.org/10.37885/260121129",
+   "open_access": true,
+   "lang": "pt",
+   "cited_by": 0,
+   "abstract_snippet": "O referido estudo, desenvolvido na forma de capítulo para livro no campo da Gestão Pública, buscou identificar e analisar os entraves que limitam ou que condicionam a efetividade do controle social e participação cidadã na construção e fortalecimento do orçamento participativo. O mapeamento das barreiras culminou na definição de recomendações para enfrentamento do problema. Para atender ao objetivo, adotou-se ao méto",
+   "source": "OpenAlex",
+   "type": "book-chapter",
+   "concepts": [
+    "Public Policy and Governance",
+    "Public Policy and Administration Research",
+    "Politics and Society in Latin America"
+   ],
+   "first_seen": "2026-11-18",
+   "title_ko": "참여예산 구성에 대한 사회적 통제: 효율성과 전략적 제안에 대한 장벽",
+   "_tr_tried": true,
+   "title_ko_mt": "참여예산 구성에 대한 사회적 통제: 효율성과 전략적 제안에 대한 장벽"
+  },
+  {
    "id": "doi:10.25140/2410-9576-2026-1(32)-75-84",
    "title": "Financial literacy among the population as a key to the recovery of local communities through participatory budgeting",
    "authors": [
@@ -4520,33 +4547,6 @@
    "title_ko": "공공 정책은 논의되지 않습니다. 과연 그럴까요?: 민주주의를 급진화하고 참여예산의 의사결정 과정을 이해합니다.",
    "_tr_tried": true,
    "title_ko_mt": "공공 정책은 논의되지 않습니다. 과연 그럴까요?: 민주주의를 급진화하고 참여예산의 의사결정 과정을 이해합니다."
-  },
-  {
-   "id": "doi:10.37885/260121129",
-   "title": "CONTROLE SOCIAL NA CONSTRUÇÃO DO ORÇAMENTO PARTICIPATIVO: BARREIRAS À EFETIVIDADE E PROPOSIÇÕES ESTRATÉGICAS",
-   "authors": [
-    "Gabriela Maria Cardoso da Cunha",
-    "Bruno José Marques Silva"
-   ],
-   "venue": "Editora Científica Digital eBooks",
-   "published_at": "2026-01-01",
-   "doi": "10.37885/260121129",
-   "url": "https://doi.org/10.37885/260121129",
-   "open_access": true,
-   "lang": "pt",
-   "cited_by": 0,
-   "abstract_snippet": "O referido estudo, desenvolvido na forma de capítulo para livro no campo da Gestão Pública, buscou identificar e analisar os entraves que limitam ou que condicionam a efetividade do controle social e participação cidadã na construção e fortalecimento do orçamento participativo. O mapeamento das barreiras culminou na definição de recomendações para enfrentamento do problema. Para atender ao objetivo, adotou-se ao méto",
-   "source": "OpenAlex",
-   "type": "book-chapter",
-   "concepts": [
-    "Public Policy and Governance",
-    "Public Policy and Administration Research",
-    "Politics and Society in Latin America"
-   ],
-   "first_seen": "2026-11-18",
-   "title_ko": "참여예산 구성에 대한 사회적 통제: 효율성과 전략적 제안에 대한 장벽",
-   "_tr_tried": true,
-   "title_ko_mt": "참여예산 구성에 대한 사회적 통제: 효율성과 전략적 제안에 대한 장벽"
   },
   {
    "id": "doi:10.1590/1984-92302025v33n0017en",
@@ -5178,6 +5178,31 @@
    "title_ko_mt": "참여예산제 관행에 대한 시민 참여 가능성"
   },
   {
+   "id": "doi:10.29327/9786527229391-1.1713118",
+   "title": "PRIORIDADES TERRITORIAIS NO ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS",
+   "authors": [
+    "Maria Paula Travassos Ramos",
+    "Eduardo Azevedo Coimbra",
+    "Erica Santana Mantovanello",
+    "David Carvalho Silva"
+   ],
+   "venue": "Anais do ENAF (Encontro Nacional de Administração de Floriano)",
+   "published_at": "2026",
+   "doi": "10.29327/9786527229391-1.1713118",
+   "url": "https://doi.org/10.29327/9786527229391-1.1713118",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "Crossref",
+   "type": "proceedings-article",
+   "concepts": [],
+   "first_seen": "2026-12-22",
+   "title_ko": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다.",
+   "_tr_tried": true,
+   "title_ko_mt": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다."
+  },
+  {
    "id": "doi:10.47191/jefms/v8-i12-72",
    "title": "The Influence of AI Recommendations on Slack Budget Behavior and Employee Motivation in the Participatory Budgeting Process in the Bengkulu Provincial Government",
    "authors": [
@@ -5371,7 +5396,7 @@
    "authors": [
     "Evandro Cunha Menezes"
    ],
-   "venue": "INTERNATIONAL INTEGRALIZE SCIENTIFIC",
+   "venue": "International Integralize Scientific",
    "published_at": "2025-12-23",
    "doi": "10.63391/ve9fwr57",
    "url": "https://doi.org/10.63391/ve9fwr57",
