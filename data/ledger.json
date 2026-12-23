@@ -1,5 +1,135 @@
 [
  {
+  "key": "news:EST:777e8306a6ff1a",
+  "date": "2026-12-23",
+  "iso3": "EST",
+  "type": "뉴스 신호",
+  "label": "에스토니아",
+  "text": "수년간 속편을 기다려온 어드벤처 파크, 빌랸디 시의 포괄예산 투표에서 승리",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVnA2ZjctdHU3cTFoYmNna1FBbXNTdTFvYWZuUU44UXF5d3BNbFBVWXVkMEpkT1RES3g5TWI1amtzYk00WkwteVRabzNJbEw2UGI1YmVyRk0tcGRTYXlhOU9OeS13VTNodVVjZFlDYV9iWkFMOE1BcTJuS2VSUWRiejZNYzl3VkE0QTJaQ3ZTOUQ1ZnMzeHRldmxyalhHdlRHcTZ6UTVYdTBGTzlHQjhsOWF1c3hGWTNhRXR5SUJR?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:FRA:b03d00c3b2eca9",
+  "date": "2026-12-23",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "2027년 참여예산: 프로젝트를 제출하세요",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2ljT29FSFBCd2NUWG5pd1NCaTBFdFBfLUwxZllremdMVGVldW9zU2JzM0pXQjNwV2NTRks5S1k2LUx1Z0NrcmJjM2VIV3BVeUNYN0IwQ1lZbDNvRHBTdU4zTDlHTFJUU2ZkNzdMVjgxNDZoRjVWbEFaWXFrMTJCeGVoanctRVlDUFE?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:DEU:365daed59b11b5",
+  "date": "2026-12-23",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "연말까지 슈반의 참여예산에 투표해주세요",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb01VM2pqNjl2ZnFmNEtTNE1sZV92MldBQlIwU1RXSE81UnR0WDFZTlBENFloRWxpd2VKRTgweVc2Mk9keFp3c1YzUUZxMjhHRGozWC1JUnFEWGl5REFxNkdlTzBXN3lfY1ZqNmN3WG5UTGhwa0ZfX1Rjcms3VXl3b01MVFdHMFFPYmdjSzdhVkR5UTZFVjNOVUVOQnJLam1kV2k2ZFFEcUU4cjVySjhscGlyNW5yS2dyWGdpUGhwc2liLWQwb3Znal9kMG5ONGZKWF82RmNkek13UQ?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:LVA:e8502c5c557a75",
+  "date": "2026-12-23",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "2026년 로파지 지구에서 시행되는 참여예산사업",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlZ1Uy1qU1MtTndDTkZmWlhUVk83VTZsanJMdmd0NnpRUHdwTTB0bVo3RWVKNW5rS1J2M3YzekVhTE0zc0ZHUXpteFhrZWJOS2RWUDA4QnZKZmFYNk1RVEM3UjJRcGppaDBUTk1pa2Fab0tQS3pURE4xeENBS0k2d3RuV3BTUlNtNHhhMjhFY2FEeUo2Y3R5LUNETQ?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:LTU:a3629f0042ba8b",
+  "date": "2026-12-23",
+  "iso3": "LTU",
+  "type": "뉴스 신호",
+  "label": "리투아니아",
+  "text": "2026년, Kalvarija 지방자치단체에서 시행. 참여예산 인구에 대한 아이디어",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTjRFMG5yUlRCMlczN0VlaXg5eko0cHdaNUNtOHRpQkdyeGhkSGw2TTVFcldBb3lSYWxZUk5OOVhKX1pZSWZsUEViN1hlblhCaU9PUzRJWHVlcC1DeEV0RHJ6R1dIRGRoVjFVRUpMdF9zbVhrV3ZZWVZaTmNyQWs3S1RJbm1UU3VXM2EtM2FnalhWM2YxeFpkXy10UW5LalpiclhadGVUdXhEVzhoU1RVS3NPVUNLcmJGeUE?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:POL:d640a462b355f3",
+  "date": "2026-12-23",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "보안관의 시민예산에 있는 위조된 투표용지. 시의원은 프로젝트 중 하나를 추진하고 싶었다",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUTVpcmc3SEppOEJ6WVFDU1ZmcEFEbXFLbEo3c3R5Q19oT1dMbWtsU2tsX0JEZVpOam04LWUydld1WkRkZHBSYUNVSnBXTy14ZWszUGlBUzlxcFp5bUxraldER0hwLV9VWmRxSnhKNDkyRklYeDE0MjRnbGlKRk5FLWJDMVUzR2ZYTUVwYVhoVFJzajlINUpLWng5Q2VnSGlmY3FZLUJvem0zVFVwUFI0YTdscWpjSmJTX2RsY19NRzBLejI5UFZaV2xIbUZyTldKYXFjYnFUVFJfS3dNY0pN?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:PRT:3836345de18cec",
+  "date": "2026-12-23",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "교육 및 건강 분야의 두 가지 프로젝트, 참여예산을 획득",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckxYU1EyWWhwVEdfVUZiTU5XcGZIQ1JfYm9CT21lTnB0RkdvNFUzR0Exc3FfQ3B2S09wcFF0ajhzV2NIY3ptYkdLOHhuMF9CNGtHUGxhU3M3V2ItaXpJcXhaSG9PakJmNlBoVWU4WGZNTHBJM3h2Z01qZTBDYzI0TGk5TGxRY1MzRUZSZTBBVkhSRjdjNUtWR0d2Qk9BUjl5eDFPbUJVLXhpQ2ZlNFE?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:ESP:a08b37f9bbad31",
+  "date": "2026-12-23",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "푸에르토 드 라 크루즈(Puerto de la Cruz) 주민들, 지방자치단체 참여예산을 위한 12개 프로젝트를 발표",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVFPUFFlMlBOeXZ3amtzc2pNcXAwckJ6TWFQQTlsYWZBVmN5S0lGbTc5Rk1acXFYLXBmY2NPZmg0dXVkd2NMWUpsSVRMNXNfc09DYU9XZGtjRDJFVlZ3R2hwWk8xWTF1WVlPeFBwRWpiaTk0a1dlcjJUbDUzZ0M1Z0EzZGxxbzJCeHR6aDFzYng2d9IBlwFBVV95cUxOdVZEY1VfdHVPcHdCMnhiQUtzUFFnckpFQmlIYThLa1dzUk9zc0JLZzlrM25hZExiVUhVQkdRdENWT1RWd01aWlhvMHVJLW0tZnk1ZFhaWDZwdmJjZ2E3bkxnVG5TaGcyVHdmOXZKaW1IMm5KU2J6TkpWbERKN1lfWVF2VDdLMXFZb3hQMEpjMzN2WF9CYmNz?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:UKR:39679b0ebf27a4",
+  "date": "2026-12-23",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "Lviv 커뮤니티의 영토에 공공 예산 복원",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFdKaXpSM01fSmRrUzlEdDUyUkZaSmp6UUQxWmotMkg3R2Z2aUxQNEY3VXI5Z0w3WVV1QXhlYUJkUEJJTGxZYXZCX3BBbXVkTWM1d1F6QlkxVXVvOVkxRERsTVZGd0hYVFBmalF5bWM5amFoeXlfWEhOWDlUZlA5XzZJRldMZHByYjhDMkNUYkRmYlRUdFZjZA?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:MEX:b93867ffdacbdf",
+  "date": "2026-12-23",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "León 2027의 참여예산, Alejandra Gutiérrez 행정부의 마지막이 될 전망",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWG1WbTlhVUNOamg0aU9DV3htTGZnWjlGQ3FyaEpEclVFNl80XzNfQTJTbnNiR0ZTVVphcVFpOW1WaUlpLXVzUU8xZXp0TzQ2V2VKSC15UWFGT1B5bjZoOERHVU1tb2ZraUdmakJwTHM1TFpYNHdpd0hPZmxnaUNaMExqSy1ZaGc5U19IbU1TY2ZCc1BlVVZidElNankyak1QT2t0ZGFmem95Qmg4YWZkMVlvczNSVndJQnVFWVR3dTlReXMzUF9PQlhGNC1KYUpRZHQwSFowSGhxSVE?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "news:KOR:6748fa4345080b",
+  "date": "2026-12-23",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "포천시(시장 백영현), 2027년 주민참여예산사업 합동설계단 운영",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FZFp0eUtPTlg3ckNZeWNTUVZFWWZWQjdTVEZrUXIzUkFjeVB6Z3BTWGhGN2JTMXpibS10bFlIcHBsMWJwbV9pQmJEekZndUp1NnRVTTBiTkMzMzNkajlTUGp0MXhvVkw5cUE?oc=5",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "paper:doi:10.17605/osf.io/tyvmx",
+  "date": "2026-12-23",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Open Science Framework",
+  "text": "누가 신용을 얻나요? 우즈베키스탄의 참여예산, 귀속, 국가적 정당성",
+  "url": "https://doi.org/10.17605/osf.io/tyvmx",
+  "observed_at": "2026-12-19"
+ },
+ {
+  "key": "news:CAN:4aa79ef6a58224",
+  "date": "2026-12-23",
+  "iso3": "CAN",
+  "type": "뉴스 신호",
+  "label": "캐나다",
+  "text": "시청, 주민참여예산을 통해 리베르타드(Libertad)와 빅토리아(Victoria) 클럽에 스포츠 용품을 전달",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTUFqMGhXQzU0T0Q5bG1KOWZodzV4Nkoxb3pyblI3RXZfUnRGekxzWTZ0WjBOQVJLVEVRamsxUnQ2QXJ4bnVHV2JqTmNrMnJlc19Ha3V6NlpBb2ZwWWdTS3l2RmdlbGpmUmRFQUM4ZGJJRzlZMHd4SGpxUlg0MUFfY1B2RjZ6bC1LTC03SENBdmh4Yl95VkJpQjNtYzh3MWlDQkRJemNmb2JibzEwLTAtQmNRRmRNSG1oUUVMSVVQc1ZuTU1USEhrSExNS2VfNkJjODFoRmI1NDk?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
   "key": "news:KOR:51316397cf0256",
   "date": "2026-12-22",
   "iso3": "KOR",

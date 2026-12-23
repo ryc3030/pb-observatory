@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-22T02:41:54.852560+00:00",
- "count": 273,
+ "updated_at": "2026-12-23T01:26:02.128152+00:00",
+ "count": 274,
  "items": [
+  {
+   "id": "doi:10.17605/osf.io/tyvmx",
+   "title": "Who Gets Credit? Participatory Budgeting, Attribution, and State Legitimacy in Uzbekistan",
+   "authors": [
+    "Ikromjon Tuhtasunov"
+   ],
+   "venue": "Open Science Framework",
+   "published_at": "2026-12-19",
+   "doi": "10.17605/osf.io/tyvmx",
+   "url": "https://doi.org/10.17605/osf.io/tyvmx",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory budgeting gives citizens a direct role in deciding how public resources are spent. Existing studies show that such participation can improve citizens’ evaluations of government. Yet my previous survey experiment in Uzbekistan finds close to zero average effects of participatory budgeting on state legitimacy. I argue that this puzzle can be explained, in part, by attribution. Participatory institutions c",
+   "source": "OpenAlex",
+   "type": "study-registration",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Electoral Systems and Political Participation",
+    "Politics and Society in Latin America"
+   ],
+   "first_seen": "2026-12-23",
+   "title_ko": "누가 신용을 얻나요? 우즈베키스탄의 참여예산, 귀속, 국가적 정당성",
+   "_tr_tried": true,
+   "title_ko_mt": "누가 신용을 얻나요? 우즈베키스탄의 참여예산, 귀속, 국가적 정당성"
+  },
   {
    "id": "doi:10.55555/ep.9.90",
    "title": "Capacidades institucionales y gobernanza multinivel en la implementación del presupuesto participativo en Jalisco: un análisis comparado del Área Metropolitana de Guadalajara",
@@ -383,35 +409,6 @@
    "title_ko_mt": "러시아의 마을 내 도로: 주민참여예산을 통한 개발"
   },
   {
-   "id": "doi:10.23857/pc.v11i12.13108",
-   "title": "Didáctica del presupuesto participativo escolar para comprender decisiones públicas en Educación Básica Superior: revisión bibliográfica de estrategias",
-   "authors": [
-    "Carmen Vanessa Macas Armijos",
-    "Carmen Mariela Ramírez Valdez",
-    "Shayuri Vanessa Gálvez Robles",
-    "Maryuri Eleyda Gálvez Robles"
-   ],
-   "venue": "Polo del Conocimiento",
-   "published_at": "2026-12-08",
-   "doi": "10.23857/pc.v11i12.13108",
-   "url": "https://doi.org/10.23857/pc.v11i12.13108",
-   "open_access": true,
-   "lang": "es",
-   "cited_by": 0,
-   "abstract_snippet": "El presupuesto participativo escolar ofrece oportunidades para vincular la educación ciudadana con el análisis de decisiones que afectan a una comunidad. Sin embargo, participar en votaciones o formular proyectos no garantiza comprender cómo se asignan recursos públicos. El objetivo de este artículo es analizar las estrategias didácticas y las condiciones de aplicación del presupuesto participativo escolar en Educaci",
-   "source": "OpenAlex",
-   "type": "article",
-   "concepts": [
-    "Citizenship Education and Democracy",
-    "Educator Training and Historical Pedagogy",
-    "Political Theory and Democracy"
-   ],
-   "first_seen": "2026-12-14",
-   "title_ko": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교참여예산제 교육론: 전략에 대한 문헌 고찰",
-   "_tr_tried": true,
-   "title_ko_mt": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교 참여 예산제 교육론: 전략에 대한 문헌 고찰"
-  },
-  {
    "id": "doi:10.48550/arxiv.2612.10872",
    "title": "Strategic Merging of Project Proposals in Participatory Budgeting",
    "authors": [
@@ -547,6 +544,35 @@
    "title_ko": "러시아 연방 및 우즈베키스탄 공화국의 경험을 고려한 키르기스스탄 공화국을 위한 주민참여예산제 모델 개발",
    "_tr_tried": true,
    "title_ko_mt": "러시아 연방 및 우즈베키스탄 공화국의 경험을 고려한 키르기스스탄 공화국을 위한 주민참여예산제 모델 개발"
+  },
+  {
+   "id": "doi:10.23857/pc.v11i12.13108",
+   "title": "Didáctica del presupuesto participativo escolar para comprender decisiones públicas en Educación Básica Superior: revisión bibliográfica de estrategias.",
+   "authors": [
+    "Carmen Vanessa Macas Armijos",
+    "Carmen Mariela Ramírez Valdez",
+    "Shayuri Vanessa Gálvez Robles",
+    "Maryuri Eleyda Gálvez Robles"
+   ],
+   "venue": "Polo del Conocimiento",
+   "published_at": "2026-12-01",
+   "doi": "10.23857/pc.v11i12.13108",
+   "url": "https://doi.org/10.23857/pc.v11i12.13108",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "El presupuesto participativo escolar ofrece oportunidades para vincular la educación ciudadana con el análisis de decisiones que afectan a una comunidad. Sin embargo, participar en votaciones o formular proyectos no garantiza comprender cómo se asignan recursos públicos. El objetivo de este artículo es analizar las estrategias didácticas y las condiciones de aplicación del presupuesto participativo escolar en Educaci",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Citizenship Education and Democracy",
+    "Educator Training and Historical Pedagogy",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-14",
+   "title_ko": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교참여예산제 교육론: 전략에 대한 문헌 고찰",
+   "_tr_tried": true,
+   "title_ko_mt": "초등 고학년 교육에서 공공 의사결정을 이해하기 위한 학교 참여 예산제 교육론: 전략에 대한 문헌 고찰"
   },
   {
    "id": "doi:10.1111/pbaf.70050",
@@ -956,7 +982,7 @@
    "title": "Orçamento Participativo e Democracia Direta: reflexões sobre a participação cidadã na gestão pública municipal",
    "authors": [
     "Andréa Cristina Santos de Jesus",
-    "Max Leandro de Araujo Brito",
+    "Max Leandro de Araújo Brito",
     "Arnaldo Barbosa Neto"
    ],
    "venue": "Caderno da Escola Superior de Gestão Pública Política Jurídica e Segurança",
@@ -4925,6 +4951,35 @@
    "title_ko_mt": "도시 생태 박물관: 공사 현장"
   },
   {
+   "id": "doi:10.29327/9786527229391-1.1713118",
+   "title": "PRIORIDADES TERRITORIAIS NO ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS",
+   "authors": [
+    "Maria Paula Travassos Ramos",
+    "Eduardo Azevedo Coimbra",
+    "Erica Santana Mantovanello",
+    "David Carvalho Silva"
+   ],
+   "venue": "",
+   "published_at": "2026-01-01",
+   "doi": "10.29327/9786527229391-1.1713118",
+   "url": "https://doi.org/10.29327/9786527229391-1.1713118",
+   "open_access": false,
+   "lang": "pt",
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "OpenAlex",
+   "type": "conference-paper",
+   "concepts": [
+    "E-Government and Public Services",
+    "Public Policy and Governance",
+    "Local Government Finance and Decentralization"
+   ],
+   "first_seen": "2026-12-22",
+   "title_ko": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다.",
+   "_tr_tried": true,
+   "title_ko_mt": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다."
+  },
+  {
    "id": "doi:10.2139/ssrn.7592712",
    "title": "Proportionality and Support Monotonicity in Participatory Budgeting",
    "authors": [
@@ -5176,31 +5231,6 @@
    "title_ko": "참여예산제 관행에 대한 시민 참여 가능성",
    "_tr_tried": true,
    "title_ko_mt": "참여예산제 관행에 대한 시민 참여 가능성"
-  },
-  {
-   "id": "doi:10.29327/9786527229391-1.1713118",
-   "title": "PRIORIDADES TERRITORIAIS NO ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS",
-   "authors": [
-    "Maria Paula Travassos Ramos",
-    "Eduardo Azevedo Coimbra",
-    "Erica Santana Mantovanello",
-    "David Carvalho Silva"
-   ],
-   "venue": "Anais do ENAF (Encontro Nacional de Administração de Floriano)",
-   "published_at": "2026",
-   "doi": "10.29327/9786527229391-1.1713118",
-   "url": "https://doi.org/10.29327/9786527229391-1.1713118",
-   "open_access": null,
-   "lang": null,
-   "cited_by": 0,
-   "abstract_snippet": "",
-   "source": "Crossref",
-   "type": "proceedings-article",
-   "concepts": [],
-   "first_seen": "2026-12-22",
-   "title_ko": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다.",
-   "_tr_tried": true,
-   "title_ko_mt": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다."
   },
   {
    "id": "doi:10.47191/jefms/v8-i12-72",
@@ -6258,7 +6288,7 @@
    "id": "doi:10.32651/259-114",
    "title": "INITIATIVE BUDGETING IN THE COMPREHENSIVE DEVELOPMENT OF RURAL AREAS OF THE REGION",
    "authors": [
-    "Olga IUrevna Dmitrieva",
+    "O. Yu. Dmitrieva",
     "Е. Н. Кадышев",
     "A. O. Patianova",
     "P.G. Gorbunova"
