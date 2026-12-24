@@ -1,5 +1,115 @@
 [
  {
+  "key": "news:KOR:29f9a1e48e5378",
+  "date": "2026-12-24",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "홍성군, 주민참여예산 우수기관 선정…충남 군 단위 유일",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGakFXREd2YUQ3WFF3aHcxeF9tTko2NU11U01ldktnQVhKOXY5dGc3eGtTX1V0NzkxZUs3NGtfM3RrQTZTb3AzaVhTVUJ1c2IzVHpxME9rNXdTUHJ6WlBQVUdQM1hzdlZBNEtETERReGFIUdIBdkFVX3lxTE1Ca3ZtS3pXcE94ekREbkRpa2NZSFBXTFRvSlM4NHpUWEVMb2RLbkhEcWZNY3ZSdm03QURVSmZNM2VjeGVBRFdCdFl3VjRqc29icmFXVDdIUEFTVXEyVDk4ZjBNdmp0NzB1akpfYi00cUdSY1ZMcWc?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:FRA:9eb427ccfc469b",
+  "date": "2026-12-24",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "뷔브리에서 세 번째 주민참여예산 시작",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFR6eGNvOUZvZGY2WUpJSXhCZVNlRkxBT3B6V3hqXzR4R0ZiRGxVNnZtNkwyQl9VYjNHM2pOVTV5M3g0b1hRM3VDRG5ycGdoZXd2c0pnV3h3czdCMVdmb1dRQUZ0YmZWZHd6cGxlUWdqUzNRRGxDTmx0Y2dwR2JMMzIyd1V4Q2l6S0lVdFhuV2E5ZTJ0YU01QjlPeEVnVG9fX3RyMkg2YTZHMnktcWRiM1BpZUFIemRNaDJkT2ZJdktseDA?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "news:POL:a4ae16263da729",
+  "date": "2026-12-24",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "니사(Nysa)의 시의원이 서명을 위조했다고 한다. 그는 시민예산을 가로채려 했다",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1R2c3dpVUpWWThnVEdjenQxSE9Dbm44YWNQNmduSVJPNkNwU3l0d2s1WkFmT2JEclJSV2VHNElULWJVdUJ2OXJnWmJjcW1vUWNrWlljaC02UkljS1dCQW9OLVFNR2p6NkNvNk10bTFxejBkRWVFaUFiY3NFekJQV3VLRnI4dUJMZnl2dlY4WHg2TTdTMUM5Y0ZvWDA2YTlwbUJxVkdhbw?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "news:ESP:6b0d7f0ee4d661",
+  "date": "2026-12-24",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "페랄타 주민참여예산에서 학교 현관 개선 사업, 투표에서 승리",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzhoNlZfTlU2cTByNWo5eWdfT2JqdDdaNVFINkZSVXhYeFF0Sml4aGhPUEVtMGIxd3VYbnJEVzlLTmVQNUdOcTdpNml4eFdtY0ZXdVBfUWJWQ3ZXWC1FOG1ENVJtaW1pazB1Sy1xYXRQZkl5VWRtMFoxTXgtc3hNWXMyY25rZkx0bUdnZFpHWDJSTjNON1gtaTZSZExpaEl0UVViWtIBqgFBVV95cUxNc3NyNHBPR21WRjFyQjdfeGdOMjJFZkVOSm5rUndEVWFtZVNJN18yNl92c3kwQkZucGw0NUZZdDBsLU54ZTFpODhrZGRtQXFFZXB2NGRkN0U5aWczY3BZY0QzOE5tcEJGZHdHUnl1UWFUd0trb09tQUhHeFhZTkIxT2gzU0FoREs4dzNBWkgyb1FKYU5seHVHTVMwWVB5cUdWaTRYemttYUtudw?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "news:UKR:503ddc27308267",
+  "date": "2026-12-24",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "리비우에서 시민예산 복원. 그 내용이 무엇인지 알아보겠다",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXB5ak1tLVl3RW5sNjNodFlBSl84M3JENm1Xc2VhOTlyVDE3TWR3bUo3TUhBcnRtcElwLVNzblVWbDhBa3hKMlM3UjQta0hBNEF6Mjhvek9uSHM4RFdrX3pRU3VLUGtyTEd4Z1pTbHRXcWhuTU1CTmxYX3AzbHZUNDRkbkxSZ3NDZWNpZV9CUHpPN29BUWc?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "news:MEX:dbc0897cfc00cd",
+  "date": "2026-12-24",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "아마쿠에카(Amacueca) 주민 7명, 주민참여예산 사업을 감시할 예정",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1ZRSW5jelZ6aklzTGtHSEV0ampJQjUxQktTR0RlYjBQMk5Halc3Vnp1b2FnbW12WU5Sc25aQ2dzQ3EySnNTTXhlbEdJVUY0dGEyOGZTWktBT3VZXzdpY1k3VkM5eUpJY2hVejBXTnJ1QTItcTFDdHN2WTlIalplZjJNU05wb25VQ1NWX253UUtHb1Utam1uZDhXd1U1WTJqQ2JsVTdmSVB4SUFIUmhXa3kzTQ?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "paper:doi:10.21203/rs.3.rs-12181639/v1",
+  "date": "2026-12-24",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Research Square",
+  "text": "반복 수상자가 참여하지 않을 때 누가 자금을 지원받나요? 무즈라봇의 주민참여예산에서 선정된 동네",
+  "url": "https://doi.org/10.21203/rs.3.rs-12181639/v1",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "paper:oa:W7254061407",
+  "date": "2026-12-24",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Arabian journal of science.",
+  "text": "기술 발전 과정에서 인간의 사회적 참여의 변화",
+  "url": "http://www.arabianjournalofscience.com/index.php/AJSI/article/view/2010",
+  "observed_at": "2026-12-22"
+ },
+ {
+  "key": "paper:doi:10.20901/pm.63.4.03",
+  "date": "2026-12-24",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Politička misao : časopis za politologiju",
+  "text": "참여예산에서 행정 역량과 도시 구역의 역할: 자그레브의 사례",
+  "url": "https://doi.org/10.20901/pm.63.4.03",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "paper:doi:10.7777/jiemar.v7i3.779",
+  "date": "2026-12-24",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Journal  of Industrial  Engineering & Management Research",
+  "text": "재해 취약 지역 공공 서비스의 회복력 구축: 기후 및 재해 회복력 거버넌스, 국경을 초월한 위기 관리 역량, 전자 참여예산 편성 및 공공 서비스 공동 생산의 역할",
+  "url": "https://doi.org/10.7777/jiemar.v7i3.779",
+  "observed_at": "2026-12-21"
+ },
+ {
+  "key": "paper:doi:10.7777/jiemar.v7i1.777",
+  "date": "2026-12-24",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Journal  of Industrial  Engineering & Management Research",
+  "text": "예산 편성 개혁을 통한 공공 서비스 만족도 제고: 인도네시아 지방 정부에서 예산 여유를 저해 요인으로 한 디지털 기반 공개 예산 편성, 참여예산, 성과 기반 예산 편성의 영향",
+  "url": "https://doi.org/10.7777/jiemar.v7i1.777",
+  "observed_at": "2026-12-21"
+ },
+ {
   "key": "news:EST:777e8306a6ff1a",
   "date": "2026-12-23",
   "iso3": "EST",

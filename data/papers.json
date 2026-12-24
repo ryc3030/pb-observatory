@@ -1,7 +1,138 @@
 {
- "updated_at": "2026-12-23T01:26:02.128152+00:00",
- "count": 274,
+ "updated_at": "2026-12-24T01:29:42.369610+00:00",
+ "count": 281,
  "items": [
+  {
+   "id": "doi:10.21203/rs.3.rs-12181639/v1",
+   "title": "Who Gets Funded When Repeat Winners Sit Out? Winning neighborhoods in Muzrabot's participatory budget",
+   "authors": [
+    "Diyorbek Qahhorov"
+   ],
+   "venue": "Research Square",
+   "published_at": "2026-12-22",
+   "doi": "10.21203/rs.3.rs-12181639/v1",
+   "url": "https://doi.org/10.21203/rs.3.rs-12181639/v1",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Uzbekistan’s participatory budget temporarily restricts new submissions from neighborhoods that won in two consecutive seasons. This note uses 52 winning-project records from six seasons in Muzrabot district to describe allocations around the first two restricted seasons. Among winning neighborhoods with zero or one win in the preceding two seasons, the share with no recent win was 40.0% before the pause, 75.0% in it",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Electoral Systems and Political Participation",
+    "Politics and Society in Latin America"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "반복 수상자가 참여하지 않을 때 누가 자금을 지원받나요? 무즈라봇의 주민참여예산에서 선정된 동네",
+   "_tr_tried": true,
+   "title_ko_mt": "반복 수상자가 참여하지 않을 때 누가 자금을 지원받나요? 무즈라봇의 주민참여예산에서 선정된 동네"
+  },
+  {
+   "id": "oa:W7254061407",
+   "title": "THE TRANSFORMATION OF HUMAN SOCIAL ENGAGEMENT IN THE COURSE OF TECHNOLOGICAL DEVELOPMENT",
+   "authors": [
+    "Aliyev Nozimjon Nurullajon ugli"
+   ],
+   "venue": "Arabian journal of science.",
+   "published_at": "2026-12-22",
+   "doi": null,
+   "url": "http://www.arabianjournalofscience.com/index.php/AJSI/article/view/2010",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This article examines how digital tools reshape citizens’ ability to identify shared problems, propose initiatives and influence collective decisions. It compares theories of citizen participation, digitally networked action and institutional responsiveness. Data from the first round of Uzbekistan’s participatory budgeting programme in 2025 illustrate the distinctions between screening proposals, voting and allocatin",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "E-Government and Public Services",
+    "Social Media and Politics",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "기술 발전 과정에서 인간의 사회적 참여의 변화",
+   "_tr_tried": true,
+   "title_ko_mt": "기술 발전 과정에서 인간의 사회적 참여의 변화"
+  },
+  {
+   "id": "doi:10.20901/pm.63.4.03",
+   "title": "Administrative capacities and the role of city districts in participatory budgeting: evidence from Zagreb",
+   "authors": [
+    "Vedran Đulabić",
+    "Jasmina Džinić"
+   ],
+   "venue": "Politička misao : časopis za politologiju",
+   "published_at": "2026-12-21",
+   "doi": "10.20901/pm.63.4.03",
+   "url": "https://doi.org/10.20901/pm.63.4.03",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "The paper examines the administrative capacities of sub-municipal self-governments in conducting participatory budgeting (PB). Following an analysis of the possible contributions of PB to various roles of sub-municipal self-government, the study identifies key dimensions and components for measuring administrative capacity in the implementation of PB. Building on this theoretical framework, empirical research was con",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Planning",
+    "Local Government Finance and Decentralization",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "참여예산에서 행정 역량과 도시 구역의 역할: 자그레브의 사례",
+   "_tr_tried": true,
+   "title_ko_mt": "참여형 예산 편성에서 행정 역량과 도시 구역의 역할: 자그레브의 사례"
+  },
+  {
+   "id": "doi:10.7777/jiemar.v7i3.779",
+   "title": "Membangun Ketangguhan Pelayanan Publik Daerah Rawan Bencana: Peran Climate and Disaster Resilience Governance, Transboundary Crisis Management Capacity, dan E-Participatory Budgeting dan Public Service Co-production",
+   "authors": [
+    "Agus Purwanto"
+   ],
+   "venue": "Journal  of Industrial  Engineering & Management Research",
+   "published_at": "2026-12-21",
+   "doi": "10.7777/jiemar.v7i3.779",
+   "url": "https://doi.org/10.7777/jiemar.v7i3.779",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Kompleksitas ancaman perubahan iklim dan krisis lintas batas menuntut transformasi paradigma administrasi publik agar layanan dasar masyarakat tetap berjalan optimal dan adaptif. Penelitian ini bertujuan untuk menganalisis pengaruh Climate and Disaster Resilience Governance (CDRG), Transboundary Crisis Management Capacity (TCMC), E-Participatory Budgeting (EPB), dan Public Service Co-production (PSC) terhadap Kinerja",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Disaster Management and Resilience",
+    "Public Administration in Developing Nations",
+    "Public Policy and Administration Research"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "재해 취약 지역 공공 서비스의 회복력 구축: 기후 및 재해 회복력 거버넌스, 국경을 초월한 위기 관리 역량, 전자 참여예산 편성 및 공공 서비스 공동 생산의 역할",
+   "_tr_tried": true,
+   "title_ko_mt": "재해 취약 지역 공공 서비스의 회복력 구축: 기후 및 재해 회복력 거버넌스, 국경을 초월한 위기 관리 역량, 전자 참여 예산 편성 및 공공 서비스 공동 생산의 역할"
+  },
+  {
+   "id": "doi:10.7777/jiemar.v7i1.777",
+   "title": "Mendorong Kepuasan Layanan Publik melalui Reformasi Penganggaran: Dampak Open Budgeting Berbasis Digital, Participatory Budgeting, dan Performance-Based Budgeting dengan Budgetary Slack sebagai Faktor Penghambat pada Pemerintah Daerah di Indonesia",
+   "authors": [
+    "Agus Purwanto"
+   ],
+   "venue": "Journal  of Industrial  Engineering & Management Research",
+   "published_at": "2026-12-21",
+   "doi": "10.7777/jiemar.v7i1.777",
+   "url": "https://doi.org/10.7777/jiemar.v7i1.777",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Penelitian ini bertujuan untuk menganalisis pengaruh Open Budgeting & Transparansi Fiskal Digital, Participatory Budgeting, Budgetary Slack, dan Performance-Based Budgeting terhadap Indeks Kepuasan Masyarakat (IKM) pada pemerintah daerah di Indonesia, serta mengeksplorasi dinamika kelembagaan yang melatarbelakanginya. Metode yang digunakan adalah sequential explanatory mixed methods, yang diawali dengan survei kuanti",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Regional Public Finance and Local Taxation",
+    "E-Government and Public Services",
+    "Public Administration in Developing Nations"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "예산 편성 개혁을 통한 공공 서비스 만족도 제고: 인도네시아 지방 정부에서 예산 여유를 저해 요인으로 한 디지털 기반 공개 예산 편성, 참여예산, 성과 기반 예산 편성의 영향",
+   "_tr_tried": true,
+   "title_ko_mt": "예산 편성 개혁을 통한 공공 서비스 만족도 제고: 인도네시아 지방 정부에서 예산 여유를 저해 요인으로 한 디지털 기반 공개 예산 편성, 참여형 예산 편성, 성과 기반 예산 편성의 영향"
+  },
   {
    "id": "doi:10.17605/osf.io/tyvmx",
    "title": "Who Gets Credit? Participatory Budgeting, Attribution, and State Legitimacy in Uzbekistan",
@@ -3608,7 +3739,7 @@
    "title": "Seleção de prioridades públicas em canais de participação presencial e virtual: estudo de caso do programa “Fala Curitiba”",
    "authors": [
     "Gislene Teixeira Feitoza",
-    "José Ricardo de Vargas Faria"
+    "José Ricardo Vargas de Faria"
    ],
    "venue": "Revista Tecnologia e Sociedade",
    "published_at": "2026-04-03",
@@ -4978,6 +5109,58 @@
    "title_ko": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다.",
    "_tr_tried": true,
    "title_ko_mt": "우선순위 지역은 ORÇAMENTO PARTICIPATIVO DIGITAL DO PIAUÍ: ANÁLISE COMPARATIVA DE DUAS EDIÇÕES E CINCO MUNICÍPIOS입니다."
+  },
+  {
+   "id": "oa:W7214692524",
+   "title": "Budżet obywatelski jako forma aktywności lokalnej na przykładzie dzielnicy Bielany w Warszawie",
+   "authors": [
+    "Zofia Paczek"
+   ],
+   "venue": "ReIn UW (University of Warsaw)",
+   "published_at": "2026-01-01",
+   "doi": null,
+   "url": "https://repozytorium.uw.edu.pl//handle/item/182716",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "OpenAlex",
+   "type": "review",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Local Governance and Planning",
+    "Social Sciences and Governance"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "바르샤바 비엘라니(Bielany) 구를 예로 든 지역 활동의 한 형태로서의 주민참여예산",
+   "_tr_tried": true,
+   "title_ko_mt": "바르샤바 비엘라니(Bielany) 구를 예로 든 지역 활동의 한 형태로서의 주민참여예산"
+  },
+  {
+   "id": "oa:W7214698156",
+   "title": "Budżet obywatelski jako forma partycypacji publicznej na przykładzie miasta Płock",
+   "authors": [
+    "Emilia Gorczyca"
+   ],
+   "venue": "ReIn UW (University of Warsaw)",
+   "published_at": "2026-01-01",
+   "doi": null,
+   "url": "https://repozytorium.uw.edu.pl/handle/item/179760",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "OpenAlex",
+   "type": "review",
+   "concepts": [
+    "Local Government Finance and Decentralization",
+    "Local Governance and Planning",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-24",
+   "title_ko": "플로츠크시를 예로 든 시민 참여의 한 형태로서의 시민예산",
+   "_tr_tried": true,
+   "title_ko_mt": "플로츠크시를 예로 든 시민 참여의 한 형태로서의 시민 예산"
   },
   {
    "id": "doi:10.2139/ssrn.7592712",
