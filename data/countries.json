@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T01:29:42.369610+00:00",
+ "updated_at": "2026-12-25T01:22:04.865751+00:00",
  "count": 92,
  "items": [
   {
@@ -614,12 +614,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 254,
+    "stories": 251,
     "multi_outlet": 5,
-    "stories_12m": 346,
+    "stories_12m": 347,
     "multi_outlet_12m": 5,
     "months_12m": 13,
-    "last": "2026-12-23",
+    "last": "2026-12-24",
     "window_days": 183,
     "evidence": [
      {
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 112,
-   "news_365d": 425,
+   "news_30d": 110,
+   "news_365d": 426,
    "latest_news": {
-    "title": "뷔브리에서 세 번째 주민참여예산 시작",
-    "title_original": "À Bubry, le troisième budget participatif de la commune est lancé",
-    "date": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFR6eGNvOUZvZGY2WUpJSXhCZVNlRkxBT3B6V3hqXzR4R0ZiRGxVNnZtNkwyQl9VYjNHM2pOVTV5M3g0b1hRM3VDRG5ycGdoZXd2c0pnV3h3czdCMVdmb1dRQUZ0YmZWZHd6cGxlUWdqUzNRRGxDTmx0Y2dwR2JMMzIyd1V4Q2l6S0lVdFhuV2E5ZTJ0YU01QjlPeEVnVG9fX3RyMkg2YTZHMnktcWRiM1BpZUFIemRNaDJkT2ZJdktseDA?oc=5",
-    "source": "Le Télégramme"
+    "title": "Jurançon : 10 000 euros pour faire germer les idées des habitants. La Ville lance son premier budget participatif",
+    "title_original": "Jurançon : 10 000 euros pour faire germer les idées des habitants. La Ville lance son premier budget participatif",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHc2cFdtZ2NpM0s1ajNBWmZCM25BTHRJZ1FuY2taaHYwRFM3MmxaZ3hRVEFTZUJfRExXbk02VVVFZnd6LW1sU1Foc3NxaHMzaHJuQTZwcTluRnZYOExEOVMxSXpLbFNLeF9EZUl5cktpek5qd0NwN19oUDJMc2l5Q0tkcm9IaF9JYUMxd2FzMmc1WGFCR0pjOWh1SW94Znh4ay10clJtdGlMYjd3QmRCYWE1MjN6WVNrR1hteW9GQzFjRXRWTVAwZWpHQVpPYklWUG1uRFFjbVNiTWpXUGtITDNWNWNLd2ltWVBmZjBqTGd0NHo3T19yYjY2VHQxOGZnVzRLb2xvR0k?oc=5",
+    "source": "Sud Ouest"
    },
-   "activity_date": "2026-12-23",
+   "activity_date": "2026-12-24",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -690,12 +690,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 90,
+    "stories": 92,
     "multi_outlet": 1,
-    "stories_12m": 116,
+    "stories_12m": 118,
     "multi_outlet_12m": 1,
     "months_12m": 12,
-    "last": "2026-12-22",
+    "last": "2026-12-24",
     "window_days": 183,
     "evidence": [
      {
@@ -706,31 +706,31 @@
       "outlets": 2
      },
      {
-      "title": "연말까지 슈반의 참여예산에 투표해주세요",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb01VM2pqNjl2ZnFmNEtTNE1sZV92MldBQlIwU1RXSE81UnR0WDFZTlBENFloRWxpd2VKRTgweVc2Mk9keFp3c1YzUUZxMjhHRGozWC1JUnFEWGl5REFxNkdlTzBXN3lfY1ZqNmN3WG5UTGhwa0ZfX1Rjcms3VXl3b01MVFdHMFFPYmdjSzdhVkR5UTZFVjNOVUVOQnJLam1kV2k2ZFFEcUU4cjVySjhscGlyNW5yS2dyWGdpUGhwc2liLWQwb3Znal9kMG5ONGZKWF82RmNkek13UQ?oc=5",
+      "title": "Demmin: Erster Bürgerhaushalt könnte 2028 vorliegen",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTFMYk50cjlmSnJhN1dsZEUyN2xSSGVWZFJ6QUt2YUNJdUQwWllvZEd3enZKQzZEUlFZNkhMRGlQaWtiQWFMM21OSmQtUnd1Tko4LUlQcWk3eFdmX0hpNGxWSmkzcGdCTGJ3VHIwZFZUN21Nd0FXS2ZSajQwaVY5U3lhRElRRnlZLW5kbzdCS3ZhLWNuaXBjWTFLZVFqTVloWmgyaVpETVNlcnFVVWhUTHhXaVh3bUtuTnZicWk3bE1YNGlsclgtOUVMa0N1Q3RiUFdXWDNUWUtvZURtWWMyNlRSaTRyQQ?oc=5",
       "source": "NDR.de",
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "outlets": 1
      },
      {
-      "title": "Storkow의 시민예산: 4개 도시, 프로젝트에 대해 각각 5,000유로를 기념 중",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM05QUm1GNHZGb1B2YTdvQktGS1lpeEJuQVRoaHpJdG1XLUZGcGRrUVh1eFkzX2t5TlhpWnE5blBXN3lFZG1fWE5ZQnlyN2oxOXg4SmNhQ3FpdnFRejJKZ240emI5bV9Ed1U4ZkZzalNzWG5kYTNLalFTTFpoQU9ubHptWTdFQnAwbEZKaWtWemM0RU1hOXByal9XRkxCVmhlNmRwQUpnZzZwbUpVQTZjbndiN25XZUUza2dvRjNpMGtFdkNvZmNr?oc=5",
-      "source": "MOZ.de",
-      "date": "2026-12-21",
+      "title": "Bürgerhaushalt Hoyerswerda 2027: Welche Ideen bekommen Geld aus dem Stadtsäckel?",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLU1Ib1BGT0FpSUVTUnh5aDdUVDdJcGlKdC1YUHRDNGxEd0JrVDhTNEMzN3czUnY4MkFxNkpNdlpuNkI2MU15RXdYOUktVEdURl95Y3JXUTItZDlMUXJuRl9kZTQ0eXFjR21lMVpBZWNOS1VUV0owTnZEQXJZdDJTRXBLWGpDSnFCazlpVDI0QXoxdWxfbmV5c0h4UmhiN1hoM25QelBtWm9nT3h5RVN3cXdWdl9BOTVYQW9pTTBHeC0tbExLRVBKME8ycmVQQlI5ajVOZC1R?oc=5",
+      "source": "Lausitzer Rundschau",
+      "date": "2026-12-24",
       "outlets": 1
      }
     ]
    },
    "news_30d": 24,
-   "news_365d": 120,
+   "news_365d": 122,
    "latest_news": {
-    "title": "연말까지 슈반의 참여예산에 투표해주세요",
-    "title_original": "Abstimmung für Schwaaner Bürgerhaushalt noch bis Jahresende",
-    "date": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb01VM2pqNjl2ZnFmNEtTNE1sZV92MldBQlIwU1RXSE81UnR0WDFZTlBENFloRWxpd2VKRTgweVc2Mk9keFp3c1YzUUZxMjhHRGozWC1JUnFEWGl5REFxNkdlTzBXN3lfY1ZqNmN3WG5UTGhwa0ZfX1Rjcms3VXl3b01MVFdHMFFPYmdjSzdhVkR5UTZFVjNOVUVOQnJLam1kV2k2ZFFEcUU4cjVySjhscGlyNW5yS2dyWGdpUGhwc2liLWQwb3Znal9kMG5ONGZKWF82RmNkek13UQ?oc=5",
+    "title": "Demmin: Erster Bürgerhaushalt könnte 2028 vorliegen",
+    "title_original": "Demmin: Erster Bürgerhaushalt könnte 2028 vorliegen",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTFMYk50cjlmSnJhN1dsZEUyN2xSSGVWZFJ6QUt2YUNJdUQwWllvZEd3enZKQzZEUlFZNkhMRGlQaWtiQWFMM21OSmQtUnd1Tko4LUlQcWk3eFdmX0hpNGxWSmkzcGdCTGJ3VHIwZFZUN21Nd0FXS2ZSajQwaVY5U3lhRElRRnlZLW5kbzdCS3ZhLWNuaXBjWTFLZVFqTVloWmgyaVpETVNlcnFVVWhUTHhXaVh3bUtuTnZicWk3bE1YNGlsclgtOUVMa0N1Q3RiUFdXWDNUWUtvZURtWWMyNlRSaTRyQQ?oc=5",
     "source": "NDR.de"
    },
-   "activity_date": "2026-12-22",
+   "activity_date": "2026-12-24",
    "registry": {
     "participedia": 5,
     "participedia_verified": 0,
@@ -942,9 +942,9 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 59,
+    "stories": 60,
     "multi_outlet": 4,
-    "stories_12m": 76,
+    "stories_12m": 77,
     "multi_outlet_12m": 4,
     "months_12m": 12,
     "last": "2026-12-21",
@@ -973,8 +973,8 @@
      }
     ]
    },
-   "news_30d": 19,
-   "news_365d": 87,
+   "news_30d": 18,
+   "news_365d": 88,
    "latest_news": {
     "title": "Licodia Eubea: 참여예산 2026, 6개 프로젝트에 대한 투표 시작",
     "title_original": "Licodia Eubea: Bilancio partecipativo 2026, al via il voto per sei progetti",
@@ -1046,7 +1046,7 @@
      }
     ]
    },
-   "news_30d": 19,
+   "news_30d": 15,
    "news_365d": 56,
    "latest_news": {
     "title": "2026년 로파지 지구에서 시행되는 참여예산사업",
@@ -1118,7 +1118,7 @@
      }
     ]
    },
-   "news_30d": 13,
+   "news_30d": 10,
    "news_365d": 27,
    "latest_news": {
     "title": "2026년, Kalvarija 지방자치단체에서 시행. 참여예산 인구에 대한 아이디어",
@@ -1455,12 +1455,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 294,
+    "stories": 297,
     "multi_outlet": 19,
-    "stories_12m": 379,
+    "stories_12m": 382,
     "multi_outlet_12m": 19,
     "months_12m": 12,
-    "last": "2026-12-23",
+    "last": "2026-12-24",
     "window_days": 183,
     "evidence": [
      {
@@ -1486,16 +1486,16 @@
      }
     ]
    },
-   "news_30d": 121,
-   "news_365d": 471,
+   "news_30d": 119,
+   "news_365d": 474,
    "latest_news": {
-    "title": "니사(Nysa)의 시의원이 서명을 위조했다고 한다. 그는 시민예산을 가로채려 했다",
-    "title_original": "To radny z Nysy miał fałszować podpisy. Chciał zgarnąć budżet obywatelski",
-    "date": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1R2c3dpVUpWWThnVEdjenQxSE9Dbm44YWNQNmduSVJPNkNwU3l0d2s1WkFmT2JEclJSV2VHNElULWJVdUJ2OXJnWmJjcW1vUWNrWlljaC02UkljS1dCQW9OLVFNR2p6NkNvNk10bTFxejBkRWVFaUFiY3NFekJQV3VLRnI4dUJMZnl2dlY4WHg2TTdTMUM5Y0ZvWDA2YTlwbUJxVkdhbw?oc=5",
-    "source": "NTO"
+    "title": "Budżet obywatelski 2027: dwa projekty do realizacji",
+    "title_original": "Budżet obywatelski 2027: dwa projekty do realizacji",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWQyTkZyY3k3NFVCSnNLVGNBc21TSW5PbUtEdzB5TWFvVllNV1FCd0Y2akp2RTI1dHFaaVp4M080eTJLMXZOVjFVRG1URHhvX2l3SVVrODJqXzRDV2duRm94NmRvcFdmcTRDaTN0a2dIY2ZhbUxETjI3QU5Bd21EWEN1MGVJckJr?oc=5",
+    "source": "Infozlocieniec.pl"
    },
-   "activity_date": "2026-12-23",
+   "activity_date": "2026-12-24",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1532,9 +1532,9 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 132,
+    "stories": 133,
     "multi_outlet": 20,
-    "stories_12m": 150,
+    "stories_12m": 151,
     "multi_outlet_12m": 20,
     "months_12m": 12,
     "last": "2026-12-22",
@@ -1564,7 +1564,7 @@
     ]
    },
    "news_30d": 55,
-   "news_365d": 194,
+   "news_365d": 195,
    "latest_news": {
     "title": "교육 및 건강 분야의 두 가지 프로젝트, 참여예산을 획득",
     "title_original": "Dois projetos nas áreas da educação e saúde vencem Orçamento Participativo",
@@ -1898,7 +1898,7 @@
      }
     ]
    },
-   "news_30d": 102,
+   "news_30d": 97,
    "news_365d": 380,
    "latest_news": {
     "title": "페랄타 주민참여예산에서 학교 현관 개선 사업, 투표에서 승리",
@@ -2121,7 +2121,7 @@
      }
     ]
    },
-   "news_30d": 22,
+   "news_30d": 19,
    "news_365d": 116,
    "latest_news": {
     "title": "리비우에서 시민예산 복원. 그 내용이 무엇인지 알아보겠다",
@@ -2387,12 +2387,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 70,
-    "multi_outlet": 12,
-    "stories_12m": 96,
-    "multi_outlet_12m": 12,
+    "stories": 71,
+    "multi_outlet": 13,
+    "stories_12m": 97,
+    "multi_outlet_12m": 13,
     "months_12m": 12,
-    "last": "2026-12-19",
+    "last": "2026-12-24",
     "window_days": 183,
     "evidence": [
      {
@@ -2418,16 +2418,16 @@
      }
     ]
    },
-   "news_30d": 50,
-   "news_365d": 130,
+   "news_30d": 51,
+   "news_365d": 132,
    "latest_news": {
-    "title": "포르투알레그리, 2027년 참여예산 자문위원 임명",
-    "title_original": "Porto Alegre empossa conselheiros do Orçamento Participativo para 2027",
-    "date": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamJJcHRTOTJ2bnVaSTJLU295QlJIcm9VUEc5bzlPWVVkZi1tLU9zQnpZemNJVTdBVGFZSGNDWTRfbzBLdE5zMFFsMzhxT2JDdjVaUkstUi04Q2tIcFNJNWFBSkNkQzROQU1IdG95R1otMThyRG9nbGotOFlCSW1US0c2akMtb1FlSXVUX2d3M05Lbzl0QXJEQXFrTmJJaTI3TENFQ0FIa1owYUFBN1F6Zw?oc=5",
-    "source": "Prefeitura de Porto Alegre"
+    "title": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+    "title_original": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVlCbXB6ckNzNDNpTnZFM2R6NHRDZVdnWXRua1d6VTAxZGgxTXN4eTNsVVg3elRWY3dDcGQ4ZU5zaGRhWHJrLTdqYXFXSklGNDJKdnFKWGo1UDRIM2RQVlJiaEJxbEhtQjhHalRPcmdSMmk2RnZ4QVdBWVFyTnN3ZDBNbXh6TGRENFJwa2tDUkxna1ZzT2tYenhxc2FyM0plelp6MTRVeDd1N0VsNUEtMGZ3?oc=5",
+    "source": "Agência Sertão"
    },
-   "activity_date": "2026-12-19",
+   "activity_date": "2026-12-24",
    "registry": {
     "participedia": 18,
     "participedia_verified": 0,
@@ -2494,7 +2494,7 @@
      }
     ]
    },
-   "news_30d": 4,
+   "news_30d": 3,
    "news_365d": 21,
    "latest_news": {
     "title": "시청, 주민참여예산을 통해 리베르타드(Libertad)와 빅토리아(Victoria) 클럽에 스포츠 용품을 전달",
@@ -2640,7 +2640,7 @@
      }
     ]
    },
-   "news_30d": 23,
+   "news_30d": 21,
    "news_365d": 72,
    "latest_news": {
     "title": "보고타, 참여예산 집행 가속화",
@@ -2814,7 +2814,7 @@
      }
     ]
    },
-   "news_30d": 15,
+   "news_30d": 13,
    "news_365d": 21,
    "latest_news": {
     "title": "스포츠 관련 제안, 쿠엥카 주민참여예산에서 제외",
@@ -2986,12 +2986,12 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 314,
-    "multi_outlet": 38,
-    "stories_12m": 378,
-    "multi_outlet_12m": 38,
+    "stories": 315,
+    "multi_outlet": 39,
+    "stories_12m": 379,
+    "multi_outlet_12m": 39,
     "months_12m": 13,
-    "last": "2026-12-23",
+    "last": "2026-12-24",
     "window_days": 183,
     "evidence": [
      {
@@ -3017,16 +3017,16 @@
      }
     ]
    },
-   "news_30d": 211,
-   "news_365d": 438,
+   "news_30d": 207,
+   "news_365d": 441,
    "latest_news": {
-    "title": "아마쿠에카(Amacueca) 주민 7명, 주민참여예산 사업을 감시할 예정",
-    "title_original": "Vigilarán 7 habitantes de Amacueca obra del presupuesto participativo",
-    "date": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1ZRSW5jelZ6aklzTGtHSEV0ampJQjUxQktTR0RlYjBQMk5Halc3Vnp1b2FnbW12WU5Sc25aQ2dzQ3EySnNTTXhlbEdJVUY0dGEyOGZTWktBT3VZXzdpY1k3VkM5eUpJY2hVejBXTnJ1QTItcTFDdHN2WTlIalplZjJNU05wb25VQ1NWX253UUtHb1Utam1uZDhXd1U1WTJqQ2JsVTdmSVB4SUFIUmhXa3kzTQ?oc=5",
-    "source": "Quadratin Jalisco"
+    "title": "IECM da seguimiento al avance de proyectos de Presupuesto Participativo 2026 en Pueblos y Barrios Originarios",
+    "title_original": "IECM da seguimiento al avance de proyectos de Presupuesto Participativo 2026 en Pueblos y Barrios Originarios",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDEyVDFpYms0MGsxVnMxRHRLUXg1RFNDUGlsZGZXaG4zXzhGalZOR2RQSXMyWFh4akR6VDhQcnhpTVlGeWtMbEJBaGRxSElTUU5DYU9CbTFIWUxTLU9BaldhVm1uRFVBcFl5NWs1ZHpUZDVNZ0g2YXk1RzlNOUdVZmdLQWk0aUxNQ2lNUVkyaklGVzhYYmo3QjAtUF9kMFByOGwtdGRDWHc3NHZiY1hoM09tTzlpOUxjV2g1OGpaUURlSm9hRURHWHNmWXJjVVNHQ3B4Y3BTUVk?oc=5",
+    "source": "Dossier de Prensa MX"
    },
-   "activity_date": "2026-12-23",
+   "activity_date": "2026-12-24",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -3260,7 +3260,7 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 22,
+    "stories": 20,
     "multi_outlet": 0,
     "stories_12m": 24,
     "multi_outlet_12m": 0,
@@ -4042,10 +4042,10 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 265,
-    "multi_outlet": 74,
-    "stories_12m": 335,
-    "multi_outlet_12m": 82,
+    "stories": 269,
+    "multi_outlet": 77,
+    "stories_12m": 340,
+    "multi_outlet_12m": 85,
     "months_12m": 13,
     "last": "2026-12-24",
     "window_days": 183,
@@ -4058,29 +4058,29 @@
       "outlets": 21
      },
      {
+      "title": "의령군, 주민참여예산 평가 군부 1위… 특교세 4억",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53UUVjUFdwMXllU0IxNzZsd21qamFlTEgtUU1oMThRQ2hicnctTnZYS0Znc3V1Zm5XaHlaQ25lcDZXWTU5MEVOUFJ5YTNKdE5EbzhFZWpxQkhBUkJIbUVTTg?oc=5",
+      "source": "메트로신문",
+      "date": "2026-12-24",
+      "outlets": 19
+     },
+     {
       "title": "미추홀구, 주민참여예산 4억 3,000만 원 투입해 공원 8곳 정비",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OVzVsTlNPZGpGQ3Vlc0NheVY1ajhsbE4zenZBSFNtX0dNMlo2bnExUnRWNkVzS1V4MFR5NmJCMHFZSmlsejRYQ0FfSmpRWG05SWZDVVRFX2JXeGFzbFQ1YnFYS0w4NEJBMDhKa3kwc0XSAXRBVV95cUxNT0dGZkozdUVLZUtMellJR2VPLXpQWVdNcGxQUXBGZ2FCeGZLbHFwNlJVUm8tdk9GNDZUN0pVcjZwRlJjYnBxNTBmNi0zOUFQN0F3d0ltb2RtZnA2WW9zUWRDWTdncWkwLV9lZEZHUGpibzRwRA?oc=5",
       "source": "오아시스뉴스",
       "date": "2026-12-08",
       "outlets": 19
-     },
-     {
-      "title": "완도군, '주민참여예산위원회' 출범...재정 운영 투명성 높인다",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WXhQbmUyc0ZrNDJFUkw5X1JhRF9LVHVvb1doZFBiM1dhUHNkSS1fMzF2YTBkMUUwYVp1V1g0UG9WNHFVbUdMcGk2X1lBMWQ3QV9vMHF4ZXV3YjZRY05Sdg?oc=5",
-      "source": "메트로신문",
-      "date": "2026-11-19",
-      "outlets": 15
      }
     ]
    },
-   "news_30d": 280,
-   "news_365d": 656,
+   "news_30d": 299,
+   "news_365d": 680,
    "latest_news": {
-    "title": "홍성군, 주민참여예산 우수기관 선정…충남 군 단위 유일",
-    "title_original": "홍성군, 주민참여예산 우수기관 선정…충남 군 단위 유일",
+    "title": "안성시, 주민참여예산 우수 지방정부 선정",
+    "title_original": "안성시, 주민참여예산 우수 지방정부 선정",
     "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGakFXREd2YUQ3WFF3aHcxeF9tTko2NU11U01ldktnQVhKOXY5dGc3eGtTX1V0NzkxZUs3NGtfM3RrQTZTb3AzaVhTVUJ1c2IzVHpxME9rNXdTUHJ6WlBQVUdQM1hzdlZBNEtETERReGFIUdIBdkFVX3lxTE1Ca3ZtS3pXcE94ekREbkRpa2NZSFBXTFRvSlM4NHpUWEVMb2RLbkhEcWZNY3ZSdm03QURVSmZNM2VjeGVBRFdCdFl3VjRqc29icmFXVDdIUEFTVXEyVDk4ZjBNdmp0NzB1akpfYi00cUdSY1ZMcWc?oc=5",
-    "source": "LG헬로비전"
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jVklZWXhQbUY5TzNxcURRZ0w3azliYVQ0WUtvQnJ3NmtRVmsyQk5rMlNGMG93VTZaNW9lR0RRdkZNcHE4d0lKWVFUcGhlLV8temFWaDd0Y28wdGpVNm1iaw?oc=5",
+    "source": "메트로신문"
    },
    "activity_date": "2026-12-24",
    "registry": {

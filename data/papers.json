@@ -1,7 +1,80 @@
 {
- "updated_at": "2026-12-24T01:29:42.369610+00:00",
- "count": 281,
+ "updated_at": "2026-12-25T01:22:04.865751+00:00",
+ "count": 284,
  "items": [
+  {
+   "id": "doi:10.1080/10361146.2026.2782934",
+   "title": "The participatory spectacle: how digitalised participatory budgeting erodes deliberative integrity in China",
+   "authors": [
+    "Ming Zhuang",
+    "Baogang He"
+   ],
+   "venue": "Australian Journal of Political Science",
+   "published_at": "2026-12-24",
+   "doi": "10.1080/10361146.2026.2782934",
+   "url": "https://doi.org/10.1080/10361146.2026.2782934",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-25",
+   "title_ko": null,
+   "_tr_tried": false
+  },
+  {
+   "id": "doi:10.5281/zenodo.25581001",
+   "title": "Participatory budgeting: whose priorities remain uncertain after the vote?",
+   "authors": [
+    "Daniel Friedman"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "published_at": "2026-12-23",
+   "doi": "10.5281/zenodo.25581001",
+   "url": "https://doi.org/10.5281/zenodo.25581001",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Context. Participatory budgeting lets residents allocate a public budget by approving project bundles. When ballots are incomplete or only partially observed, a planner must decide which voter cells to query and whether the resulting allocation still represents small or rare preference groups. Real ballot records with a fixed allocation rule can be used to test elicitation policies under controlled missingness, while",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Electoral Systems and Political Participation",
+    "Internet Traffic Analysis and Secure E-voting"
+   ],
+   "first_seen": "2026-12-25",
+   "title_ko": null,
+   "_tr_tried": false
+  },
+  {
+   "id": "doi:10.1080/0163853x.2026.2773760",
+   "title": "Joint idea development as distributed activity: a multimedial perspective on participatory democracy",
+   "authors": [
+    "Elina Salomaa",
+    "Liisa Kääntä"
+   ],
+   "venue": "Discourse Processes",
+   "published_at": "2026-12-23",
+   "doi": "10.1080/0163853x.2026.2773760",
+   "url": "https://doi.org/10.1080/0163853x.2026.2773760",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This study examines idea development in the context of participatory budgeting through two aims. First, drawing on multimodal conversation analysis, it identifies two interactional practices through which experts respond to citizens’ ideas. By either postponing the handling of an idea to a later stage or redirecting the discussion to feasibility work, experts orient to the institutional requirement to acknowledge cit",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Language, Discourse, Communication Strategies",
+    "Political Theory and Democracy",
+    "Discourse Analysis in Language Studies"
+   ],
+   "first_seen": "2026-12-25",
+   "title_ko": null,
+   "_tr_tried": false
+  },
   {
    "id": "doi:10.21203/rs.3.rs-12181639/v1",
    "title": "Who Gets Funded When Repeat Winners Sit Out? Winning neighborhoods in Muzrabot's participatory budget",
@@ -91,7 +164,7 @@
    "published_at": "2026-12-21",
    "doi": "10.7777/jiemar.v7i3.779",
    "url": "https://doi.org/10.7777/jiemar.v7i3.779",
-   "open_access": false,
+   "open_access": true,
    "lang": "en",
    "cited_by": 0,
    "abstract_snippet": "Kompleksitas ancaman perubahan iklim dan krisis lintas batas menuntut transformasi paradigma administrasi publik agar layanan dasar masyarakat tetap berjalan optimal dan adaptif. Penelitian ini bertujuan untuk menganalisis pengaruh Climate and Disaster Resilience Governance (CDRG), Transboundary Crisis Management Capacity (TCMC), E-Participatory Budgeting (EPB), dan Public Service Co-production (PSC) terhadap Kinerja",
@@ -117,7 +190,7 @@
    "published_at": "2026-12-21",
    "doi": "10.7777/jiemar.v7i1.777",
    "url": "https://doi.org/10.7777/jiemar.v7i1.777",
-   "open_access": false,
+   "open_access": true,
    "lang": "en",
    "cited_by": 0,
    "abstract_snippet": "Penelitian ini bertujuan untuk menganalisis pengaruh Open Budgeting & Transparansi Fiskal Digital, Participatory Budgeting, Budgetary Slack, dan Performance-Based Budgeting terhadap Indeks Kepuasan Masyarakat (IKM) pada pemerintah daerah di Indonesia, serta mengeksplorasi dinamika kelembagaan yang melatarbelakanginya. Metode yang digunakan adalah sequential explanatory mixed methods, yang diawali dengan survei kuanti",
@@ -2432,7 +2505,7 @@
    "url": "https://doi.org/10.4324/9781003783213-7",
    "open_access": null,
    "lang": null,
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "",
    "source": "Crossref",
    "type": "book-chapter",

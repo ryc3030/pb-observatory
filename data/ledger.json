@@ -1,5 +1,95 @@
 [
  {
+  "key": "news:FRA:af4f36659d5758",
+  "date": "2026-12-25",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "Jurançon : 10 000 euros pour faire germer les idées des habitants. La Ville lance son premier budget participatif",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHc2cFdtZ2NpM0s1ajNBWmZCM25BTHRJZ1FuY2taaHYwRFM3MmxaZ3hRVEFTZUJfRExXbk02VVVFZnd6LW1sU1Foc3NxaHMzaHJuQTZwcTluRnZYOExEOVMxSXpLbFNLeF9EZUl5cktpek5qd0NwN19oUDJMc2l5Q0tkcm9IaF9JYUMxd2FzMmc1WGFCR0pjOWh1SW94Znh4ay10clJtdGlMYjd3QmRCYWE1MjN6WVNrR1hteW9GQzFjRXRWTVAwZWpHQVpPYklWUG1uRFFjbVNiTWpXUGtITDNWNWNLd2ltWVBmZjBqTGd0NHo3T19yYjY2VHQxOGZnVzRLb2xvR0k?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:DEU:bfbaf7eaa6fb1a",
+  "date": "2026-12-25",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "Demmin: Erster Bürgerhaushalt könnte 2028 vorliegen",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTFMYk50cjlmSnJhN1dsZEUyN2xSSGVWZFJ6QUt2YUNJdUQwWllvZEd3enZKQzZEUlFZNkhMRGlQaWtiQWFMM21OSmQtUnd1Tko4LUlQcWk3eFdmX0hpNGxWSmkzcGdCTGJ3VHIwZFZUN21Nd0FXS2ZSajQwaVY5U3lhRElRRnlZLW5kbzdCS3ZhLWNuaXBjWTFLZVFqTVloWmgyaVpETVNlcnFVVWhUTHhXaVh3bUtuTnZicWk3bE1YNGlsclgtOUVMa0N1Q3RiUFdXWDNUWUtvZURtWWMyNlRSaTRyQQ?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:POL:b42806202a3b9a",
+  "date": "2026-12-25",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "Budżet obywatelski 2027: dwa projekty do realizacji",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWQyTkZyY3k3NFVCSnNLVGNBc21TSW5PbUtEdzB5TWFvVllNV1FCd0Y2akp2RTI1dHFaaVp4M080eTJLMXZOVjFVRG1URHhvX2l3SVVrODJqXzRDV2duRm94NmRvcFdmcTRDaTN0a2dIY2ZhbUxETjI3QU5Bd21EWEN1MGVJckJr?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:BRA:9cba1a3a2f9aeb",
+  "date": "2026-12-25",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVlCbXB6ckNzNDNpTnZFM2R6NHRDZVdnWXRua1d6VTAxZGgxTXN4eTNsVVg3elRWY3dDcGQ4ZU5zaGRhWHJrLTdqYXFXSklGNDJKdnFKWGo1UDRIM2RQVlJiaEJxbEhtQjhHalRPcmdSMmk2RnZ4QVdBWVFyTnN3ZDBNbXh6TGRENFJwa2tDUkxna1ZzT2tYenhxc2FyM0plelp6MTRVeDd1N0VsNUEtMGZ3?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:MEX:f1a19bf27360fa",
+  "date": "2026-12-25",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "IECM da seguimiento al avance de proyectos de Presupuesto Participativo 2026 en Pueblos y Barrios Originarios",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDEyVDFpYms0MGsxVnMxRHRLUXg1RFNDUGlsZGZXaG4zXzhGalZOR2RQSXMyWFh4akR6VDhQcnhpTVlGeWtMbEJBaGRxSElTUU5DYU9CbTFIWUxTLU9BaldhVm1uRFVBcFl5NWs1ZHpUZDVNZ0g2YXk1RzlNOUdVZmdLQWk0aUxNQ2lNUVkyaklGVzhYYmo3QjAtUF9kMFByOGwtdGRDWHc3NHZiY1hoM09tTzlpOUxjV2g1OGpaUURlSm9hRURHWHNmWXJjVVNHQ3B4Y3BTUVk?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "news:KOR:c234559e4989a2",
+  "date": "2026-12-25",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "안성시, 주민참여예산 우수 지방정부 선정",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jVklZWXhQbUY5TzNxcURRZ0w3azliYVQ0WUtvQnJ3NmtRVmsyQk5rMlNGMG93VTZaNW9lR0RRdkZNcHE4d0lKWVFUcGhlLV8temFWaDd0Y28wdGpVNm1iaw?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "paper:doi:10.1080/10361146.2026.2782934",
+  "date": "2026-12-25",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Australian Journal of Political Science",
+  "text": "The participatory spectacle: how digitalised participatory budgeting erodes deliberative integrity in China",
+  "url": "https://doi.org/10.1080/10361146.2026.2782934",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "paper:doi:10.5281/zenodo.25581001",
+  "date": "2026-12-25",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Zenodo (CERN European Organization for Nuclear Research)",
+  "text": "Participatory budgeting: whose priorities remain uncertain after the vote?",
+  "url": "https://doi.org/10.5281/zenodo.25581001",
+  "observed_at": "2026-12-23"
+ },
+ {
+  "key": "paper:doi:10.1080/0163853x.2026.2773760",
+  "date": "2026-12-25",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Discourse Processes",
+  "text": "Joint idea development as distributed activity: a multimedial perspective on participatory democracy",
+  "url": "https://doi.org/10.1080/0163853x.2026.2773760",
+  "observed_at": "2026-12-23"
+ },
+ {
   "key": "news:KOR:29f9a1e48e5378",
   "date": "2026-12-24",
   "iso3": "KOR",
