@@ -5,9 +5,9 @@
   "queries_ok": 27,
   "queries": 27,
   "backfill_months": null,
-  "added": 61,
-  "total": 4076,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
+  "added": 46,
+  "total": 4101,
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
   "languages": [
    "cs",
    "de",
@@ -34,53 +34,53 @@
    "uk",
    "zh"
   ],
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "papers": {
   "name": "학술 DB (OpenAlex·Crossref)",
   "ok": true,
-  "fetched": 158,
+  "fetched": 289,
   "by_source": {
-   "OpenAlex": 60,
-   "Crossref": 98
+   "OpenAlex": 192,
+   "Crossref": 97
   },
-  "total": 284,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
-  "error": "OpenAlex[participatory budgeting]: HTTP Error 503: Service Unavailable; OpenAlex[presupuestos participativos]: HTTP Error 503: Service Unavailable; OpenAlex[orçamento participativo]: HTTP Error 503: Service Unavailable; OpenAlex[budget participatif]: HTTP Error 503: Service Unavailable; OpenAlex[budżet obywatelski]: HTTP Error 503: Service Unavailable; OpenAlex[initiative budgeting]: HTTP Error 50",
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "total": 286,
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
+  "error": null,
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "build": {
   "name": "일일 빌드",
   "ok": true,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "participedia": {
   "name": "Participedia 사례 레지스트리",
   "ok": true,
   "fetched": 240,
   "total": 240,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
   "error": null,
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "pabulib": {
   "name": "Pabulib 투표 기록 DB",
   "ok": true,
   "fetched": 851,
   "total": 851,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
   "error": null,
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "decidim": {
   "name": "Decidim 공식 플랫폼 API",
   "ok": true,
-  "fetched": 1,
+  "fetched": 2,
   "total": 2,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
-  "error": "fin-helsinki-omastadi: HTTP Error 403: Forbidden",
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
+  "error": null,
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  },
  "gdelt": {
   "name": "GDELT DOC 2.0 (하루 1회 요청)",
@@ -102,8 +102,8 @@
   "queries": 6,
   "added": 21,
   "total": 29,
-  "checked_at": "2026-12-25T01:22:04.865751+00:00",
+  "checked_at": "2026-12-26T01:13:19.555092+00:00",
   "error": null,
-  "last_success_at": "2026-12-25T01:22:04.865751+00:00"
+  "last_success_at": "2026-12-26T01:13:19.555092+00:00"
  }
 }

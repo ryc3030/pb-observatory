@@ -1,5 +1,75 @@
 [
  {
+  "key": "news:FRA:7f46b964062f2f",
+  "date": "2026-12-26",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "Riaillé: 청소년참여예산으로 지원되는 교육 정원",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ05aNXpZTU0xNlIxY3kwaC1wbDIxalpwLVk2T25vWTZKZVA5X0xMclk1TkUxRmxLTVJjejlSYTFpNU1OMURvWWpnYWowQTB6NjBQTFp0LTV1ZlUxNXd4RjA1M1NZTmR5anhXRmt5eVNNcnI0dW8zSTRIWk1zbGJlMjE0TmpTZE9jZVRjQnNoOElfcjg?oc=5",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:POL:8733778f559541",
+  "date": "2026-12-26",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "새로운 규칙이 적용된 우치의 참여예산. 투자는 한 곳을 가리킨다",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkVzZDFEdl9udEw4SDZpYjRjMEt5Y3FNMS1kdzNHeW1CY1hQTElsaEdDWlhlMzN6Ty1ZaTUzczM2Ty1uUTk5WWVlUmtQNW84OTdBT2VZNkJqQnFXRmNoWHRXRHFIWVQzLXBaU3hRZ3pNWl9QUHJlMHNWaVdDU01VazlINE8wT2MweUtGY1BzY2s4TmpqVDNwLTBhWjVzal9RNUxtTlVLVHkyWWgyWXQzMjVMUGtDY041bjg3RA?oc=5",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:ESP:f4a29c597dc197",
+  "date": "2026-12-26",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "바르셀로나, 2024~2027년 참여예산의 53%를 집행",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3NId040REgzYnhPTTFsVDl1UGVidUluVWg1bmdqUWhFSklHNWxRRzNxV0ZnNjJaYUVidzNtdkd4MFdHamRHSlNZSnNKNWRsWlYtcVYtSUJQLVZ0dnhZTldiNVVpdEx1dVVJUU51aTMzVl9YUTFaLUY1REZfd1FjSkdCd0xoTGJ2X1M1Yi0tMXpodw?oc=5",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:MEX:4a04c5fa70e6ab",
+  "date": "2026-12-26",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "모렐리아는 2027년에 참여예산을 갖지 않을 것이다",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWl80bWw4aF9ZbUQ4TkdydU5GTjY0dFg0YU9hanFwQUdOVlpseV9iZFU1SENzSFJsWlhUN0xBcnFFalNPZUxNUmZsTXVNN2c5SERoc0EtdVdIY3JEbW9pWHR2VE1CVXFYUm0yMW0xVEx4R3NqN3ZDWUJjMFVUT0tLbWVMLXNQZmdNRDVaYmpvWkt6eEU?oc=5",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:KOR:4ccb10f44ef9a5",
+  "date": "2026-12-26",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "의령군, 주민참여예산 전국 군 단위 1위",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORldwT2Fsb2JETHVCc3Z1bkN1aHNFOEg1bjdmSHIwRXFlSjVMN3p1eDljbExkTUU2QzItdFpEVVUtWGd3MVVXR0xUM0NvZy1iMFYwQ0VWZU51TW9QLTY3aXVLaU00S1pGTkhr?oc=5",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:BRA:428e6513903c7a",
+  "date": "2026-12-26",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "참여예산 프로젝트를 통해 UFCA, 우수 관리 관행에 대한 전국 대회에서 우승. 수상은 Brand New 및 Supernova 연방 대학을 하나로 묶는다",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTlFRRklNcE4zZ3hxcmlUa0JYeDQ3ZEVTQlN4UGtTZDV6MG5BY1AxbVNHVjhxSWg4bkRWR25nV3oxTVA1LUdrOHFsdXNNbTdEbjB0blg5ZWNuNVRvaEplejdMWEJjWkJxUnBJcnJqWHZpaVJaTy14eGhDbFVfbk5GSlZURkZJMnlVOHQ5S1ZjY0tBMDlTVjhVUm95V29YcFZHSG5xRG5rMldMNGZ6VkhuTnp2eUQxNWg4bU92bjQtMG5JYWgzdnRZZlFCRHNONHpwYzczenhJMjRmUnMtN05WMTBoakRjbDJpWXBYNnQ0RmZJdU9JQ3ctQk9jSVRxNFJJaFM2eW8tRXR2NXNlV0Zla0lTT29IUDJJWUow?oc=5",
+  "observed_at": "2026-12-24"
+ },
+ {
+  "key": "paper:doi:10.5281/zenodo.25591290",
+  "date": "2026-12-26",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "ECONOSCITECH INTEGRATION",
+  "text": "뉴 우즈베키스탄의 국가 프로그램 이행에 MAHALLAS 및 비정부 비영리 단체의 참여를 위한 제도적 및 재정적 메커니즘",
+  "url": "https://doi.org/10.5281/zenodo.25591290",
+  "observed_at": "2026-12-24"
+ },
+ {
   "key": "news:FRA:af4f36659d5758",
   "date": "2026-12-25",
   "iso3": "FRA",

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T01:22:04.865751+00:00",
- "count": 284,
+ "updated_at": "2026-12-26T01:13:19.555092+00:00",
+ "count": 286,
  "items": [
   {
    "id": "doi:10.1080/10361146.2026.2782934",
@@ -13,16 +13,47 @@
    "published_at": "2026-12-24",
    "doi": "10.1080/10361146.2026.2782934",
    "url": "https://doi.org/10.1080/10361146.2026.2782934",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "en",
    "cited_by": 0,
-   "abstract_snippet": "",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "abstract_snippet": "Research on deliberative integrity has focused primarily on democratic mini-publics, leaving authoritarian and digitally mediated participation underexamined. This article extends this research through a forensic study of participatory budgeting in Metropolitan C, China (2008–2022). Drawing on 30,944 solicitation campaigns, 998,544 resident suggestions, 721,389 supervision records and 20 interviews, it demonstrates h",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Political Theory and Democracy",
+    "E-Government and Public Services",
+    "Social Media and Politics"
+   ],
    "first_seen": "2026-12-25",
-   "title_ko": null,
-   "_tr_tried": false
+   "title_ko": "참여의 광경: 디지털화된 참여예산이 어떻게 중국의 심의 무결성을 침식하는지",
+   "_tr_tried": true,
+   "title_ko_mt": "참여의 광경: 디지털화된 참여 예산이 어떻게 중국의 심의 무결성을 침식하는지"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25591290",
+   "title": "INSTITUTIONAL AND FINANCIAL MECHANISMS FOR THE PARTICIPATION OF MAHALLAS AND NON-GOVERNMENTAL NON-PROFIT ORGANISATIONS IN THE IMPLEMENTATION OF STATE PROGRAMMES IN NEW UZBEKISTAN",
+   "authors": [
+    "Gulsum Bakhtiyorovna Xusanova"
+   ],
+   "venue": "ECONOSCITECH INTEGRATION",
+   "published_at": "2026-12-24",
+   "doi": "10.5281/zenodo.25591290",
+   "url": "https://doi.org/10.5281/zenodo.25591290",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This article examines the institutional and financial roles of the mahalla institution and nongovernmental non-profit organisations (NGOs) in implementing state programmes and socially significant projects in New Uzbekistan. Drawing on the reported indicators for 2026, the study analyses participatory budgeting, the Deputy Initiative, public subsidies, competitive grants and social contracting. The activities of the ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Public Administration in Developing Nations",
+    "Local Governance and Development",
+    "Public Policy and Administration Research"
+   ],
+   "first_seen": "2026-12-26",
+   "title_ko": "뉴 우즈베키스탄의 국가 프로그램 이행에 MAHALLAS 및 비정부 비영리 단체의 참여를 위한 제도적 및 재정적 메커니즘",
+   "_tr_tried": true,
+   "title_ko_mt": "뉴 우즈베키스탄의 국가 프로그램 이행에 MAHALLAS 및 비정부 비영리 단체의 참여를 위한 제도적 및 재정적 메커니즘"
   },
   {
    "id": "doi:10.5281/zenodo.25581001",
@@ -46,8 +77,9 @@
     "Internet Traffic Analysis and Secure E-voting"
    ],
    "first_seen": "2026-12-25",
-   "title_ko": null,
-   "_tr_tried": false
+   "title_ko": "참여예산: 투표 후에도 누구의 우선순위가 불확실합니까?",
+   "_tr_tried": true,
+   "title_ko_mt": "참여예산: 투표 후에도 누구의 우선순위가 불확실합니까?"
   },
   {
    "id": "doi:10.1080/0163853x.2026.2773760",
@@ -72,8 +104,9 @@
     "Discourse Analysis in Language Studies"
    ],
    "first_seen": "2026-12-25",
-   "title_ko": null,
-   "_tr_tried": false
+   "title_ko": "분산 활동으로서의 공동 아이디어 개발: 참여 민주주의에 대한 멀티미디어적 관점",
+   "_tr_tried": true,
+   "title_ko_mt": "분산 활동으로서의 공동 아이디어 개발: 참여 민주주의에 대한 멀티미디어적 관점"
   },
   {
    "id": "doi:10.21203/rs.3.rs-12181639/v1",
@@ -3890,7 +3923,7 @@
    "authors": [
     "Lefebvre, Jonas"
    ],
-   "venue": "",
+   "venue": "Papyrus : Institutional Repository (Université de Montréal)",
    "published_at": "2026-04-01",
    "doi": "10.71781/34581",
    "url": "https://doi.org/10.71781/34581",
@@ -5167,7 +5200,7 @@
    "published_at": "2026-01-01",
    "doi": "10.29327/9786527229391-1.1713118",
    "url": "https://doi.org/10.29327/9786527229391-1.1713118",
-   "open_access": false,
+   "open_access": true,
    "lang": "pt",
    "cited_by": 0,
    "abstract_snippet": "",
@@ -5487,6 +5520,29 @@
    "title_ko": "참여예산제 관행에 대한 시민 참여 가능성",
    "_tr_tried": true,
    "title_ko_mt": "참여예산제 관행에 대한 시민 참여 가능성"
+  },
+  {
+   "id": "doi:10.2139/ssrn.7825121",
+   "title": "Open Budget in Uzbekistan and Participatory Budgeting Abroad",
+   "authors": [
+    "Ibroxim Norbutayev",
+    "Ahrorbek Qudratboyev"
+   ],
+   "venue": "",
+   "published_at": "2026",
+   "doi": "10.2139/ssrn.7825121",
+   "url": "https://doi.org/10.2139/ssrn.7825121",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "Open Budget lets residents of Uzbekistan vote for local projects. This paper examines how fair that voting is and compares it with participatory budgeting abroad. The first part uses news reports from 2023 to 2026 and an original online survey of 31 respondents (20 students and 11 adults) from several regions. Reports describe vote buying, offers of goods, and pressure on teachers and other employees to vote, and the",
+   "source": "Crossref",
+   "type": "posted-content",
+   "concepts": [],
+   "first_seen": "2026-12-26",
+   "title_ko": "우즈베키스탄의 공개예산과 해외의 참여예산",
+   "_tr_tried": true,
+   "title_ko_mt": "우즈베키스탄의 공개예산과 해외의 참여예산"
   },
   {
    "id": "doi:10.47191/jefms/v8-i12-72",

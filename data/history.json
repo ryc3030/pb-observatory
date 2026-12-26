@@ -627,5 +627,22 @@
   "countries_press_6m": 37,
   "countries_press_12m": 39,
   "papers_total": 284
+ },
+ {
+  "date": "2026-12-26",
+  "countries": 92,
+  "status": {
+   "monitoring": 48,
+   "reported": 19,
+   "verified": 10,
+   "documented": 15
+  },
+  "programs": 39,
+  "news_total": 4101,
+  "news_30d": 1210,
+  "countries_with_signal_30d": 28,
+  "countries_press_6m": 37,
+  "countries_press_12m": 39,
+  "papers_total": 286
  }
 ]
