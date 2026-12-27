@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:13:19.555092+00:00",
+ "updated_at": "2026-12-27T00:52:17.303600+00:00",
  "count": 92,
  "items": [
   {
@@ -132,14 +132,21 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 11,
+    "stories": 13,
     "multi_outlet": 0,
-    "stories_12m": 17,
+    "stories_12m": 19,
     "multi_outlet_12m": 0,
     "months_12m": 9,
     "last": "2026-12-09",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "Uccle: 참여예산이 220,000유로의 예산으로 돌아왔다",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTlrRHJla2xCYTdaOW0yUnM5eEZVMDRyVGc2aUFKS0l1b3lpb0pIMEdjeGdiVW9GOXlfSnE2VEgxRGN2UW9Ud0tGTE5oNTVvOTEtdE9EZGVqb1p1LUU3TExjQVVudXdjdGowbmxreEw3aW1Ta3AtNHZWYWZ6b044Z01tYURYWVQ4YS1RMDdacDVOeklOcGtKZENybktFVGVWVWx2YktiaTBJVm5CZktnQ2tR?oc=5",
+      "source": "BX1",
+      "date": "2026-12-09",
+      "outlets": 1
+     },
      {
       "title": "위클레, 주민참여예산제 재개: 주민들의 프로젝트를 실현하기 위한 22만 유로",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3dtLWhBSGFlVTVtREtlSGVHTWEzNVo0WGU4SWFiWmxlbkFzclUtd0xlNjV3NC1ucTJZbmlPYWE3bnhobjhrSmR4b2VhT3VMQl85NlpfWW1hQzVFS2tjUExNSUp5SVhtT2RvNkctMXdwX3FQZ3RobmZscnQ3bDlwbThRWjJGTzc4XzlDVmUtVVFnOW5nM1Q4VFZhakRtNnJPNEwzNkFqSG8zemJZd0VMRTFvUVRvR2dIdFNKanA2ZTZ3Nk1MeWJRVUstT1phOWJnSmJNSEFFMmFBcmotNmFJZTVXSVVJM09ERlVxa0RWaFhNQk92NmZkaU13VVM?oc=5",
@@ -148,29 +155,22 @@
       "outlets": 1
      },
      {
-      "title": "삼브르빌 참여예산에 선정된 5개 프로젝트, 젊은 비영리단체에 대한 질문 많아",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY3kwODk5LXYtZTluTXgxVWN6SlIxaHE4d0RGNUhuRFlHTjlMb0p2ZVhqZ2VHX016QmZzQk9kZ2hrRk9Sc3V0VGszWkJuYUVfRGIyTUZZT05CNDRmbnRCR0NuX1ZkWlU2YWY5NUdFRE9sVHRRWXBpTk1Jc2VlcHJNY1lEcFYySEk0enhDcG5OakFzczNMekdOUi1lV3VOR0JVdW1Sb09xcnNhSlpqVHVfZFBkR0ZqazNPellMWVBoTy1wU1h5anlTeg?oc=5",
-      "source": "Sudinfo",
-      "date": "2026-12-03",
-      "outlets": 1
-     },
-     {
-      "title": "기록적인 수의 앤트워프 시민들, 시민예산에 대해 투표",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0gwc09VS2JhRFQ5eWRjdWVmWlZFTzhrUXVrOEUwdnBuazhSRUI2NVBmODdVLXdfNTVSSklocmY0SklzUXBNX2JUZ1VWZ0ZnbVNSTlF2ZUU2UDFCTU11UzFwQXpHQjVXRlBXOWlaY25sd0RaaFQ2eW9BaVAxU01BNHZuS1J5cVA0Rklta3VRa3JxQWpfY0ZBWEdQMjQ?oc=5",
-      "source": "HLN",
-      "date": "2026-10-01",
+      "title": "Uccle: 2027년 참여예산에 대한 새로운 아이디어 요청",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXNWM2cxX1RVal9HdHNMQWlXMHRzMTBET0ViYkFCVWEzcjd1Q0ViU3dWdVlxS3FuV0E0RDExWEM3RkQ1V280QmpRdTN4TkJ4YUtfbzZwWUN5VGhTLUxiQ0J6SGFXUWFzZjRCLUoxZlNnbDIzQkdBMVlaVjZNektEOUtPcEtHVG45VHd4TzBkN3NHTDM3YkE?oc=5",
+      "source": "BX1",
+      "date": "2026-12-07",
       "outlets": 1
      }
     ]
    },
-   "news_30d": 2,
-   "news_365d": 17,
+   "news_30d": 4,
+   "news_365d": 19,
    "latest_news": {
-    "title": "위클레, 주민참여예산제 재개: 주민들의 프로젝트를 실현하기 위한 22만 유로",
-    "title_original": "Uccle relance son budget participatif : 220.000 euros pour réaliser les projets des habitants",
+    "title": "Uccle: 참여예산이 220,000유로의 예산으로 돌아왔다",
+    "title_original": "Uccle : le budget participatif fait son retour avec une enveloppe de 220.000 euros",
     "date": "2026-12-09",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3dtLWhBSGFlVTVtREtlSGVHTWEzNVo0WGU4SWFiWmxlbkFzclUtd0xlNjV3NC1ucTJZbmlPYWE3bnhobjhrSmR4b2VhT3VMQl85NlpfWW1hQzVFS2tjUExNSUp5SVhtT2RvNkctMXdwX3FQZ3RobmZscnQ3bDlwbThRWjJGTzc4XzlDVmUtVVFnOW5nM1Q4VFZhakRtNnJPNEwzNkFqSG8zemJZd0VMRTFvUVRvR2dIdFNKanA2ZTZ3Nk1MeWJRVUstT1phOWJnSmJNSEFFMmFBcmotNmFJZTVXSVVJM09ERlVxa0RWaFhNQk92NmZkaU13VVM?oc=5",
-    "source": "DHnet"
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTlrRHJla2xCYTdaOW0yUnM5eEZVMDRyVGc2aUFKS0l1b3lpb0pIMEdjeGdiVW9GOXlfSnE2VEgxRGN2UW9Ud0tGTE5oNTVvOTEtdE9EZGVqb1p1LUU3TExjQVVudXdjdGowbmxreEw3aW1Ta3AtNHZWYWZ6b044Z01tYURYWVQ4YS1RMDdacDVOeklOcGtKZENybktFVGVWVWx2YktiaTBJVm5CZktnQ2tR?oc=5",
+    "source": "BX1"
    },
    "activity_date": "2026-12-09",
    "registry": {
@@ -373,7 +373,7 @@
      }
     ]
    },
-   "news_30d": 12,
+   "news_30d": 10,
    "news_365d": 32,
    "latest_news": {
     "title": "젊은 사람들을 참여시키는 것이 목표이다. Prachatice는 학생 참여예산을 가지고 있으며 올해는 등산용 돌을 만들었다",
@@ -616,10 +616,10 @@
     "confirmed": true,
     "stories": 251,
     "multi_outlet": 5,
-    "stories_12m": 347,
+    "stories_12m": 349,
     "multi_outlet_12m": 5,
     "months_12m": 12,
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "window_days": 183,
     "evidence": [
      {
@@ -645,16 +645,16 @@
      }
     ]
    },
-   "news_30d": 105,
-   "news_365d": 428,
+   "news_30d": 102,
+   "news_365d": 432,
    "latest_news": {
-    "title": "Riaillé: 청소년참여예산으로 지원되는 교육 정원",
-    "title_original": "Riaillé : un jardin pédagogique retenu par le budget participatif des jeunes",
-    "date": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ05aNXpZTU0xNlIxY3kwaC1wbDIxalpwLVk2T25vWTZKZVA5X0xMclk1TkUxRmxLTVJjejlSYTFpNU1OMURvWWpnYWowQTB6NjBQTFp0LTV1ZlUxNXd4RjA1M1NZTmR5anhXRmt5eVNNcnI0dW8zSTRIWk1zbGJlMjE0TmpTZE9jZVRjQnNoOElfcjg?oc=5",
-    "source": "infos-media-nantes.fr"
+    "title": "“공동의 이익을 위해 일한다”: Bubry에서는 13세 이상의 시민들, 참여예산에 기부하도록 요청",
+    "title_original": "« Œuvrer dans l’intérêt collectif, pour le bien commun » : à Bubry, les citoyens de plus de 13 ans appelés à contribuer au budget participatif",
+    "date": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWZZWnlJZWF6dVFRNVphRU9HczVuZVVoeUMwVlRCeG9lWlpwWjQyZ3pFQ0psRmpadktrc3FfUlF4ZjVvYWtqU1lhamFza2FZSzhvakwtMTlBUjdBLWt2eUZvMG9SLW13cmo0azIwQXhtZHdiVjNOSWQzVDQwc0tsQThocjBQMWF1ZURwX0tXUGRoQ2hENEp5Skg0MHNsWWRHSGdQOS13QlNYcGdhY3VRcEpMNW9JamxWM2dEckNtVmJTd0ZlbjBpOUlJdEx6RVZvcjBUMXFhLUF5N29ZaFd0WHd1eWF6bjNOdjJSUk5IdkVlMDR4SS1GcFVSbzhXcVNJZU5EWno2NWtBWms4b1puWFJaYXozb2owRHFDSHJPMVQyUFBH?oc=5",
+    "source": "maville.com"
    },
-   "activity_date": "2026-12-25",
+   "activity_date": "2026-12-26",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -721,7 +721,7 @@
      }
     ]
    },
-   "news_30d": 24,
+   "news_30d": 21,
    "news_365d": 122,
    "latest_news": {
     "title": "데민: 첫 번째 참여예산은 2028년에 가능할 것",
@@ -1015,7 +1015,7 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 42,
+    "stories": 41,
     "multi_outlet": 3,
     "stories_12m": 52,
     "multi_outlet_12m": 3,
@@ -1046,7 +1046,7 @@
      }
     ]
    },
-   "news_30d": 15,
+   "news_30d": 13,
    "news_365d": 56,
    "latest_news": {
     "title": "2026년 로파지 지구에서 시행되는 참여예산사업",
@@ -1455,12 +1455,12 @@
    "seed_status": "documented",
    "press": {
     "confirmed": true,
-    "stories": 299,
+    "stories": 300,
     "multi_outlet": 19,
-    "stories_12m": 385,
+    "stories_12m": 386,
     "multi_outlet_12m": 19,
     "months_12m": 12,
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "window_days": 183,
     "evidence": [
      {
@@ -1486,16 +1486,16 @@
      }
     ]
    },
-   "news_30d": 116,
-   "news_365d": 477,
+   "news_30d": 111,
+   "news_365d": 479,
    "latest_news": {
-    "title": "새로운 규칙이 적용된 우치의 참여예산. 투자는 한 곳을 가리킨다",
-    "title_original": "Budżet Obywatelski w Łodzi z nowymi zasadami. Inwestycje wskażą jedno miejsce",
-    "date": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkVzZDFEdl9udEw4SDZpYjRjMEt5Y3FNMS1kdzNHeW1CY1hQTElsaEdDWlhlMzN6Ty1ZaTUzczM2Ty1uUTk5WWVlUmtQNW84OTdBT2VZNkJqQnFXRmNoWHRXRHFIWVQzLXBaU3hRZ3pNWl9QUHJlMHNWaVdDU01VazlINE8wT2MweUtGY1BzY2s4TmpqVDNwLTBhWjVzal9RNUxtTlVLVHkyWWgyWXQzMjVMUGtDY041bjg3RA?oc=5",
-    "source": "InformacjeLodzkie"
+    "title": "우치 2026 시민예산의 선물. 우리가 일년 내내 풀어온 프로젝트 TOP 5",
+    "title_original": "Prezenty z Budżetu Obywatelskiego Łódź 2026. TOP 5 projektów, które odpakowywaliśmy cały rok!",
+    "date": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTVmeWVwelB5NG96S3k1TU13QWpjV2JEUE1WZm41V3Mxc0RabzJmUFBaRkdRWXVudGtTbXlMRGRpekJIV0FFM294ZTc5cHVfZDhRRHZGdklPUnYzb05KZUxqTE1JZXhrTk8zVmszZk9NTGJTeExvUmhkc1NuY3cteFhlNUk2UXoydnJfZmNTdzFWdmdBRkFEV1hJNUtHSXdDZWFITGplbng3MThyU3o3WW1EOEpoT1p0Ym84N3J3?oc=5",
+    "source": "ŁÓDŹ.PL"
    },
-   "activity_date": "2026-12-25",
+   "activity_date": "2026-12-26",
    "registry": {
     "participedia": 3,
     "participedia_verified": 0,
@@ -1532,14 +1532,21 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 133,
-    "multi_outlet": 20,
-    "stories_12m": 151,
-    "multi_outlet_12m": 20,
+    "stories": 131,
+    "multi_outlet": 21,
+    "stories_12m": 150,
+    "multi_outlet_12m": 21,
     "months_12m": 12,
     "last": "2026-12-22",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "'Valado Informa' 프로젝트, 48.3%의 득표율로 Nazaré 참여예산에서 승리",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUIzZjJqQ0ROdmVKMEVjM0FSWkZ4M01NMU82aGdhbVF2d0hPcEtoTmIySFBVS2t2alQzcEZoRUNDdVpadHQ1c2pJQ0lmeks3dzVEQXgyaWVjeEU1ZVdyTnh0MHBhcXp5NWtnRmRuQXBxVWlWYTdkMUg4dWdkd2FvcW01T0s5SWN2MlV0WDFnOS1mSVAtWHJzUGNaeHNaSWN5X2xieVl2cDg2S21ONnN1dDVmNV8xZ3dIczBNaw?oc=5",
+      "source": "Diário de Leiria",
+      "date": "2026-12-05",
+      "outlets": 5
+     },
      {
       "title": "아잠부자 주민참여예산",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SMzFlS0dPYnZhTzJTX21Rcm95MXQtRl9tM01ob3N3VHhmVlN4Z3M3NklBaGRvUmRqSGdBa2czUnk1NExoOVFpRV9uUUFDZlU?oc=5",
@@ -1548,23 +1555,16 @@
       "outlets": 5
      },
      {
-      "title": "\"발라두 인포르마(Valado Informa)\"가 2026년 나자레 주민참여예산에서 가장 많은 표를 받은 프로젝트이다",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnFLLWc2TU9GbGJDbTh1eDBtWENCWWRpWEhoSUJkR2pycTZfc3Ria2xvN0FpZWhDQU1VYmc5Q2drUGFzZjFENDBGUHdPQkdqajNQNjZ1S3VhOFpRU251MzEwU0N3d3VHYW95WEJNTnVDWHhfLXhDWVJfTVQ2UFJpTGdHSm5laExkLXBuUDVKUko2eFhoWERRRG02ZTZVWmRIMXBlVHVSUjRNS1hNbDBURQ?oc=5",
-      "source": "Alentejo TV",
-      "date": "2026-12-02",
-      "outlets": 3
-     },
-     {
-      "title": "Moura: 참여예산의 세 가지 제안이 투표 단계에 들어간다",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnNvbWlDaVAtaU1lZlVmQXN4azV0eHBmY0x5ZU1sSk4wS21Jb21odUVrWTdJeUdmSnBZQVdRMWRTUnlNS2xLbUNwQWJqR2RsWmpyczRnZUpXbmhFVGs0YlFsSS10M2x4bks5VkZFd3JNUjRmXzdTVG9KbDljN01DT2tNMmxIM21PY1dEM1VDd1ZJdzFxREpIU0RJTUgxN2lBYkpRZklmVQ?oc=5",
-      "source": "O Atual",
-      "date": "2026-11-30",
+      "title": "Ribeira Brava의 JSD는 청소년을 위한 참여예산에서 5천 유로를 확보할 것을 ​​제안한다",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObDVaYmhLd1h1WTRIN1lvQ0pUZ3lGdkZoazEtZU5xSU94RWo0MjlSZzYxbVItbDc5ekphdWR0X1ZKYWR0V0M2T3FTU1hDcGpTTUVicnJUUkgyenlYZ0pMSk9HZ0k5Wnlwc2Y2anAweUxOTW9FUUl1cHg1ZVk1WG42cDktdG5fQ0xPNWczdmUtMWlyWk0teld3OUVQQW1vRDRlQXlxcnlUbDgwTVVnaGJCNkZBVEdsSW9uamJwblQzTUFYaXAyWlRGWDMyZG1QN21m?oc=5",
+      "source": "dnoticias.pt",
+      "date": "2026-12-19",
       "outlets": 3
      }
     ]
    },
-   "news_30d": 51,
-   "news_365d": 195,
+   "news_30d": 53,
+   "news_365d": 200,
    "latest_news": {
     "title": "교육 및 건강 분야의 두 가지 프로젝트, 참여예산을 획득",
     "title_original": "Dois projetos nas áreas da educação e saúde vencem Orçamento Participativo",
@@ -1867,7 +1867,7 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 130,
+    "stories": 129,
     "multi_outlet": 6,
     "stories_12m": 162,
     "multi_outlet_12m": 7,
@@ -1898,7 +1898,7 @@
      }
     ]
    },
-   "news_30d": 100,
+   "news_30d": 99,
    "news_365d": 385,
    "latest_news": {
     "title": "바르셀로나, 2024~2027년 참여예산의 53%를 집행",
@@ -2251,13 +2251,20 @@
    "press": {
     "confirmed": true,
     "stories": 42,
-    "multi_outlet": 2,
+    "multi_outlet": 3,
     "stories_12m": 49,
-    "multi_outlet_12m": 2,
+    "multi_outlet_12m": 3,
     "months_12m": 10,
     "last": "2026-12-17",
     "window_days": 183,
     "evidence": [
+     {
+      "title": "42개의 프로젝트와 10,000표 이상의 투표로 2026년 주민참여예산 마무리",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWQ0QWpYMjh0UFpCb2h4NFplVFFnZEUzeGNVUUtSY0hsQ0xxTkJuTDZZa3RKbzM2bjlERklSUjRjamNUeTBQMWlHZzF6ZDRrS0FrdnNUZ3JMOHlVQmRwbmJmSmVHaDBzeksyY284Qmh5UkE2QnQxMWw4OUprMTNPSm1vS0VMUGY2aFVsMGVGaDhfTFJSVXV0UVhYR0JleVZXel9zTGxMQlFYVjloWVBQdXVDOGVwTVBmS0E?oc=5",
+      "source": "bellavista.gob.ar",
+      "date": "2026-11-29",
+      "outlets": 2
+     },
      {
       "title": "참여예산 사업 270건에 대한 자재 및 장비 지원",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUpGelpNZVlMY1NjNHlVRGVHaGFmbTlEV1JBZTFaVER2dW1YSmVNYVlDUWswUWMwZkNzUE5vS1ZSdnBBWjR4N3lsaWhoaHFJbEhzaXJKUmVIMmplZmU0eGMtVzNIMGNrMEdVRjFpSVBEX0lHS3hndE9QMGxPM0I3Y0JSZVFES2d2ZVQ5Mk9tSF9ZU0Y5ajZxMk9SWkpNMkt4VHlhdzI2ZlM5UEU4UWxlaWpRSQ?oc=5",
@@ -2271,18 +2278,11 @@
       "source": "El Día de Gualeguaychú",
       "date": "2026-11-17",
       "outlets": 2
-     },
-     {
-      "title": "참여예산 2026: 구역 7, 8, 9 및 Young PP에 자료 전달",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlsY1VNWHRwZnVzWE9CRFN3QjJNazhFb0JXVU5STkExREswOFdkVTBwdXBiUUN0ODB3N0JodmlrOGVrc3JXRmJ0ak1TVDR1Uk9STHBhV2N0VEQxZldFVS15SmVsMjFpcXY4dWVxS1hUaTRCUnB2N2tIVkVxSE5KYWJZRWtKOVhEVUpJYWloWkJ3Sm1hcVJYMjVmeG1nUExqVDQ5ZEtPendjeWNNSXppT3VybHBWd1RNRW9aZUxnMlhNTW5nZ0NJelpMWEhsOTBQRUhnOA?oc=5",
-      "source": "gualeguaychu.gov.ar",
-      "date": "2026-12-17",
-      "outlets": 1
      }
     ]
    },
-   "news_30d": 5,
-   "news_365d": 52,
+   "news_30d": 6,
+   "news_365d": 53,
    "latest_news": {
     "title": "참여예산 2026: 구역 7, 8, 9 및 Young PP에 자료 전달",
     "title_original": "Presupuesto Participativo 2026: se entregan los materiales para las zonas 7, 8 y 9 y el PP Joven",
@@ -2609,9 +2609,9 @@
    "seed_status": "monitoring",
    "press": {
     "confirmed": true,
-    "stories": 52,
+    "stories": 53,
     "multi_outlet": 2,
-    "stories_12m": 69,
+    "stories_12m": 70,
     "multi_outlet_12m": 2,
     "months_12m": 13,
     "last": "2026-12-14",
@@ -2640,8 +2640,8 @@
      }
     ]
    },
-   "news_30d": 18,
-   "news_365d": 72,
+   "news_30d": 19,
+   "news_365d": 73,
    "latest_news": {
     "title": "보고타, 참여예산 집행 가속화",
     "title_original": "Bogotá acelera la ejecución de Presupuestos Participativos",
@@ -2814,7 +2814,7 @@
      }
     ]
    },
-   "news_30d": 8,
+   "news_30d": 7,
    "news_365d": 21,
    "latest_news": {
     "title": "스포츠 관련 제안, 쿠엥카 주민참여예산에서 제외",
@@ -2988,10 +2988,10 @@
     "confirmed": true,
     "stories": 317,
     "multi_outlet": 38,
-    "stories_12m": 381,
+    "stories_12m": 382,
     "multi_outlet_12m": 38,
     "months_12m": 13,
-    "last": "2026-12-25",
+    "last": "2026-12-26",
     "window_days": 183,
     "evidence": [
      {
@@ -3017,16 +3017,16 @@
      }
     ]
    },
-   "news_30d": 203,
-   "news_365d": 441,
+   "news_30d": 202,
+   "news_365d": 442,
    "latest_news": {
-    "title": "모렐리아는 2027년에 참여예산을 갖지 않을 것이다",
-    "title_original": "No tendrá Morelia Presupuesto Participativo en 2027",
-    "date": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWl80bWw4aF9ZbUQ4TkdydU5GTjY0dFg0YU9hanFwQUdOVlpseV9iZFU1SENzSFJsWlhUN0xBcnFFalNPZUxNUmZsTXVNN2c5SERoc0EtdVdIY3JEbW9pWHR2VE1CVXFYUm0yMW0xVEx4R3NqN3ZDWUJjMFVUT0tLbWVMLXNQZmdNRDVaYmpvWkt6eEU?oc=5",
-    "source": "Quadratín Michoacán"
+    "title": "2027년 주민참여예산 6500만페소 쓸 예정",
+    "title_original": "Ejercerán 65 mdp en presupuesto participativo en 2027",
+    "date": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VRUkZTMzBTZWE5VTAxUU9fOV81Yi16UEFQbTZvV05Ma1kzbTBpYmxyNmM1RHZ6Z3BnWFhaZjlaS2JTaXFhUnlhN3pza0FFWE5SVHRhRjdWMXRCcklwMlllUkFyMER1OXpPLXNTWDhwMWoxLVFQQWVtMk1WMlMzUGVxY1hJNzVRT0VVRDJLLWV3TklOdnhzUjRCZldEcXVTM1hWUTJWZ1Q?oc=5",
+    "source": "El Sol de México"
    },
-   "activity_date": "2026-12-25",
+   "activity_date": "2026-12-26",
    "registry": {
     "participedia": 0,
     "participedia_verified": 0,
@@ -4042,10 +4042,10 @@
    "seed_status": "verified",
    "press": {
     "confirmed": true,
-    "stories": 267,
-    "multi_outlet": 78,
-    "stories_12m": 340,
-    "multi_outlet_12m": 86,
+    "stories": 268,
+    "multi_outlet": 79,
+    "stories_12m": 341,
+    "multi_outlet_12m": 87,
     "months_12m": 13,
     "last": "2026-12-25",
     "window_days": 183,
@@ -4073,8 +4073,8 @@
      }
     ]
    },
-   "news_30d": 294,
-   "news_365d": 690,
+   "news_30d": 271,
+   "news_365d": 692,
    "latest_news": {
     "title": "의령군, 주민참여예산 전국 군 단위 1위",
     "title_original": "의령군, 주민참여예산 전국 군 단위 1위",

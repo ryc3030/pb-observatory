@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-26T01:13:19.555092+00:00",
- "count": 286,
+ "updated_at": "2026-12-27T00:52:17.303600+00:00",
+ "count": 287,
  "items": [
+  {
+   "id": "oa:W7254766460",
+   "title": "When Does Participation Matter? An Analytical Framework for Examining Citizen Influence, Institutional Design, and Redistributive Outcomes Across the Policy Cycle",
+   "authors": [
+    "Muhammad Ridwan"
+   ],
+   "venue": "Servina: Jurnal Pengabdian kepada Masyarakat",
+   "published_at": "2026-12-25",
+   "doi": null,
+   "url": "https://journals.ai-mrc.com/index.php/servina/article/view/1269",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "We investigate when citizen influence on policy outcomes becomes substantive rather than symbolic, and why digital participation platforms sometimes reproduce the very inequalities they promise to reduce. Although participatory governance has expanded worldwide through participatory budgeting, citizens’ assemblies, and open government commitments, the literature still lacks causal explanation of the conditions under ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Public Policy and Administration Research",
+    "E-Government and Public Services"
+   ],
+   "first_seen": "2026-12-27",
+   "title_ko": "참여는 언제 중요한가요? 정책 주기 전반에 걸쳐 시민 영향, 제도 설계 및 재분배 결과를 조사하기 위한 분석 프레임워크",
+   "_tr_tried": true,
+   "title_ko_mt": "참여는 언제 중요한가요? 정책 주기 전반에 걸쳐 시민 영향, 제도 설계 및 재분배 결과를 조사하기 위한 분석 프레임워크"
+  },
   {
    "id": "doi:10.1080/10361146.2026.2782934",
    "title": "The participatory spectacle: how digitalised participatory budgeting erodes deliberative integrity in China",
@@ -687,7 +713,7 @@
    "url": "https://doi.org/10.25142/aak.2026.009",
    "open_access": true,
    "lang": "en",
-   "cited_by": 0,
+   "cited_by": 1,
    "abstract_snippet": "The study examines how the institutional design of participatory budgeting (PB) in Brno structures citizen participation and translates citizen preferences into municipal decisions. It applies Fung’s Democracy Cube separately to proposal generation, consultation, technical assessment, voting, and implementation, rather than treating PB as a single participatory arena. The analysis combines municipal documentation and",
    "source": "OpenAlex",
    "type": "article",
@@ -5582,7 +5608,7 @@
    "url": "https://doi.org/10.3390/su18010399",
    "open_access": null,
    "lang": null,
-   "cited_by": 6,
+   "cited_by": 7,
    "abstract_snippet": "Fiscal capacity is a core dimension of state capacity. Effective oversight of public expenditure is therefore essential for fiscal sustainability, a foundational element of sustainable development. As local government debt has steadily increased in China, participatory budgeting has emerged as an innovative mechanism for citizens to exercise such oversight and influence fiscal decisions. Our paper examines the effect",
    "source": "Crossref",
    "type": "journal-article",

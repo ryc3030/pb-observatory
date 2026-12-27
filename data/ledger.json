@@ -1,5 +1,55 @@
 [
  {
+  "key": "news:FRA:638ba2a08b4de4",
+  "date": "2026-12-27",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "“공동의 이익을 위해 일한다”: Bubry에서는 13세 이상의 시민들, 참여예산에 기부하도록 요청",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPTWZZWnlJZWF6dVFRNVphRU9HczVuZVVoeUMwVlRCeG9lWlpwWjQyZ3pFQ0psRmpadktrc3FfUlF4ZjVvYWtqU1lhamFza2FZSzhvakwtMTlBUjdBLWt2eUZvMG9SLW13cmo0azIwQXhtZHdiVjNOSWQzVDQwc0tsQThocjBQMWF1ZURwX0tXUGRoQ2hENEp5Skg0MHNsWWRHSGdQOS13QlNYcGdhY3VRcEpMNW9JamxWM2dEckNtVmJTd0ZlbjBpOUlJdEx6RVZvcjBUMXFhLUF5N29ZaFd0WHd1eWF6bjNOdjJSUk5IdkVlMDR4SS1GcFVSbzhXcVNJZU5EWno2NWtBWms4b1puWFJaYXozb2owRHFDSHJPMVQyUFBH?oc=5",
+  "observed_at": "2026-12-26"
+ },
+ {
+  "key": "news:POL:bd3cb3523fa581",
+  "date": "2026-12-27",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "우치 2026 시민예산의 선물. 우리가 일년 내내 풀어온 프로젝트 TOP 5",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTVmeWVwelB5NG96S3k1TU13QWpjV2JEUE1WZm41V3Mxc0RabzJmUFBaRkdRWXVudGtTbXlMRGRpekJIV0FFM294ZTc5cHVfZDhRRHZGdklPUnYzb05KZUxqTE1JZXhrTk8zVmszZk9NTGJTeExvUmhkc1NuY3cteFhlNUk2UXoydnJfZmNTdzFWdmdBRkFEV1hJNUtHSXdDZWFITGplbng3MThyU3o3WW1EOEpoT1p0Ym84N3J3?oc=5",
+  "observed_at": "2026-12-26"
+ },
+ {
+  "key": "news:MEX:ed07e2f4312859",
+  "date": "2026-12-27",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "2027년 주민참여예산 6500만페소 쓸 예정",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VRUkZTMzBTZWE5VTAxUU9fOV81Yi16UEFQbTZvV05Ma1kzbTBpYmxyNmM1RHZ6Z3BnWFhaZjlaS2JTaXFhUnlhN3pza0FFWE5SVHRhRjdWMXRCcklwMlllUkFyMER1OXpPLXNTWDhwMWoxLVFQQWVtMk1WMlMzUGVxY1hJNzVRT0VVRDJLLWV3TklOdnhzUjRCZldEcXVTM1hWUTJWZ1Q?oc=5",
+  "observed_at": "2026-12-26"
+ },
+ {
+  "key": "paper:oa:W7254766460",
+  "date": "2026-12-27",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Servina: Jurnal Pengabdian kepada Masyarakat",
+  "text": "참여는 언제 중요한가요? 정책 주기 전반에 걸쳐 시민 영향, 제도 설계 및 재분배 결과를 조사하기 위한 분석 프레임워크",
+  "url": "https://journals.ai-mrc.com/index.php/servina/article/view/1269",
+  "observed_at": "2026-12-25"
+ },
+ {
+  "key": "news:BEL:cbd3a3c62d1556",
+  "date": "2026-12-27",
+  "iso3": "BEL",
+  "type": "뉴스 신호",
+  "label": "벨기에",
+  "text": "Uccle: 참여예산이 220,000유로의 예산으로 돌아왔다",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTlrRHJla2xCYTdaOW0yUnM5eEZVMDRyVGc2aUFKS0l1b3lpb0pIMEdjeGdiVW9GOXlfSnE2VEgxRGN2UW9Ud0tGTE5oNTVvOTEtdE9EZGVqb1p1LUU3TExjQVVudXdjdGowbmxreEw3aW1Ta3AtNHZWYWZ6b044Z01tYURYWVQ4YS1RMDdacDVOeklOcGtKZENybktFVGVWVWx2YktiaTBJVm5CZktnQ2tR?oc=5",
+  "observed_at": "2026-12-09"
+ },
+ {
   "key": "news:FRA:7f46b964062f2f",
   "date": "2026-12-26",
   "iso3": "FRA",
