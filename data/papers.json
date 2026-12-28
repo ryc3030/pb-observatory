@@ -1,7 +1,36 @@
 {
- "updated_at": "2026-12-27T00:52:17.303600+00:00",
- "count": 287,
+ "updated_at": "2026-12-28T01:10:27.774423+00:00",
+ "count": 288,
  "items": [
+  {
+   "id": "oa:W7254823284",
+   "title": "Core with Additaments Exists for Participatory Budgeting",
+   "authors": [
+    "Benjamin Cookson",
+    "Jakob de Raaij",
+    "Nisarg Shah",
+    "Piotr Skowron"
+   ],
+   "venue": "Hexagon",
+   "published_at": "2026-12-26",
+   "doi": null,
+   "url": "https://hexagonmath.org/2612.08642",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "We study participatory budgeting, which involves the selection of costly candidates under a budget when voters have additive utilities. The core can be empty in this setting, but it can be restored by comparing each objection with the selected committee together with one additional candidate, called an additament. We show that, at the Droop quota, every election has a committee in the additament core, in which each v",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Electoral Systems and Political Participation",
+    "Internet Traffic Analysis and Secure E-voting"
+   ],
+   "first_seen": "2026-12-28",
+   "title_ko": "참여예산제를 위한 핵심 및 추가 항목 존재",
+   "_tr_tried": true,
+   "title_ko_mt": "참여 예산제를 위한 핵심 및 추가 항목 존재"
+  },
   {
    "id": "oa:W7254766460",
    "title": "When Does Participation Matter? An Analytical Framework for Examining Citizen Influence, Institutional Design, and Redistributive Outcomes Across the Policy Cycle",

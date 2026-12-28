@@ -1,5 +1,85 @@
 [
  {
+  "key": "news:FIN:6600128d24903a",
+  "date": "2026-12-28",
+  "iso3": "FIN",
+  "type": "뉴스 신호",
+  "label": "핀란드",
+  "text": "참여예산 | 코케마키시, 내년에 다음 항목에 예산을 투입",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KXzhoSE1MbWJtVlZkS3BGME1Xeldqa2pZU0dZV01xMjhuWkdySjdjUTFZT0ZGd1YtWDNVNFZMaXFETzlkd3BCb3UzdHAzbVpkUGlmWkpZQnIzS0ZFQVVTLU5jU2ZfT1FXTDNDd2VQby0?oc=5",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:PRT:5071fe5c0f878f",
+  "date": "2026-12-28",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "알베르카 소방서의 새로운 구급차, 빌라 프랑카 드 시라 주민참여예산에서 831표를 획득",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM1ozVUVoVUpnZ2YwTzFGbHpBRkw2MnpqQ2o0RHZqU1Y2aTlYaURFSkR2WXRyelcyWHdDXzJKbmtLNWUydTdjQXRIQTZTODNUcjEtNDZFU2xPbkhQa3E1bHlocnRIU2dkT1NCOE9sMW9abmR1Wkw2T0ZuYi1SSHpGb1hEMnF0Y2ZCSzBIc0IxZTFfQzlETjBmaFNrQjBmQ0k0WWRnNWdIU1JURDZXTlNfNGZPYV8waTZEdEdoazdINEd3ai1Vc0hRU3p4ZzRyN3M3blZjcUVPdDF3X0MwRUdvWmw2WUNGS2RxcXIzNlQ2dVowYm1Z?oc=5",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:ESP:a75075cfb81f2a",
+  "date": "2026-12-28",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "푸사가수가의 주민참여예산: 서남부 행정구역의 육묘장 운영자들이 장비를 지원받다",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQldTcjFkM1ZIMGl1Ui1ZcnJxbjdFSWszVmx1SW4wSDFlaEcxRDRSRjktOUF4QTE0amVlTm0yUjFYei1TUlZsY3RRTVNfd1RMOG1PMDc4cFVvRkNWTjZXSWllcDJtUG5TNlE3OHU2ME5OUnczN1pnVzNrcVVfVEtNUVViSVNEeVZqUldmMG96X1BOdk5wTDNRTXd5N0lJakwzWmFYQVJkVXdTZldtVm1BeDBhX0NlZ2U3MHZ6U2ZmMVVYQ3VxV1pOOEwzT2J3QQ?oc=5",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:MEX:f9627f8d96ff2a",
+  "date": "2026-12-28",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "모렐리아, 2027년에 주민참여예산을 편성하지 않을 예정",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EWW0yM0dsT2FNLTNyVjd4a2kyYlZvSDM2emxlRGF5OWxyZnRDZXhKcHhvN1lwc0UybjhOYWR4SldCLXY2a1hmeGlaRXRwSGJiS0E?oc=5",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:KOR:c1f1e6932557d6",
+  "date": "2026-12-28",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "의령 주민참여예산 평가 전국 군 단위 '1위'",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTZ2lHakFVVG9JNXNyN1c3VWFVeTZHQkJzNzgxNDRtN1BIR2VwalI5V1lKd0wzOFZsOTctNVJwU1V2MkE3WFJBZktydl8tWkQ1a1FUdFdHbDV3SmpxWUhwTVROYVIwWTF4RkE?oc=5",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:CZE:99e0785ec71f8e",
+  "date": "2026-12-28",
+  "iso3": "CZE",
+  "type": "뉴스 신호",
+  "label": "체코",
+  "text": "예세니크의 주민참여예산: 마을에 유모차 진입로와 무료 공공 화장실이 새로 생길 예정입니다 – 사진 갤러리",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMTZjYzdnaEFFUmtIc1NHUHNuajl6QzY2TmZJY0UwSHY3X3RrcEd0OFQ0bmxrRFo5WktLNmtQOHFydUZka1BuSHlvM2M0d3NVNll2NUItZEVzY01BZ0E2ME56MU9mQUt0TE1WOUVoTkVtRWNyMGluS2lWUXZNZ0thbkJBTnpQSVdhMTVZNGcxdFRXd0hTNmJQZ2c3bmhBUDlyUEk1RDRDY1BuOFJYbHRiaW5tNm1JRWNmNzAwZHRxUlFPa05BZzA3MEdDLUVJOE5OQVcySGdnejRSZkd1?oc=5",
+  "observed_at": "2026-12-26"
+ },
+ {
+  "key": "paper:oa:W7254823284",
+  "date": "2026-12-28",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Hexagon",
+  "text": "참여예산제를 위한 핵심 및 추가 항목 존재",
+  "url": "https://hexagonmath.org/2612.08642",
+  "observed_at": "2026-12-26"
+ },
+ {
+  "key": "news:SVK:e93d92b094a79a",
+  "date": "2026-12-28",
+  "iso3": "SVK",
+  "type": "뉴스 신호",
+  "label": "슬로바키아",
+  "text": "주민들, 15만 유로가 어디에 쓰일지 결정. '우리가 지역을 만듭니다'라는 슬로건 아래 진행된 주 참여예산 투표에서 25개의 프로젝트 선정",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMTNTbG9vYmhsa2ZSVWw1SUN5NjIwS2liVDJiUVgyTl9RR01xLTlITjYtZmltcWdiS0s5LTByQm1sZUlmQUd3bEJqenJkZ19oV21pdXk5WnR0Q3FNTUd4WktJbWhsZ3dVTm5XTnNKenRONGptdEllVmh0TjB0M2xNVmpnWktDU0pxY3FiWlZEaTNDNm5LcndXR1BtZGEwNTJBU0FzNjhrV1VlSnpPQV9SdWRrRTYtNGloWHV4RmtIaUJ1Y2diRGxOUU9YV2ctV3pVWVA3a3lzUk5fTEZudEpFQVB2S1RfUkQ2ZWlYcnd1aUJXUzg?oc=5",
+  "observed_at": "2026-12-21"
+ },
+ {
   "key": "news:FRA:638ba2a08b4de4",
   "date": "2026-12-27",
   "iso3": "FRA",
