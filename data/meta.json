@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-28T01:10:27.774423+00:00",
+ "updated_at": "2026-12-29T03:43:09.782488+00:00",
  "version": "4.0",
  "counts": {
   "countries": 92,
   "programs": 39,
-  "news": 4143,
+  "news": 4188,
   "papers": 288,
-  "ledger": 504,
-  "news_added_today": 43,
+  "ledger": 515,
+  "news_added_today": 66,
   "cases": 240,
   "elections": 851
  }

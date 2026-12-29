@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T01:10:27.774423+00:00",
+ "updated_at": "2026-12-29T03:43:09.782488+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-28T01:10:27.774423+00:00",
+    "checked_at": "2026-12-29T03:43:09.782488+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -1039,13 +1039,19 @@
    ],
    "related_news": [
     {
+     "title": "수년간의 기다림 끝에 지방자치단체, 참여예산으로 로사리오(Rosario) 인근 50번가를 건설",
+     "date": "2026-12-28",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNW9YQTZEUTNIbk1HWU1zNXNyU2l2Z25hdzhldGk0d3VPV3hzSlNnVndBQy1yR0E0UkRRal9ubHJBLVRtaG1yNUxKMHFjOWJseHRJUFBqbkRwX0ZITFhEaEF5aExIMkJtZkI0TUdGLS1LcmJLaXI4Vm9IVXhmdy1JVDJoZzNsdEloWGtoUW1OSzluS1ozLUZ1OVh2a1cxSFE3VDBleXBrYUc4aXNWellMcDZDcjltZU83bFhaTUpXU3lnWlpVZVlaMjhzQ1dLNDZr?oc=5",
+     "source": "laparadoja.com.mx"
+    },
+    {
      "title": "로사리오 참여예산: 40,000명 이상의 이웃이 이미 투표했으며 12월 10일까지 시간이 있다",
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS3RXdElwUm1aTXNoWjVfOFQ5eFQ4NUxZbUhtTV9hdDRyZDhoWmU2YmxNRHBHb1F1MENtUTVfdDFSUjBVU29jaHlfX3J2Xy05Z3BnZGhQLU5VSFJmUlhHWktvN09fS3hXdlc1QjhoYTZOLU1fM3FoejdnN01fZjN5NnBwRUZRRHdqNUxJbGZ2cVpSWTZ4ZFlVdFRTQjl6QVlaY2RmOVotSXM2SEtTa2xoYW9WbUtiUmtrOVM5NXRqdy1FTzNkSzc2MU5yUWFpTlpKd25pSnFn?oc=5",
      "source": "Rosario la Ciudad"
     }
    ],
-   "latest_signal_date": "2026-11-18"
+   "latest_signal_date": "2026-12-28"
   },
   {
    "id": "ury-montevideo",

@@ -1,5 +1,115 @@
 [
  {
+  "key": "news:KOR:d0016401b31af8",
+  "date": "2026-12-29",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "평택시, 주민참여예산 성과보고회 개최",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iOTk5VEszWWNiUHVqbnVIMzVuWXRCUWhCOEhOQzFwTU0yQThsRnBLNnctZFFXMHJFQ090aHk2RnBUZ28wN3NhY29KTUlDYzFHT2dzX0pRTF8zTGlSS1lpSVdGRzMxejNBODRqNlVB?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "news:FRA:fbcd8ab25a77bb",
+  "date": "2026-12-29",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "새로운 공식이 시작되는 시점에 앙제시의 참여예산은 약속을 모두 지켰습니까?",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYm1ialQ0Z0VicUNfcFJ1d09Ta2ZwTDdkMHhkVkNIQmxJSGZxRWR5eUN0X1o5bkNzV3UwNVdPUmZsZ3MyaDJHak54aXh0enpPNGtfaHhJeVhfRlVLb1M5dHcyeHJ4WUEwbHhqYnFITDVQVGw1S0VuVnFIME5GcktFN1RpZ0hnbllKbUNSelUzV21mNjlEdG9VeVpwS1pjbElJWTVuNWhHSDN3a2xDb3N1dUoxeTFYR3Q3NUUycTVBcGUzUEV2SEptVTdWemNsbmlmdC1SVThvMnNFemd6Y3pVWTFYRlJRZDdVWmgzUE9nV053RlJMN29mRmM3ZEVVN0E?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:DEU:7ad2f13d1394c6",
+  "date": "2026-12-29",
+  "iso3": "DEU",
+  "type": "뉴스 신호",
+  "label": "독일",
+  "text": "시민예산 Angermünde: 공원 벤치와 속도 표시기, 2027년에도 시민들이 원하는 것",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMmw5LXdSQnFXTVJDNl9MQ1Z2N2JEd0VQZFRoR0lyeFRCamdIczduZzhGcDNwd08xZ2d0R2N0NEZNTVlDLWlCTDBScmFBVHAyM3FJWHFaQUpaZzk2cUo0aDZxMzRoUU1fX1U1Vi1zSkFDUl8yekRTeHZQTk9EME10bjlKVVNJTklqMEpxaHFnYXl1Nk9yT3ozcTlGem9kUGphbXVJdzM3TWRPeFlSbF8tWmJMWk1Rb1NHRlZKMFAzMHJTWkM0OUZrNlQwaU9kd2JCSjBOdWJDWlh3Z25BemxNMTZlQQ?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "reported:IRL:2026-12-29",
+  "date": "2026-12-29",
+  "iso3": "IRL",
+  "type": "보도 확인",
+  "label": "아일랜드",
+  "text": "아일랜드: 최근 6개월 보도로 참여예산 운영 확인 — Galway City West Community 참여예산 프로젝트 투표 개시",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDk4Z01LMU91SWZDX3ZRWE95V2NsbkJqelYyQVRUTWhFcHgxUi1lekJVaE9VYktmS3ZJWnV4a0JzaTVRMld3U0lqTVk0TzBYd09VTnNqazlXR2tJbDc2Tkk1UEhJX1J2TVhYbTJBcDM1ZDM0aW9MRnIxdG9PZFVsc3NKY0FGWkE1aXRYclhGRzJGb2JqZFVaSGY0QVlUZzRMR295YkRQcUhRalh0clFwRm5HdEgtUGdKcUxHQTVWOUZQd0FQR09jVA?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:IRL:dcce05148f3d94",
+  "date": "2026-12-29",
+  "iso3": "IRL",
+  "type": "뉴스 신호",
+  "label": "아일랜드",
+  "text": "Galway City West Community 참여예산 프로젝트 투표 개시",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDk4Z01LMU91SWZDX3ZRWE95V2NsbkJqelYyQVRUTWhFcHgxUi1lekJVaE9VYktmS3ZJWnV4a0JzaTVRMld3U0lqTVk0TzBYd09VTnNqazlXR2tJbDc2Tkk1UEhJX1J2TVhYbTJBcDM1ZDM0aW9MRnIxdG9PZFVsc3NKY0FGWkE1aXRYclhGRzJGb2JqZFVaSGY0QVlUZzRMR295YkRQcUhRalh0clFwRm5HdEgtUGdKcUxHQTVWOUZQd0FQR09jVA?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:LVA:899ff09a127738",
+  "date": "2026-12-29",
+  "iso3": "LVA",
+  "type": "뉴스 신호",
+  "label": "라트비아",
+  "text": "Preiļi 카운티 자치단체, 2027년 참여예산 프로젝트 계획을 승인",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3lzQnZlQVVFeGhyRzFBNlRMc0xiNjBSa3FSQ2xCZ0JNMDgwVkhYcE5icU10cWtiRHV4M21wYkpaUnI3anJ2eXNkQmx3aV9sZ3Z2bkF1SUtIcVJCWkZYa1FZYnAwaFJRai1PUlNtLWtDSUNEc1NDTlNlQ0lOTUpablJ1a2RMaWZpNmxnaHYzbXhVRTF6TkhiRGVpTXZCVElqREQ2d0Uxa2Y2QVRLcTN2ZExIdldBY0lscks1cVNCb2IxTFE?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:POL:83dd37158d7cff",
+  "date": "2026-12-29",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "Lubawka 2027 참여예산 - 프로젝트 제출",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrQVJ3bjFBVjRJNWxESDJDQzBHQ3ZZZXdwdGRRVGF0MEx5YzloeEFBaHNmTy1NM3BINThlRHJmOVZCYTltQzNKa1RnLVAtOVFjVm5aNlVxYVNFd2c3VzNROGEteUgwNEdXc0xkZExrVHpUZm80?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:ESP:d24d6741feca71",
+  "date": "2026-12-29",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "Cajicá, 참여예산을 통해 \"Buena Suerte\" 부문에 213m 규모의 플랫폼을 개설",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMG5NNHVscGs5Q1k3ZnFTLWNPazZ2WnVfZjhjcmtWT3AwMi1yMWV2WHE1V3drYnBOdFBtaE03c1FOamhOY2FZbV9hbVIyNUo0bUhlUzh2V3RGTV9WVnpjSmhFSlJjZTdDZjE1dk1kM0pnNllGMUhQcjAzRWg2WHAyeUUtdmJsMTk4RUczeUowM21pRFgyNW1MRlpBTk9vc3dRc285X3V1Y0d5WFozZzFWTVFaMVUzUFlRSk93aG0wWjI3dw?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:ARG:75f162d54292f1",
+  "date": "2026-12-29",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "수년간의 기다림 끝에 지방자치단체, 참여예산으로 로사리오(Rosario) 인근 50번가를 건설",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNW9YQTZEUTNIbk1HWU1zNXNyU2l2Z25hdzhldGk0d3VPV3hzSlNnVndBQy1yR0E0UkRRal9ubHJBLVRtaG1yNUxKMHFjOWJseHRJUFBqbkRwX0ZITFhEaEF5aExIMkJtZkI0TUdGLS1LcmJLaXI4Vm9IVXhmdy1JVDJoZzNsdEloWGtoUW1OSzluS1ozLUZ1OVh2a1cxSFE3VDBleXBrYUc4aXNWellMcDZDcjltZU83bFhaTUpXU3lnWlpVZVlaMjhzQ1dLNDZr?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:MEX:69aaf3783678fd",
+  "date": "2026-12-29",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "모렐리아의 참여예산, 3년간의 지연과 자원 부족을 누적",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVDB3bGozSG1vUXZ6dkpaVnlLRGVNZlI1Qk5WZkpHT2ZLbzE5WkR4SWpGdUFzTzdzQ3pwTnBCX1MxT0l1dEtmZ2phMTBKZTVsRGFVVmhrQXRhR052S21kbUh2NGJ0Sm5COFI2bVpMWUdvRXVfLWRPelpxaDItTTlnV055ajVsb1NEQldzRGRBR3hfVHlGRkdXWDFSekpTMG9zOFREVVREWllwN01BSnhOY054M1pmMkMzNGJCTU1EZ0FTNTZwcDNtRWxyckdpYWpJ?oc=5",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "news:SVK:74f7afe06b175b",
+  "date": "2026-12-29",
+  "iso3": "SVK",
+  "type": "뉴스 신호",
+  "label": "슬로바키아",
+  "text": "주민들, 150,000유로가 어디로 갈지 결정. Tvoríme kraj 카운티 참여예산 투표에서 25개 프로젝트 성공",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbmFnby1qcFc0YlRMQzRVWHBEa0N4c2NIbW8tNDJoZlFCZWZtZHBubC1leVpQemZPQnZKcUNGdi0tblRZTm54Rml2UzdMUmpSb0Z6VS1Lc3N2ZF81TGZHU0NEYXV5M2tYYi04TURNQV9Edm9qV3RoTFduWWtlQ2YxRm9wTS13TFFDZWdhdDk1YVotVW85LXV5NG40VC1tTmFHbmhLUDUxQUpzaW9lTGtrSlRJNUhkRWE4SmxJNy16bkR0N3ZpbzkxcloyempFV09MZTl5MFhyZDZXN1Z4LUE?oc=5",
+  "observed_at": "2026-12-23"
+ },
+ {
   "key": "news:FIN:6600128d24903a",
   "date": "2026-12-28",
   "iso3": "FIN",
