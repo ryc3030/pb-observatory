@@ -1,5 +1,115 @@
 [
  {
+  "key": "news:KOR:78e0f53ffd2336",
+  "date": "2026-12-30",
+  "iso3": "KOR",
+  "type": "뉴스 신호",
+  "label": "대한민국",
+  "text": "대구 군위군, 적극행정 5개 사례 발굴...주민참여예산 평가도 2년 만에 ‘최고등급’",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nRXJadUVqLXhVN1VkcGFqN2F3bFlXVlMxX25iNVRRTVJnTm1ISG9aRFdROHBXU045OG1iaWtmVFNNa2thNXhqOURBaTJ4am0takQwRlZaY2xXUXpVcDhlV3RqdXU3RFBqMkpZ?oc=5",
+  "observed_at": "2026-12-30"
+ },
+ {
+  "key": "news:POL:1b42d5ff08ce41",
+  "date": "2026-12-30",
+  "iso3": "POL",
+  "type": "뉴스 신호",
+  "label": "폴란드",
+  "text": "새로운 규정에 따른 Rzeszów 시민예산. 의원들, 변경 사항을 수락 • 뉴스",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGRhNFhzYWg3dHlCMGxlaDAxRE9TVjdKcmtPLS1sX3BjYk43VGt0MDJsd3BnTFVjT05MX1lra1JHX1VEUFFiXzdqS0libjJSNUg4NTdPalZORGttRWswQS1jS29ERWdCc1NjcWlNbS1rSzMycFdiWkJZWXg2R184eHZjYUZKTmZTOXlZOEdfWXlOZk9oOXpmVjdmYXlneEpYOUpiT0F3?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "news:ESP:04950237f194bc",
+  "date": "2026-12-30",
+  "iso3": "ESP",
+  "type": "뉴스 신호",
+  "label": "스페인",
+  "text": "PP는 참여예산의 100,000유로가 Entenza를 다시 표면화하는 데 충분하지 않을 수도 있음을 나타낸다",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTDc5ZW84ZFAtOXNISWVpazJCNkpUT1RoQUM3RjJYSjZ2V3FrVExUcVhWdkJKeHFFYmRNUmlUZzNka0F2N1VuNTNHR084bjBsOUVlRUdlSGt1WV9UVTJRZU1xajlub1pwWHM3c0ZyTWxJRUNUQk4wTmdjZS10S0xJRjVOdkVTdkFzOUticXdKS0xYV2VnY1plZkNvNmtBTjlvUzYzV2xNcXFDNGNWMGZ1bEZUeVYyTXc4TjFERmpFNGxxbmczRHFDU05OdTdReXBHbDFfYTQyNGh3Q2NiTzE3eldOeG83SVY3aWJ6T25YQnZyLTh2?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "news:ARG:83bc0a0d70c728",
+  "date": "2026-12-30",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "지방자치단체, 참여예산으로 로사리오 인근 50번가 건설",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QY0UxYUU2RGtsYVE3amFEdUhsUm5sRWc1b3BKWGlRZlhGWVUxOVE2VVJ0NHlGZk1Ucy1jQW5EeWxTNnFOVExINEhDRk0yWUt2SEZSLTBQN3dkaWFH?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "news:BRA:b0999ce411797f",
+  "date": "2026-12-30",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "포르투알레그리의 2027년 참여예산에서 교육 및 위생이 최우선 과제이다",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNnp4YjVxdm1yTlF4RmxEU0UyTV80TU5rTG9qZ3cwOGNPNS1pSUNHOFNxMDFOeDYzU0NfVU8yd2x0aXBEaEJDUW92TE9xQTZqbmExSVdELVpVa240elh4cHlnRTZQZl83OFIzMl9CSTRPTzdfV1Z4YkhQRWo4bkVGVDBpWEhUYWxjY1NuWVBFYUR0WG54ekZiN01oUXZoSHhUY3hYc2hiX0t3a0hjUU1MaXRleHUtb2VNNWJuNnlUVFZ1TExTM2NkLVhMM0FmaE1nZGFscWlBZFVUSVU5WVZmOHFjdkJGUF9EQVBTaHVB?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "news:MEX:51881958a7fa11",
+  "date": "2026-12-30",
+  "iso3": "MEX",
+  "type": "뉴스 신호",
+  "label": "멕시코",
+  "text": "#쿠아우테목 | 2026년 참여예산 사전 작업 새로운 쿼리가 오고 있어요",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XZ01wUDgwcDA0aHpEaF9KV3M3T3hoamVUcldWcDdCdTZMVldFTnphUlQ0d1FlTVprUmtHVk5IZGoyRUgwNlVCSTJNaw?oc=5",
+  "observed_at": "2026-12-29"
+ },
+ {
+  "key": "paper:doi:10.84213/bxq4gr",
+  "date": "2026-12-30",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "논문",
+  "text": "소규모 지방자치단체를 위한 참여예산 설계: Dömitz의 증거",
+  "url": "https://doi.org/10.84213/bxq4gr",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "paper:doi:10.83842/ajai_artificial_intelligen_48.66266",
+  "date": "2026-12-30",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "논문",
+  "text": "Lilongwe 지역의 커뮤니티 스코어카드 순위에 대한 Shapley 속성: 참여예산 하의 안정성 평가",
+  "url": "https://doi.org/10.83842/ajai_artificial_intelligen_48.66266",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "paper:doi:10.15366/reps2026.12.1.008",
+  "date": "2026-12-30",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Revista Educación, Política y Sociedad",
+  "text": "O papel dos municípios na participação cidadã: uma análise crítica do caso do Orçamento Representative de Coimbra",
+  "url": "https://doi.org/10.15366/reps2026.12.1.008",
+  "observed_at": "2026-12-28"
+ },
+ {
+  "key": "paper:oa:W7255006616",
+  "date": "2026-12-30",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Pesquisa & Debate. Revista do Programa de Estudos Pós-Gradua",
+  "text": "출처로부터 배우기: 브라질과 중국의 주민참여예산제도와 지역사회 개발에 대한 비교 분석: 청두 모델에 대한 고찰",
+  "url": "https://revistas.pucsp.br/index.php/rpe/article/view/79441",
+  "observed_at": "2026-12-27"
+ },
+ {
+  "key": "news:COL:1cce4917e29335",
+  "date": "2026-12-30",
+  "iso3": "COL",
+  "type": "뉴스 신호",
+  "label": "콜롬비아",
+  "text": "참여예산, 시민의 결정을 메데인을 위한 작업, 서비스 및 기회로 전환",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU1NxcUJEdEl6TkVBRGRvbWJ6c2NYdXFjOS1vempnVlRKajduYlhxa2JidXVFRURCSTduZGlIQzVYT0dTOGxqTC1fRGRISGF2TlhoSnZtajdCQmljS1d5Q21LSmlPYjN0eGxrM0V5clN1SE5IWE92LUt4ZjVlM01nMkx0UTRoZDNaM25vMUN1Y2NmWTVpcmllMWZOOXhlM21ZUTAzZ0Q4LUlQa2pWaDRMdnBpNlJTbTlYSkFxUzBZSDlpbzVPMkVaeXhsX1hlNXZkVWhYQTVZeUFQVmxCSjg1VGgyOXBmZE82SWRwMGZsLXRjeFcwZ29NNkRB?oc=5",
+  "observed_at": "2026-12-26"
+ },
+ {
   "key": "news:KOR:d0016401b31af8",
   "date": "2026-12-29",
   "iso3": "KOR",

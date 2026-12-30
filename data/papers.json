@@ -1,7 +1,109 @@
 {
- "updated_at": "2026-12-29T03:43:09.782488+00:00",
- "count": 288,
+ "updated_at": "2026-12-30T01:53:04.676279+00:00",
+ "count": 292,
  "items": [
+  {
+   "id": "doi:10.84213/bxq4gr",
+   "title": "Designing a Participatory Budget for a Small Municipality: Evidence from Dömitz",
+   "authors": [
+    "Philipp Lübbert"
+   ],
+   "venue": "",
+   "published_at": "2026-12-28",
+   "doi": "10.84213/bxq4gr",
+   "url": "https://doi.org/10.84213/bxq4gr",
+   "open_access": false,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "This paper develops an exploratory, survey-informed proposal for introducing participatory budgeting in Dömitz, a small municipality in Mecklenburg-Western Pomerania, Germany. It combines an assessment of local financial and administrative constraints with a self-selected online survey (85 completed responses) containing closed and open questions. Eighty percent of respondents supported introducing a participatory bu",
+   "source": "OpenAlex",
+   "type": "conference-paper",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Local Government Finance and Decentralization",
+    "Electoral Systems and Political Participation"
+   ],
+   "first_seen": "2026-12-30",
+   "title_ko": "소규모 지방자치단체를 위한 참여예산 설계: Dömitz의 증거",
+   "_tr_tried": true,
+   "title_ko_mt": "소규모 지방자치단체를 위한 참여 예산 설계: Dömitz의 증거"
+  },
+  {
+   "id": "doi:10.83842/ajai_artificial_intelligen_48.66266",
+   "title": "Shapley Attribution for Community Scorecard Rankings in Lilongwe District: A Stability Evaluation Under Participatory Budgeting",
+   "authors": [
+    "Chinedu Okafor",
+    "Aisha Bello",
+    "Tunde Samuel Adeyemi"
+   ],
+   "venue": "",
+   "published_at": "2026-12-28",
+   "doi": "10.83842/ajai_artificial_intelligen_48.66266",
+   "url": "https://doi.org/10.83842/ajai_artificial_intelligen_48.66266",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Community scorecards are widely used to rank public services in participatory budgeting, but the rankings they produce are often treated as if they were robust to the choice of aggregation rule. the present analysis evaluates the stability of Shapley-value attribution as a ranking device for community scorecard data in Lilongwe District, Malawi. Because no project dataset was available, the study is a methodological ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Local Government Finance and Decentralization",
+    "Electoral Systems and Political Participation"
+   ],
+   "first_seen": "2026-12-30",
+   "title_ko": "Lilongwe 지역의 커뮤니티 스코어카드 순위에 대한 Shapley 속성: 참여예산 하의 안정성 평가",
+   "_tr_tried": true,
+   "title_ko_mt": "Lilongwe 지역의 커뮤니티 스코어카드 순위에 대한 Shapley 속성: 참여예산 하의 안정성 평가"
+  },
+  {
+   "id": "doi:10.15366/reps2026.12.1.008",
+   "title": "O papel dos municípios na participação cidadã: uma análise crítica do caso do Orçamento Participativo de Coimbra",
+   "authors": [
+    "João Pedro Carvalho Caseiro"
+   ],
+   "venue": "Revista Educación, Política y Sociedad",
+   "published_at": "2026-12-28",
+   "doi": "10.15366/reps2026.12.1.008",
+   "url": "https://doi.org/10.15366/reps2026.12.1.008",
+   "open_access": null,
+   "lang": null,
+   "cited_by": 0,
+   "abstract_snippet": "Os municípios desempenham um papel relevante na promoção da participação cidadã, devido à sua proximidade territorial aos cidadãos. O presente artigo consiste num estudo de caso do município de Coimbra, a partir do Orçamento Participativo (OP). Partindo da relação intrínseca entre educação, participação e desenvolvimento local, sustenta a educação enquanto o principal catalisador de uma participação informada, essenc",
+   "source": "Crossref",
+   "type": "journal-article",
+   "concepts": [],
+   "first_seen": "2026-12-30",
+   "title_ko": "O papel dos municípios na participação cidadã: uma análise crítica do caso do Orçamento Representative de Coimbra",
+   "_tr_tried": true,
+   "title_ko_mt": "O papel dos municípios na participação cidadã: uma análise crítica do caso do Orçamento Representative de Coimbra"
+  },
+  {
+   "id": "oa:W7255006616",
+   "title": "Aprendendo com a Fonte: uma análise comparativa do orçamento participativo e do desenvolvimento comunitário no Brasil e na China : Reflexões sobre o Modelo Chengdu",
+   "authors": [
+    "Ming Zhuang"
+   ],
+   "venue": "Pesquisa & Debate. Revista do Programa de Estudos Pós-Graduados em Economia Política",
+   "published_at": "2026-12-27",
+   "doi": null,
+   "url": "https://revistas.pucsp.br/index.php/rpe/article/view/79441",
+   "open_access": true,
+   "lang": "pt",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory budgeting (PB), pioneered in Porto Alegre, Brazil, in 1989, inspired global democratic innovations but has declined in Brazil since the mid-2010s due to fiscal austerity, budgetary rigidity from laws like the 2016 spending ceiling, and political shifts reducing implementation and participation. In contrast, China adapted PB selectively from the early 2000s, with Chengdu's model (since 2008) achieving ma",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Politics and Society in Latin America",
+    "Public Policy and Governance",
+    "Political Theory and Democracy"
+   ],
+   "first_seen": "2026-12-30",
+   "title_ko": "출처로부터 배우기: 브라질과 중국의 주민참여예산제도와 지역사회 개발에 대한 비교 분석: 청두 모델에 대한 고찰",
+   "_tr_tried": true,
+   "title_ko_mt": "출처로부터 배우기: 브라질과 중국의 주민참여 예산제도와 지역사회 개발에 대한 비교 분석: 청두 모델에 대한 고찰"
+  },
   {
    "id": "oa:W7254823284",
    "title": "Core with Additaments Exists for Participatory Budgeting",

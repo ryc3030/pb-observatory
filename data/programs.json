@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:43:09.782488+00:00",
+ "updated_at": "2026-12-30T01:53:04.676279+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-29T03:43:09.782488+00:00",
+    "checked_at": "2026-12-30T01:53:04.676279+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-28T01:10:27.774423+00:00",
+    "checked_at": "2026-12-30T01:53:04.676279+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -653,6 +653,12 @@
    ],
    "related_news": [
     {
+     "title": "포르투알레그리의 2027년 참여예산에서 교육 및 위생이 최우선 과제이다",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNnp4YjVxdm1yTlF4RmxEU0UyTV80TU5rTG9qZ3cwOGNPNS1pSUNHOFNxMDFOeDYzU0NfVU8yd2x0aXBEaEJDUW92TE9xQTZqbmExSVdELVpVa240elh4cHlnRTZQZl83OFIzMl9CSTRPTzdfV1Z4YkhQRWo4bkVGVDBpWEhUYWxjY1NuWVBFYUR0WG54ekZiN01oUXZoSHhUY3hYc2hiX0t3a0hjUU1MaXRleHUtb2VNNWJuNnlUVFZ1TExTM2NkLVhMM0FmaE1nZGFscWlBZFVUSVU5WVZmOHFjdkJGUF9EQVBTaHVB?oc=5",
+     "source": "Jornal do Comércio"
+    },
+    {
      "title": "포르투알레그리, 2027년 참여예산 자문위원 임명",
      "date": "2026-12-19",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamJJcHRTOTJ2bnVaSTJLU295QlJIcm9VUEc5bzlPWVVkZi1tLU9zQnpZemNJVTdBVGFZSGNDWTRfbzBLdE5zMFFsMzhxT2JDdjVaUkstUi04Q2tIcFNJNWFBSkNkQzROQU1IdG95R1otMThyRG9nbGotOFlCSW1US0c2akMtb1FlSXVUX2d3M05Lbzl0QXJEQXFrTmJJaTI3TENFQ0FIa1owYUFBN1F6Zw?oc=5",
@@ -663,15 +669,9 @@
      "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVtRTRDRm1jdEdReU5Odk1JQURhZmZmQVZMZ0FlLU1wTmxCVXdwVnlvME1MeWlTMlI1STVROFNxREZGY2pjRmZWTWJjdUstTmdSRmRxelEzSTNzRHRxa3VTbHg5VkN0R3FLTUVvNzRWb050eFBVbU14MU9rS0EzTlFSLTN1S1ZEdTMwdjBNV0ktZ255Z2dfdG1B?oc=5",
      "source": "Real News"
-    },
-    {
-     "title": "참여예산제, 포르투알레그리에서 시민 참여 기록을 경신",
-     "date": "2026-12-12",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUzIxdkNVZFVWQW5ucFRZektnMU84REJteHJScHFpamF0MmhFQXFndzRDQWFqRmtJem0xTlBNWGVzRFlJU0ZaRG5WT2tKY0xSMEJvYUE5bnVsQWFPbDZTMUhGa01aQkYxOTJxTjAtZnBpS2sxN1RuX1hDQWZVY3E1U3F0cklOWUxpbEFPUXRpMGUwRXBtNTB3M0l3eUVoc2JBVm9EX2tMNVdWS3pSaE5hUHVqZHY0UVVGbVBZaTlTVndtWEhqRGpFa0luX1Z0RlpSdWV3a3BwSUQ5RFVOTFBDaXNVQm5jYlV1RW92anhTbklYU2PSAfMBQVVfeXFMTVMyMXZDVWRVVkFubnBUWXpLZzFPOERCbXhyUnBxaWphdDJoRUFxZ3c0Q0FhakZrSXptMU5QTVhlc0RZSVNGWkRuVk9rSmNMUjBCb2FBOW51bEFhT2w2UzFIRmtNWkJGMTkycU4wLWZwaUtrMTdUbl9YQ0FmVWNxNVNxdHJJTllMaWxBT1F0aTBlMEVwbTUwdzNJd3lFaHNiQVZvRF9rTDVXVkt6UmhOYVB1amR2NFFVRm1QWWk5U1Z3bVhIakRqRWtJbl9WdEZaUnVld2twcElEOURVTkxQQ2lzVUJuY2JVdUVvdmp4U25JWFNj?oc=5",
-     "source": "G1"
     }
    ],
-   "latest_signal_date": "2026-12-19"
+   "latest_signal_date": "2026-12-29"
   },
   {
    "id": "bra-santa-catarina",
@@ -1039,19 +1039,25 @@
    ],
    "related_news": [
     {
+     "title": "지방자치단체, 참여예산으로 로사리오 인근 50번가 건설",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QY0UxYUU2RGtsYVE3amFEdUhsUm5sRWc1b3BKWGlRZlhGWVUxOVE2VVJ0NHlGZk1Ucy1jQW5EeWxTNnFOVExINEhDRk0yWUt2SEZSLTBQN3dkaWFH?oc=5",
+     "source": "Voz en Red"
+    },
+    {
+     "title": "참여예산으로 로사리오 지역 50번가를 건설",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDQyNE5lOFJrenkxRTRIc1dRVW51aFQ0LW1QYTdwaWpNeEc5OHJGWGxLLUg1OTZ0TDltNTFnUjA4eFd4dUJhdFk1bUVMUVpHdjRFNXdhVTR5OURJX25iMVZjcU94UHBBeG1yS1JBWFRBNHlUYjJuWlZsZHBNNUJuODJlN0tEcDhsVEg4ZXBOUFI2cUNUQmtmd0ttS0podWM?oc=5",
+     "source": "Segundo a Segundo"
+    },
+    {
      "title": "수년간의 기다림 끝에 지방자치단체, 참여예산으로 로사리오(Rosario) 인근 50번가를 건설",
      "date": "2026-12-28",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNW9YQTZEUTNIbk1HWU1zNXNyU2l2Z25hdzhldGk0d3VPV3hzSlNnVndBQy1yR0E0UkRRal9ubHJBLVRtaG1yNUxKMHFjOWJseHRJUFBqbkRwX0ZITFhEaEF5aExIMkJtZkI0TUdGLS1LcmJLaXI4Vm9IVXhmdy1JVDJoZzNsdEloWGtoUW1OSzluS1ozLUZ1OVh2a1cxSFE3VDBleXBrYUc4aXNWellMcDZDcjltZU83bFhaTUpXU3lnWlpVZVlaMjhzQ1dLNDZr?oc=5",
      "source": "laparadoja.com.mx"
-    },
-    {
-     "title": "로사리오 참여예산: 40,000명 이상의 이웃이 이미 투표했으며 12월 10일까지 시간이 있다",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS3RXdElwUm1aTXNoWjVfOFQ5eFQ4NUxZbUhtTV9hdDRyZDhoWmU2YmxNRHBHb1F1MENtUTVfdDFSUjBVU29jaHlfX3J2Xy05Z3BnZGhQLU5VSFJmUlhHWktvN09fS3hXdlc1QjhoYTZOLU1fM3FoejdnN01fZjN5NnBwRUZRRHdqNUxJbGZ2cVpSWTZ4ZFlVdFRTQjl6QVlaY2RmOVotSXM2SEtTa2xoYW9WbUtiUmtrOVM5NXRqdy1FTzNkSzc2MU5yUWFpTlpKd25pSnFn?oc=5",
-     "source": "Rosario la Ciudad"
     }
    ],
-   "latest_signal_date": "2026-12-28"
+   "latest_signal_date": "2026-12-29"
   },
   {
    "id": "ury-montevideo",
