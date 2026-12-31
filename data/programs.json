@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:53:04.676279+00:00",
+ "updated_at": "2026-12-31T01:43:56.350764+00:00",
  "count": 39,
  "items": [
   {
@@ -37,6 +37,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "전남장애인체육회, 순천에 '국민참여예산' 범용휠체어 2대 전달",
+     "date": "2026-12-30",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GdS1kaWE2RG84TEtEVnJfT3B5Wmk5bnNRbElDUDUtY1BidmlaVnhYenctU1ZUcEMtbWRXaHR0YkRyNjd6WFNUdWZQWGF4amFOdFRLbTlEQS1JenZTRTh2eHNjcUZMMEE?oc=5",
+     "source": "이로운넷"
+    },
+    {
      "title": "울산항만공사, 국민소통 성과 및 내년 국민참여예산 발굴 결과 공유",
      "date": "2026-12-04",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RT1J2U3RoalBaTUlBck1CVWpNVGhoVFQyemQ2WXczR1pXS2FQckRLRnB1c09KREZGTVNlWFduRHRyX2J3UWRwVWV6TjlmMlItS0dNWmZUMWd4bzFTTDJyZkR0dzl4Q3ZTNEdHekZn?oc=5",
@@ -47,15 +53,9 @@
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdVI2WTlDSzBUb21uaTNMNWtlS1NyOTJJcWxSRk5KWFJoemFRSDk4ZmxTOUpveHlaT1ZxWURoeVAxMzdRR0dJcmJSTkJ2bUR1VlJ0T3ptcjdrUkNQWVktaWptQVo2WEN6RUdNS0hR?oc=5",
      "source": "투어코리아"
-    },
-    {
-     "title": "울산항만공사, 2027년 국민참여예산 3건 선정…총 2억300만원",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Q0lrLUVkbGMyME9nTk1JRXY1b3I5OE9kUWFhNS1CYVNnZmtpeGdRUl9GaVd1bVQ4LUV2UmZrYlpnX3oyQkhoNy1WY0ZXYV9jMGZOTXhUOG9oR2UwU00wYy1XVTZVSDlJeVUwVUZ1Qks?oc=5",
-     "source": "Dosya Haber"
     }
    ],
-   "latest_signal_date": "2026-12-04"
+   "latest_signal_date": "2026-12-30"
   },
   {
    "id": "kor-seoul-pb",
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2026-12-30T01:53:04.676279+00:00",
+    "checked_at": "2026-12-31T01:43:56.350764+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2026-12-30T01:53:04.676279+00:00",
+    "checked_at": "2026-12-31T01:43:56.350764+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -406,6 +406,12 @@
    ],
    "related_news": [
     {
+     "title": "2027년 참여예산 개시 회의 – 17구 파리 17구 시청",
+     "date": "2026-12-30",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLVZxcDh1NlZlMG5mNWhLaXFacHctVUhHWHpGNzQwNkgwb29tdmVWaG81QThSOVdYb25Vb3AtRjNoYUh5amtNTm5mYVMtMTVNbkt5ek1JcHZpM2NwWmZiV1pLXzFweVUyd3RsMG15Yl9rY1VTTXRfdTNLT01wS2RXS05zclFUNlR2M3hDcTNRa3pjVnF1MWRRNTVXWUl1Xzdfcm9fTXNxSjNDd2RRZF9iLXNLMXpJRlFpNzNfcU53d0xDekx3OHhPTDVkSENOSUJNc0VCRGRWZzdfeTBETDhXaVc3b1lPaG1YU0RJb3VuYw?oc=5",
+     "source": "Unidivers"
+    },
+    {
      "title": "파리 시민참여예산: 1월 28일 마감 전에 프로젝트를 제출하는 방법",
      "date": "2026-12-17",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWdvb25DeVRtRmdRMGl1UUxSR0hfODI4bExCUHE3Ym5BWW4yQ1lybFY4ZnFSYm1ONXpMMm9aS1lTUThqRlV5RE9JZXNqM1p0YVRJODNGSjBRbmtyYWdNZTRxWWlJQ0xnN2g5cEYzOHdnd0NrT1BPbDlIeG5Oemc1VEVPSl9KazByWVZV?oc=5",
@@ -416,15 +422,9 @@
      "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOFl3Ujdjd05uOFZLV0hRcVBqZGxPOUdIQUZWYkRBOTZSbWVtNHBkamp5aFcxdjZBcTFBS0k3OWprV1ZRZzZSX3Q2VEh5SkNDYXRDQU44dWRIS1F6WGNNb0RCeGRfRUpnZnFuQld6N3F4aWNvSXJCOWllUmIyM2RwWTROcVAxd0cwZUJrQ2FjWEZfNkRRajRPd2tyUDhLVnU2U3RkLU9GZ1ZIeWhhbFdZQmlRbkxLenBGQ3hlb29ZNXBES19HMWN2VzZ1bEcwaEJocVpHTE5hR2FRdw?oc=5",
      "source": "Unidivers"
-    },
-    {
-     "title": "아이디어 워크숍 1 - 참여예산 - 파리 17구 시청사 17구 시청 - 2027년 1월 13일",
-     "date": "2026-12-08",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXNJQS1RQWJoUk8tQThyRG8xZko3enlFYkdLMjNtb21xcWNsdUdXSjdlU3pOYlpWVVVSY2c5cmE2UDJyV2U0d19JV1BDTmc3Q1Y1VVFacml4eU9BQnRHR1JjNm0wbFdRb19MVGZuX0V4WU56RlVxVzg1M3F0VUJ1RGozQkNQcHlTZ0tOeVNVcnRadDlwTFROdEVBekZyaGpyWmJOR25EcGxFU1EtclpvSFdodEIxMXRlWkpVQWlxamhnTGRJVHpjYWVDcXE1RGdPdWJjWGFkcWZmWHV0?oc=5",
-     "source": "Unidivers"
     }
    ],
-   "latest_signal_date": "2026-12-17"
+   "latest_signal_date": "2026-12-30"
   },
   {
    "id": "esp-madrid-decide",
@@ -750,6 +750,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "참여예산: 87개 프로젝트 중 6개만 CDMX 원주민 마을에서 건설 중",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEZJVFRKTmtGWjRteC1kQ3JiRll3MlpCRGhhbDlzaGFKMlZtRHJTaTVfdUhqc25xS2NzOGFzT3R3d1dsempDQ2VFY0xxN29peXhBbHpUVG1iVFBHV3NRVUtiV2p1STRKLXdWbmFlSWVxRVdMV3pNYXhra2JsQlJhaFNIVUtVOW94?oc=5",
+     "source": "Diario 24 Horas"
+    },
+    {
      "title": "IECM은 원주민 및 인근 지역의 참여예산 2026 프로젝트 진행 상황을 모니터링",
      "date": "2026-12-24",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDEyVDFpYms0MGsxVnMxRHRLUXg1RFNDUGlsZGZXaG4zXzhGalZOR2RQSXMyWFh4akR6VDhQcnhpTVlGeWtMbEJBaGRxSElTUU5DYU9CbTFIWUxTLU9BaldhVm1uRFVBcFl5NWs1ZHpUZDVNZ0g2YXk1RzlNOUdVZmdLQWk0aUxNQ2lNUVkyaklGVzhYYmo3QjAtUF9kMFByOGwtdGRDWHc3NHZiY1hoM09tTzlpOUxjV2g1OGpaUURlSm9hRURHWHNmWXJjVVNHQ3B4Y3BTUVk?oc=5",
@@ -760,12 +766,6 @@
      "date": "2026-12-24",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSnFDUW1zazlLUnhaUEUwclM1ZEprMlctRFVUczJFaENQODFaTGpiSmJ3OENVcEg0RWg1UkFSeE5yVkZySjBMdEgxM1VGenVxRkVhN0N1aWlMMFYxMlhPQUtkaHMtLVdoUkZIX01YdVZYUDlxNUZDbzZrRHhBRkY5M1RHbGh4QkY2T0gxaGE3M1k4c3hnN0M2UHhBNlFmb0NCWFVOVFBnUkRMWVpjS0gwc3NxTFZMekJHMDVVOUJNSDE3azlGa3JBQldPWVgzaU95U0gwb0xudU5tQQ?oc=5",
      "source": "La Crónica de Hoy"
-    },
-    {
-     "title": "IECM은 원주민 및 인근 지역의 참여예산 2026 프로젝트 진행 상황을 모니터링",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclZuLWNHVzdzcThYdFczd0tKUDFUMVVlRllzOVNYNUwwTmpNeWdtaDNpVTNmdUE3OUpwNXBDN2liNXVEZnhDQ2FoaU5tZmdGdWtzN21fT2tYb3dqZUNWejRaWWZZSzFWenRJYTZEY3RfaW9BcWxmam9mWWZWNm1RdWEyUWktWVBDdWhvUGhxUXdrZnFZeFJ1N1N6UnpqODkway1jOUtvOGljMV81bGxDQ3JzblNtMFRDWEdMX3lYS1NxaF9FTUlEN05n?oc=5",
-     "source": "IECM"
     }
    ],
    "latest_signal_date": "2026-12-24"

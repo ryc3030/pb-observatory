@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T01:53:04.676279+00:00",
- "count": 292,
+ "updated_at": "2026-12-31T01:43:56.350764+00:00",
+ "count": 295,
  "items": [
   {
    "id": "doi:10.84213/bxq4gr",
@@ -12,7 +12,7 @@
    "published_at": "2026-12-28",
    "doi": "10.84213/bxq4gr",
    "url": "https://doi.org/10.84213/bxq4gr",
-   "open_access": false,
+   "open_access": true,
    "lang": "en",
    "cited_by": 0,
    "abstract_snippet": "This paper develops an exploratory, survey-informed proposal for introducing participatory budgeting in Dömitz, a small municipality in Mecklenburg-Western Pomerania, Germany. It combines an assessment of local financial and administrative constraints with a self-selected online survey (85 completed responses) containing closed and open questions. Eighty percent of respondents supported introducing a participatory bu",
@@ -62,17 +62,21 @@
    "authors": [
     "João Pedro Carvalho Caseiro"
    ],
-   "venue": "Revista Educación, Política y Sociedad",
+   "venue": "Revista Educación Política y Sociedad",
    "published_at": "2026-12-28",
    "doi": "10.15366/reps2026.12.1.008",
    "url": "https://doi.org/10.15366/reps2026.12.1.008",
-   "open_access": null,
-   "lang": null,
+   "open_access": true,
+   "lang": "pt",
    "cited_by": 0,
    "abstract_snippet": "Os municípios desempenham um papel relevante na promoção da participação cidadã, devido à sua proximidade territorial aos cidadãos. O presente artigo consiste num estudo de caso do município de Coimbra, a partir do Orçamento Participativo (OP). Partindo da relação intrínseca entre educação, participação e desenvolvimento local, sustenta a educação enquanto o principal catalisador de uma participação informada, essenc",
-   "source": "Crossref",
-   "type": "journal-article",
-   "concepts": [],
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Local Governance and Planning",
+    "Public Policy and Governance"
+   ],
    "first_seen": "2026-12-30",
    "title_ko": "O papel dos municípios na participação cidadã: uma análise crítica do caso do Orçamento Representative de Coimbra",
    "_tr_tried": true,
@@ -356,7 +360,7 @@
    "url": "https://doi.org/10.7777/jiemar.v7i3.779",
    "open_access": true,
    "lang": "id",
-   "cited_by": 0,
+   "cited_by": 2,
    "abstract_snippet": "Kompleksitas ancaman perubahan iklim dan krisis lintas batas menuntut transformasi paradigma administrasi publik agar layanan dasar masyarakat tetap berjalan optimal dan adaptif. Penelitian ini bertujuan untuk menganalisis pengaruh Climate and Disaster Resilience Governance (CDRG), Transboundary Crisis Management Capacity (TCMC), E-Participatory Budgeting (EPB), dan Public Service Co-production (PSC) terhadap Kinerja",
    "source": "OpenAlex",
    "type": "article",
@@ -382,7 +386,7 @@
    "url": "https://doi.org/10.7777/jiemar.v7i1.777",
    "open_access": true,
    "lang": "id",
-   "cited_by": 0,
+   "cited_by": 2,
    "abstract_snippet": "Penelitian ini bertujuan untuk menganalisis pengaruh Open Budgeting & Transparansi Fiskal Digital, Participatory Budgeting, Budgetary Slack, dan Performance-Based Budgeting terhadap Indeks Kepuasan Masyarakat (IKM) pada pemerintah daerah di Indonesia, serta mengeksplorasi dinamika kelembagaan yang melatarbelakanginya. Metode yang digunakan adalah sequential explanatory mixed methods, yang diawali dengan survei kuanti",
    "source": "OpenAlex",
    "type": "article",
@@ -395,6 +399,32 @@
    "title_ko": "예산 편성 개혁을 통한 공공 서비스 만족도 제고: 인도네시아 지방 정부에서 예산 여유를 저해 요인으로 한 디지털 기반 공개 예산 편성, 참여예산, 성과 기반 예산 편성의 영향",
    "_tr_tried": true,
    "title_ko_mt": "예산 편성 개혁을 통한 공공 서비스 만족도 제고: 인도네시아 지방 정부에서 예산 여유를 저해 요인으로 한 디지털 기반 공개 예산 편성, 참여형 예산 편성, 성과 기반 예산 편성의 영향"
+  },
+  {
+   "id": "oa:W7255006058",
+   "title": "Инициативное бюджетирование и территориальное общественное самоуправление в малых и средних городах России: институциональные барьеры гражданского участия",
+   "authors": [
+    "Кулажников Вадим Владимирович"
+   ],
+   "venue": "Moscow Journal of Sociological and Political Sciences",
+   "published_at": "2026-12-20",
+   "doi": null,
+   "url": "https://soc.mnauk.ru/article/b5e868b3-68ce-4f4f-802d-f676614fa4b0",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory (initiative) budgeting and territorial community self-government (TOS) are treated as channels of civic participation at the local level, yet the barriers that researchers find in them differ in nature and in the level of government that sets them. This targeted narrative review covers thirteen Russian and international studies published in 2017–2025 and sorts the barriers into three layers: access (who",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Local Governance and Planning",
+    "Local Government Finance and Decentralization",
+    "Legal and Policy Issues"
+   ],
+   "first_seen": "2026-12-31",
+   "title_ko": "инициативное буджетирование и tериториальное обчественное самоуправление в малых и средних городах России: 연구소는 гражданского участия",
+   "_tr_tried": true,
+   "title_ko_mt": "инициативное буджетирование и tериториальное обчественное самоуправление в малых и средних городах России: 연구소는 гражданского участия"
   },
   {
    "id": "doi:10.17605/osf.io/tyvmx",
@@ -3068,6 +3098,59 @@
    "title_ko": "초코주 키브도 시의 지역사회 공공사업 우선순위 결정을 위한 협력적 거버넌스 플랫폼 설계",
    "_tr_tried": true,
    "title_ko_mt": "초코주 키브도 시의 지역사회 공공사업 우선순위 결정을 위한 협력적 거버넌스 플랫폼 설계"
+  },
+  {
+   "id": "oa:W7255111094",
+   "title": "El presupuesto participativo de Madrid: ¿justicia ambiental y equidad social?",
+   "authors": [
+    "Carmen Pineda Nebot"
+   ],
+   "venue": "Disjuntiva. Crítica de les Ciències Socials",
+   "published_at": "2026-07-08",
+   "doi": null,
+   "url": "https://disjuntiva.ua.es/article/view/32617",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "Participatory budgeting, despite all the difficulties encountered in its implementation, remains one of the most widely recognised, award-winning, widely used and rapidly expanding participatory innovations worldwide. Throughout this time, experts have highlighted its enormous potential to benefit and transform development challenges, particularly those relating to raising public awareness, social inclusion, the envi",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Urban Planning and Governance",
+    "Political Theory and Democracy",
+    "Local Governance and Planning"
+   ],
+   "first_seen": "2026-12-31",
+   "title_ko": "마드리드의 참여예산: 환경 정의와 사회적 형평성?",
+   "_tr_tried": true,
+   "title_ko_mt": "마드리드의 참여 예산: 환경 정의와 사회적 형평성?"
+  },
+  {
+   "id": "oa:W7255115916",
+   "title": "De la deliberación al clic: presupuesto participativo y fortalecimiento comunitario en contextos locales",
+   "authors": [
+    "Sergio López Ronda",
+    "Inés Gil-Jaurena"
+   ],
+   "venue": "Disjuntiva. Crítica de les Ciències Socials",
+   "published_at": "2026-07-08",
+   "doi": null,
+   "url": "https://disjuntiva.ua.es/article/view/32602",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "This article analyzes the impact of participatory budgeting on community empowerment through a longitudinal study conducted in the municipality of Elche (Alicante, Spain), a city where two models of participatory budgeting can be observed in two distinct phases: an initial participatory model in which the creation of spaces for deliberation plays an important role; and a more recent instrumentalist model in which the",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Political Theory and Democracy",
+    "Politics and Society in Latin America",
+    "Public Policy and Governance"
+   ],
+   "first_seen": "2026-12-31",
+   "title_ko": "심의에서 클릭까지: 지역적 맥락에서 참여예산과 지역사회 강화",
+   "_tr_tried": true,
+   "title_ko_mt": "심의에서 클릭까지: 지역적 맥락에서 참여예산과 지역사회 강화"
   },
   {
    "id": "doi:10.32870/rc.vi8.179",
