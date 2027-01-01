@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-31T01:43:56.350764+00:00",
- "count": 295,
+ "updated_at": "2027-01-01T01:55:17.072748+00:00",
+ "count": 296,
  "items": [
+  {
+   "id": "doi:10.30890/2567-5273.2026-48-03-051",
+   "title": "DIGITAL PARTICIPATION TOOLS IN CONTEMPORARY URBAN POLICY",
+   "authors": [
+    "Iuliia Baieva"
+   ],
+   "venue": "Modern engineering and innovative technologies",
+   "published_at": "2026-12-31",
+   "doi": "10.30890/2567-5273.2026-48-03-051",
+   "url": "https://doi.org/10.30890/2567-5273.2026-48-03-051",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Purpose. This conceptual paper examines how digital participation can be assessed in urban policy without confusing platform activity with democratic influence. Methods. A targeted reading of institutional guidance, participation theory and Ukrainian legislation is used to distinguish the functions of petitions, consultations and participatory budgeting. The proposed framework is analytical rather than a statistical ",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "E-Government and Public Services",
+    "Smart Cities and Technologies",
+    "Local Governance and Planning"
+   ],
+   "first_seen": "2027-01-01",
+   "title_ko": "현대 도시 정책의 디지털 참여 도구",
+   "_tr_tried": true,
+   "title_ko_mt": "현대 도시 정책의 디지털 참여 도구"
+  },
   {
    "id": "doi:10.84213/bxq4gr",
    "title": "Designing a Participatory Budget for a Small Municipality: Evidence from Dömitz",
