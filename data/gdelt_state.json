@@ -1,8 +1,17 @@
 {
- "last_attempt": "2026-12-31T11:36:15.318198+00:00",
+ "last_attempt": "2027-01-01T11:51:49.836960+00:00",
  "last_success": "2026-12-29T11:41:10.200572+00:00",
- "fails_in_row": 2,
+ "fails_in_row": 3,
  "history": [
+  {
+   "at": "2027-01-01T11:51:49.836960+00:00",
+   "ok": false,
+   "days": 4,
+   "route": "직접",
+   "fetched": 0,
+   "added": 0,
+   "error": "HTTP 429"
+  },
   {
    "at": "2026-12-31T11:36:15.318198+00:00",
    "ok": false,
@@ -263,15 +272,6 @@
    "fetched": 4,
    "added": 1,
    "error": null
-  },
-  {
-   "at": "2026-12-01T21:57:53.199123+00:00",
-   "ok": false,
-   "days": 9,
-   "route": "직접",
-   "fetched": 0,
-   "added": 0,
-   "error": "HTTP 429"
   }
  ]
 }
