@@ -1,7 +1,175 @@
 {
- "updated_at": "2027-01-01T01:55:17.072748+00:00",
+ "updated_at": "2027-01-02T01:59:30.487676+00:00",
  "count": 1500,
  "items": [
+  {
+   "id": "a8ba9be3db077e",
+   "title": "Sautron : 15 000 euros pour les projets des habitants, un nouveau budget participatif en 2027",
+   "title_ko": "소트롱: 주민 프로젝트에 15,000유로, 2027년 새로운 주민참여예산제",
+   "lang": "fr",
+   "source": "https://infos-media-nantes.fr/",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3pDbm5XYzhzVjRQSWRRZDZpbXFqMEJvV1ZtZFJNeHlqS0p4TGdtQnEtbW5JZWpRU0tMOWFSSThwTVFEODA2LS1pdVNPR2Y4N05FUmRBQTRWODRnUnF1dzFSQkdyZGR2bXdaMkZFc2hwZk5rTV92a1p4RnZ3cWdablBsN0toWHhYcHl3?oc=5",
+   "source_url": "https://infos-media-nantes.fr",
+   "gl": "FR",
+   "default_iso": null,
+   "published_at": "2027-01-01T21:24:56+00:00",
+   "country_iso3": "FRA",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "소트롱: 주민 프로젝트에 15,000유로, 2027년 새로운 주민참여예산제",
+   "story": "a8ba9be3db077e",
+   "story_n": 1
+  },
+  {
+   "id": "fa4e831476a927",
+   "title": "São Brás de Alportel chooses to renovate sports field in the Participatory Budget.",
+   "title_ko": "상브라스지알포르텔(São Brás de Alportel)은 주민참여예산으로 스포츠 경기장을 개보수하기로 결정",
+   "lang": "en",
+   "source": "Sul Informação",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFZodlJMUWRjanlPaDcycVdXaW5MLTYySjROX0dCeElqV285TnQ5RE9oakhHakoxZGk2a0hVVWo0NEpSV1o2eDFEc2xQT0tKdHlEX09tUVRseW5XN0s4ZXJJMG9YSFVYSmRoTzB3Ti1qU2p3VFVvdzVSajJySGlPaUYwMlpGaUZyay13V2NlSHZ5RXNZMGxBak81ejVJTTNNLWJVYllwYzQySHBBOVdZNDl4SG1JYk13cUlfY2V4R20?oc=5",
+   "source_url": "https://www.sulinformacao.pt",
+   "gl": "GB",
+   "default_iso": null,
+   "published_at": "2027-01-01T11:01:00+00:00",
+   "country_iso3": "PRT",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "상브라스지알포르텔(São Brás de Alportel)은 주민참여예산으로 스포츠 경기장을 개보수하기로 결정했습니다.",
+   "story": "fa4e831476a927",
+   "story_n": 1
+  },
+  {
+   "id": "1ba79797ccf7b3",
+   "title": "São Brás de Alportel escolhe recuperar campo desportivo no Orçamento Participativo",
+   "title_ko": "상 브라스 지 알포르텔, 주민참여예산으로 스포츠 경기장 복원 선택",
+   "lang": "pt",
+   "source": "Sul Informação",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU1BXczhyNXJTNXJYSkE5YzBJRl9DSVJjN0RQcFk2WUVZYzhMd2lMbjFDdnhKZ0FsR0FZMm94S1ppRkVuTlU0QjVrOW9rQUo4UVBTd0dnRzVtajNvWERqNFZjXzN3UjcyQ0Q2UTExSWgybGtOdzB1T3IyUUJtY1N3SzMxakg3ZThRYzVlc2Rjb1FaMGpMVDRiNWV0b05PQWZCTFhtQm91bTdFY0djTEo5Y1cta2o0MzFfSzNkTg?oc=5",
+   "source_url": "https://www.sulinformacao.pt",
+   "gl": "PT",
+   "default_iso": "PRT",
+   "published_at": "2027-01-01T11:01:00+00:00",
+   "country_iso3": "PRT",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "상 브라스 지 알포르텔, 주민참여예산으로 스포츠 경기장 복원 선택",
+   "story": "ee9bf1c4623c46",
+   "story_n": 4
+  },
+  {
+   "id": "ed4ec52d17ecc6",
+   "title": "São Brás de Alportel escolhe recuperar campo desportivo no Orçamento Participativo",
+   "title_ko": "상 브라스 지 알포르텔, 주민참여예산으로 스포츠 경기장 복원 선택",
+   "lang": "pt",
+   "source": "Sul Informação Alentejo",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVeVU5LVAwTE1MbXlpcTJyWkF4UlRFeFJUaF9mYmZaTFh6THhxXzdWU3RHT3JBTHJpNlhRQk1aU2RTdnFqazR0bkVqZW9xZDJIa1RHeEpjbjlLdkVxdG1neGh4TE5ta0VfSGgzQmJXT3cwNmU5QzB1UzZzR1lLNFJ6aG5aeklxZWJEV2loLWhaRkVhVDVKOHdjbFdSblpRN2Y4N2RMVE5XREs5Y2dPNlRMYTdJOHJaNUpsUEY5b1Y0aW8?oc=5",
+   "source_url": "https://alentejo.sulinformacao.pt",
+   "gl": "BR",
+   "default_iso": null,
+   "published_at": "2027-01-01T10:01:00+00:00",
+   "country_iso3": "PRT",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "상 브라스 지 알포르텔, 주민참여예산으로 스포츠 경기장 복원 선택",
+   "story": "ee9bf1c4623c46",
+   "story_n": 4
+  },
+  {
+   "id": "bbe3e5a24e8506",
+   "title": "Bilancio partecipativo a Marsala, 25 mila euro per i progetti scelti dai cittadini",
+   "title_ko": "마르살라의 참여예산, 시민들이 선택한 프로젝트에 25,000유로 투입",
+   "lang": "it",
+   "source": "trapanisi.it",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMF9ET3NUWHJKakU0OE5EelQwXzltX0dYbmZGcVA1V29KOEJzZmhsQ1FyaDRYbGxQYjlPUXVHU2RKUXRxZE1DR0RLcEZGbGVxZUNFTG0xWFltNHNqbHc4dk80SUVSS1hvWGFkSG1xYl9pYlNid29fNl9Hc2RiT3A1ZVZ5LWJKaS1VTHZldXpyeWNWUHZZYjRzTnZpLUp4S2UtMGVwMEVfS2IzWXc?oc=5",
+   "source_url": "https://www.trapanisi.it",
+   "gl": "IT",
+   "default_iso": "ITA",
+   "published_at": "2027-01-01T08:21:06+00:00",
+   "country_iso3": "ITA",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "마르살라의 참여 예산, 시민들이 선택한 프로젝트에 25,000유로 투입",
+   "story": "bbe3e5a24e8506",
+   "story_n": 1
+  },
+  {
+   "id": "a917bc62a30085",
+   "title": "Participatory Budget election in Belgrano Sur neighborhood",
+   "title_ko": "벨그라노 수르(Belgrano Sur) 지역의 주민참여예산 선거",
+   "lang": "en",
+   "source": "Municipalidad de Concordia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ3BEd2hPMXVqYTZNd0VFd3ItVVpkd0dNQnkxOGd0VFR0c0FUOXFRSTJBcWozTlZjNUw1U0FrbTdQWGdtN2RTcGM5Y1Z6SEQyaTBrOVdDSG1EaXg1N2VNNndwVTlBZlloMFg1cG9BZHQ2YV9QRElJWDRxbUpRdEptOEJWemJ2TXc1R0xUbWtqalhySE43QWw3QlV2NFk2RUJ1RVZXZEJXUjVlZw?oc=5",
+   "source_url": "https://www.concordia.gob.ar",
+   "gl": "GB",
+   "default_iso": null,
+   "published_at": "2027-01-01T07:28:07+00:00",
+   "country_iso3": "ARG",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "벨그라노 수르(Belgrano Sur) 지역의 주민참여예산 선거",
+   "story": "163ad6accbd5b6",
+   "story_n": 1
+  },
+  {
+   "id": "0bc02ba36815ca",
+   "title": "Près du Havre. Budget participatif : une nouvelle aire de jeux pour les enfants de la Belle Etoile",
+   "title_ko": "르아브르 근처. 주민참여예산: 벨레투알(Belle Etoile) 어린이들을 위한 새로운 놀이터",
+   "lang": "fr",
+   "source": "tendanceouest.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQl90V3FWNHp5cTV2dTYyaFhSZEp6QWFGQm1zWndkNy1IcUJjR0dDSmJhYlVVV3l6UnhYd1dzSlB0bThJUEVucWxiVFBHZkNUelRrWkt5Snp0cnEyemFZYzduM0RJSDllVzdBX0RxUEVFRENZUDVMRWVvLWdvUW01anBfVEtNX0UzUDREcnA5anlUOEF1dHdPOElIZHl0c1BjNWRYUnA3YWhBTXIzajc3TTVUUzFiNmVsMm5QbWM2QlJWUmQxOEtCbndkbi1fc2tIQnJwaWRJMm41QQ?oc=5",
+   "source_url": "https://www.tendanceouest.com",
+   "gl": "FR",
+   "default_iso": null,
+   "published_at": "2027-01-01T07:00:00+00:00",
+   "country_iso3": "FRA",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "언어판",
+   "_tr_tried": true,
+   "title_ko_mt": "르아브르 근처. 주민참여예산: 벨레투알(Belle Etoile) 어린이들을 위한 새로운 놀이터",
+   "story": "0bc02ba36815ca",
+   "story_n": 1
+  },
+  {
+   "id": "51f895ff288734",
+   "title": "Orçamento participativo continua a gestionar para todos os bairros de Concordia",
+   "title_ko": "참여예산, 계속해서 콘코르디아의 모든 동네를 관리",
+   "lang": "pt",
+   "source": "Municipalidad de Concordia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN1BjaVNMSXp2anZxNjBtZDJZbU1DaU1BNGZkVHdkNk5PdGNmOVNacVVhbm1td24zcTd2TmlUcy16YnMzcnpYeW9aOXFRZUk2akg1U2tzMkZiMmRqNGVGaFdJeW1KNVA1MFdfOHpuaUtWdEJCeHFnZER5Z3dmYkY2S0xXcmpQOUFpQ3dVWVpSVjNXaE0yQm56OGM1QnFOT3RMaW9xcV9PRkwzRzljNnV5UTNGdVNJbXM0ZWlBdU9udGF6UVFzc3RxQThmMTBSRlk?oc=5",
+   "source_url": "https://www.concordia.gob.ar",
+   "gl": "BR",
+   "default_iso": null,
+   "published_at": "2027-01-01T06:34:43+00:00",
+   "country_iso3": "ARG",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "참여 예산은 계속해서 콘코르디아의 모든 동네를 관리합니다.",
+   "story": "51f895ff288734",
+   "story_n": 1
+  },
   {
    "id": "f9efd488fce769",
    "title": "討論牆 | 兒童參與式預算成果豐碩 賴香伶表揚獲獎提案",
@@ -63,6 +231,27 @@
    "_tr_tried": true,
    "title_ko_mt": "지역 프로젝트 – 참여 예산은 2026년 관리 수지를 제시합니다.",
    "story": "e937ae7d80d7c2",
+   "story_n": 1
+  },
+  {
+   "id": "7b84ed63c90fec",
+   "title": "A experiência do Orçamento Participativo em Concordia foi o eixo do início do Concordia INNOVA",
+   "title_ko": "콘코르디아의 참여예산제 경험은 콘코르디아 이노바의 시작을 이끈 핵심이었다",
+   "lang": "pt",
+   "source": "Municipalidad de Concordia",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWd2UEpGYy1uU2k3dzZ3QkQ2dWhJdDB2b09qWk5LajJuVzNKbU50Z2k2b09nMDAxTFFUcjFIaVdmaHFVQWRHdGYtQTFjUVl1NHVlTFhHcFdISV9sRExYOThxSWVmUGUyVGJhWm5ITGtCaENtTXcyZ184S2xtQVJVSnRhZFRlTlByUW4weDdzbW96Q3JEQUdCOVhjT3VEZ3NEcnFCY0FwVHhJZlMxOWs3aXBGVWxFSzVDV2ZJ?oc=5",
+   "source_url": "https://www.concordia.gob.ar",
+   "gl": "BR",
+   "default_iso": null,
+   "published_at": "2026-12-31T15:29:50+00:00",
+   "country_iso3": "ARG",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "콘코르디아의 참여예산제 경험은 콘코르디아 이노바의 시작을 이끈 핵심이었습니다.",
+   "story": "7b84ed63c90fec",
    "story_n": 1
   },
   {
@@ -164,7 +353,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "74e6821175f840",
-   "story_n": 4
+   "story_n": 5
   },
   {
    "id": "d35560867d1ba3",
@@ -185,6 +374,46 @@
    "_tr_tried": true,
    "title_ko_mt": "Marsala, 참여 예산: 시민 아이디어를 위한 25,000유로. 1월 25일까지 제안",
    "story": "d35560867d1ba3",
+   "story_n": 1
+  },
+  {
+   "id": "6a4184756806cb",
+   "title": "달성군, 청소년 주민참여예산 우수 제안대회 3개 팀 시상",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "국제i저널",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DNG9DMzQ0RjZqajFQajBqTEpUS0dWZUhhZ0JYRHhkejJQUEx5MGdPLXotRUQxMm5xTjJyd0dOaTFNZUlPQk8ySVpDdzUzRTFVWGhTOUhCY2tNSmpiVjd2UzhXcVJtT2c?oc=5",
+   "source_url": "https://www.iij.co.kr",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-31T11:46:44+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "74e6821175f840",
+   "story_n": 5
+  },
+  {
+   "id": "b27ff36c2cb481",
+   "title": "У Ковельській громаді з 1 січня прийматимуть проєкти на «Зелений громадський бюджет – 2027»",
+   "title_ko": "코벨스카 흐로마다에서는 1월 1일부터 '2027년 그린 커뮤니티 예산' 프로젝트를 접수",
+   "lang": "uk",
+   "source": "Ukr.net",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bHF3YWNkUUVHR3c2b1U2S3c3aU9TbE4tNlk3Q1Z3dlpzMTFuYWtmMGhBX0J3azNULWs4NVJiRWhPV0hZcE1QN3MtZjFnb1piT1FGclZFamVRTHhNS2JaNktxSzlEOG8?oc=5",
+   "source_url": "https://www.ukr.net",
+   "gl": "UA",
+   "default_iso": "UKR",
+   "published_at": "2026-12-31T10:01:20+00:00",
+   "country_iso3": "UKR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "검색어",
+   "_tr_tried": true,
+   "title_ko_mt": "코벨스카 흐로마다에서는 1월 1일부터 '2027년 그린 커뮤니티 예산' 프로젝트를 접수합니다.",
+   "story": "b27ff36c2cb481",
    "story_n": 1
   },
   {
@@ -293,6 +522,27 @@
    "story_n": 1
   },
   {
+   "id": "8bfbf2a1cb0324",
+   "title": "Prefeitura confirma retomada do Orçamento Participativo em 2027 com novas plenárias",
+   "title_ko": "시청, 2027년 주민참여예산제 재개 및 새로운 총회 개최 확정",
+   "lang": "pt",
+   "source": "Rádio Santa Cruz FM",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42amJaaW9EUFVGeFRPQWxHeXBSM1RjVXgxR3NWXzV3ZkQtaUgySTJsMWlSUGNtTklXbHRJZGtKY0lTbVJtSkRxempRelRERGZrWjRIcFpWOC11M1Z4?oc=5",
+   "source_url": "https://www.radiosantacruzfmg.com.br",
+   "gl": "BR",
+   "default_iso": null,
+   "published_at": "2026-12-31T08:00:00+00:00",
+   "country_iso3": "BRA",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "시청, 2027년 주민참여예산제 재개 및 새로운 총회 개최 확정",
+   "story": "8bfbf2a1cb0324",
+   "story_n": 1
+  },
+  {
    "id": "c6bcdda49b67f4",
    "title": "苗兒童參與式預算成果豐碩 賴副縣長表揚獲獎提案",
    "title_ko": "먀오족 어린이참여예산, 유익한 결과를 얻었고, 라이(Lai) 현 치안판사는 우승 제안을 칭찬",
@@ -370,7 +620,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "74e6821175f840",
-   "story_n": 4
+   "story_n": 5
   },
   {
    "id": "66408a76e59161",
@@ -389,7 +639,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "74e6821175f840",
-   "story_n": 4
+   "story_n": 5
   },
   {
    "id": "74e6821175f840",
@@ -408,7 +658,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "74e6821175f840",
-   "story_n": 4
+   "story_n": 5
   },
   {
    "id": "f96f66c99b4e51",
@@ -644,7 +894,7 @@
    "_tr_tried": true,
    "title_ko_mt": "상 브라스 드 알포르텔(São Brás de Alportel)은 참여 예산에서 스포츠 분야를 회복하기로 선택했습니다.",
    "story": "ee9bf1c4623c46",
-   "story_n": 2
+   "story_n": 4
   },
   {
    "id": "cd68707be60b96",
@@ -770,7 +1020,7 @@
    "_tr_tried": true,
    "title_ko_mt": "스포츠 분야에서 São Brás de Alportel 참여예산 획득",
    "story": "ee9bf1c4623c46",
-   "story_n": 2
+   "story_n": 4
   },
   {
    "id": "597a73782b419d",
@@ -1080,6 +1330,25 @@
    "story_n": 1
   },
   {
+   "id": "03dfac9724c9ae",
+   "title": "삼도2동, 주민참여예산지역회의 개최",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "제주뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HTFVuRnFZbmFoTEJHQ0RmaVpNWHFNNlRhLUhUTXA4UlNkb2lVRmNCcUR2b243WEZvTEgtY3ZWUGZBS25PeVh3TlB5Z0E2MFJ5SWFUeFliUVBVeTh5dHRpMllYRWVyUm9IQmfSAW5BVV95cUxQUUNTRDRlbjdnZnlfTHdRWHAtVEpUeDNiOGdYZDhnbGdwaDJZNnZieWFfaFQtd0NNZk9yOVFEQ1IyYW00T2NQdHU0UE1INEktbTZUaHU2a2ZvY2lxVzV6dGJWd0hPUTU0WUgzQkF6UQ?oc=5",
+   "source_url": "https://www.jejunews.biz",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-30T08:00:00+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "03dfac9724c9ae",
+   "story_n": 1
+  },
+  {
    "id": "74fcabc33117dd",
    "title": "장세일 영광군수 리더십 통했다… 행안부 주민참여예산 2년 연속 ‘우수’",
    "title_ko": null,
@@ -1115,7 +1384,26 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "21ba1c26c03e3e",
-   "story_n": 2
+   "story_n": 3
+  },
+  {
+   "id": "59465a95bbae98",
+   "title": "제주시, 2026년 주민참여예산 발전 유공자 표창 수여",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "한국시사경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VNHBzaEQwODJLc1dXU3VfTEtNVWZ2bVd6QzdZRzcyQlZuVDFGeS0tamRVSk5DNmZqeko2ejNBUVo2RmkwLWYyLUJFSUJTLVRSaTZHd1NEaU1tOEs1WFJWS0lCc01zYmVVa1E?oc=5",
+   "source_url": "https://www.hksisaeconomy.com",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-30T06:30:27+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "21ba1c26c03e3e",
+   "story_n": 3
   },
   {
    "id": "e9772307ffb2cd",
@@ -1276,6 +1564,25 @@
    "story_n": 2
   },
   {
+   "id": "2e020229ad1bf9",
+   "title": "[제주소식]도, 주민참여예산 우수기관 선정 등",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubEVMSFJQU0NyTzlHek9RcFl0Sk5HbXhPdE51WWV3a3J6M2lVT0VwUldpRXFpNzlYaTY4RlcxakUxVVVUNHRfMWFzTEdhdzcwSVpHTjZHSEFnMEMydEZqRNIBeEFVX3lxTE9xcjdZRXhoZzJHMnd6dnExeVh3WWFvNnVFb1pmSkpMdjVmbUFYZ2FxNjJOVnZjQTQwbXh0T0ZmbHo0cGI1QVdLTjkwa1NvTURHTVU4TnZzSFpfdTE5THNqNTdfUkdyR19PcTdDX25zb2wtamZMSmxGQQ?oc=5",
+   "source_url": "https://www.newsis.com",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-30T01:59:40+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "2e020229ad1bf9",
+   "story_n": 1
+  },
+  {
    "id": "78e0f53ffd2336",
    "title": "대구 군위군, 적극행정 5개 사례 발굴...주민참여예산 평가도 2년 만에 ‘최고등급’",
    "title_ko": null,
@@ -1311,7 +1618,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "21ba1c26c03e3e",
-   "story_n": 2
+   "story_n": 3
   },
   {
    "id": "fb7822cb0723c4",
@@ -1810,6 +2117,27 @@
    "story_n": 1
   },
   {
+   "id": "897f14baca1fa6",
+   "title": "От идеи до реального объекта: инициативное бюджетирование в Иркутской области",
+   "title_ko": "아이디어에서 실제 시설까지: 이르쿠츠크주 주민참여예산제",
+   "lang": "ru",
+   "source": "Твой Иркутск",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CTEplZE1Uc3lUMTFXRUZBU0JVRS1YR0JlSlR1S1lSeHNZeVYxd0VlSjhsNHh3OTJfZzJ4M2MzcFBWTEtkMGcyNW9aSjF6M2FfcExLTWhmeU9sR3hEY0FkQWd3?oc=5",
+   "source_url": "https://www.irk.ru",
+   "gl": "RU",
+   "default_iso": null,
+   "published_at": "2026-12-29T11:48:39+00:00",
+   "country_iso3": "RUS",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "아이디어에서 실제 시설까지: 이르쿠츠크주 주민참여예산제",
+   "story": "897f14baca1fa6",
+   "story_n": 1
+  },
+  {
    "id": "afe7820e38b1db",
    "title": "Budżet obywatelski nie dla miasta",
    "title_ko": "시를 위한 것이 아닌 참여예산",
@@ -1868,6 +2196,25 @@
    "_tr_tried": true,
    "title_ko_mt": "Belgrano Sur 지역 참여 예산 선거",
    "story": "163ad6accbd5b6",
+   "story_n": 1
+  },
+  {
+   "id": "df8968b756f552",
+   "title": "영암군 주민참여예산 2년 연속 '우수'…11건 6억원 반영",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wem5wN2lmckFKWmFHS1N6RFBaVm5YQlRsamU2Y01hZnJxQ1Nua0JneGxKcTViaDczQkdrNl8xSW9haDhtZFp3X2pyMnJXUzVjamtiTldmdzQ5MWdLOGhZ?oc=5",
+   "source_url": "https://www.news1.kr",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-29T08:04:55+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "df8968b756f552",
    "story_n": 1
   },
   {
@@ -2847,7 +3194,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "a75075cfb81f2a",
@@ -2929,7 +3276,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "5071fe5c0f878f",
@@ -2990,7 +3337,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "8c63af17e680db",
@@ -3009,7 +3356,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "6600128d24903a",
@@ -3049,7 +3396,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "2c5fc9f8ea839b",
@@ -3068,7 +3415,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "1a069fa9364c85",
@@ -3335,7 +3682,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "4a04c5fa70e6ab",
@@ -3585,7 +3932,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "fe25b557ead8ec",
@@ -3625,7 +3972,7 @@
    "_tr_tried": true,
    "title_ko_mt": "의령군, 주민참여예산 부문 전국 1위",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "c234559e4989a2",
@@ -3951,7 +4298,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "70d73501690d04",
@@ -3970,7 +4317,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "273fbbf93236d1",
@@ -4050,7 +4397,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "68d2d18ef803ca",
@@ -4088,7 +4435,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "ee7d5151eaa5a4",
@@ -4110,6 +4457,25 @@
    "story_n": 1
   },
   {
+   "id": "b82ce0c2c55f0e",
+   "title": "의령군, 주민참여예산 전국 군 단위 1위…특교세 4억원 확보",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rRGVuQzFWa0pGZHZBeGxxNXgtY0lWZlJmbzZqU2FkM0xFVGVVd1E2NHdVdGFJWEh6MWZHUUR3TzRYeEo1ZVlLLTZvamlUVHF3MzJ6NU5nd0FFM0x4QmR1WFJxZVlicVZObWN0TmlReTlpUQ?oc=5",
+   "source_url": "https://m.newsprime.co.kr",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-24T06:20:52+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "d2d7a2102dc861",
+   "story_n": 30
+  },
+  {
    "id": "e59ea6d6e66877",
    "title": "의령군, 주민참여예산 전국 군 단위 1위…최우수기관 선정",
    "title_ko": null,
@@ -4126,7 +4492,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "a2fba354dca2ce",
@@ -4164,7 +4530,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "9ed5300fd52abb",
@@ -4221,7 +4587,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "606014be947485",
@@ -4240,7 +4606,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "798b06665a1921",
@@ -4316,7 +4682,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "82e47d2676f59b",
@@ -4356,7 +4722,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "e515fdb5e0daf6",
@@ -4375,7 +4741,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "9845476e704e58",
@@ -4394,7 +4760,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "83b727263ded43",
@@ -4413,7 +4779,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "4cb1cc92689c56",
@@ -4432,7 +4798,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "29f9a1e48e5378",
@@ -4622,7 +4988,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "67e26032ffbb2e",
@@ -4641,7 +5007,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "dbc0897cfc00cd",
@@ -4763,7 +5129,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "503ddc27308267",
@@ -4992,7 +5358,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "7c417875032dd2",
@@ -5032,7 +5398,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "8d308c02db0d16",
@@ -5133,7 +5499,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "0174eff10d33e5",
@@ -5173,7 +5539,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "d2d7a2102dc861",
-   "story_n": 29
+   "story_n": 30
   },
   {
    "id": "49d1fca88209f4",
@@ -6482,6 +6848,25 @@
    "story_n": 1
   },
   {
+   "id": "f929a47af98efe",
+   "title": "북구 구포1동, ‘지역협치형 주민참여예산사업 성과보고회’ 열어",
+   "title_ko": null,
+   "lang": "ko",
+   "source": "부산일보",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pRXNsbWdIUV9QUTRCeUF5amducERXUGtRU0RGNmlKaTdqc0JkR2IxLWhTNnFpZHh6UzZQTS12SmE0VFdTa2ROTnJQTmFJa0w4UDRWWm9nenFmU3RjMUo3ekl0VjFQMUl5TW1sQ05rcjhzbXZxNnp5MA?oc=5",
+   "source_url": "https://mobile.busan.com",
+   "gl": "KR",
+   "default_iso": "KOR",
+   "published_at": "2026-12-21T08:00:00+00:00",
+   "country_iso3": "KOR",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "제목",
+   "story": "4987a7e57d65be",
+   "story_n": 2
+  },
+  {
    "id": "c1f4edb08df30c",
    "title": "충남 아산, 주민참여예산 성과 공유…시민 의견 반영 강화",
    "title_ko": null,
@@ -6517,7 +6902,7 @@
    "via": "Google News",
    "iso_basis": "제목",
    "story": "4987a7e57d65be",
-   "story_n": 1
+   "story_n": 2
   },
   {
    "id": "873dfd1f0469da",
@@ -7239,6 +7624,27 @@
    "story_n": 1
   },
   {
+   "id": "8e13f51cc1c457",
+   "title": "Presupuesto Participativo: los autores del proyecto “Ortiz Herrera se renueva” visitaron el municipio",
+   "title_ko": "참여예산: '오르티스 에레라(Ortiz Herrera)의 변화' 프로젝트 관계자들, 지자체를 방문",
+   "lang": "es",
+   "source": "Municipalidad de Bell Ville",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0NBaldFMk9rejJaX3M5TkIybXJETV9yR0dUS2Z5VUM0UDY5MUFyZEcyeFMwYXN3QTRUUDZPLU5zd0g1OGp3cjBmTDBoYVZFb3hWV28zTzBycmwweE95ZHZPcTNXRmdwRnNTY2RCLWJ2WkxFYWNURVZ6cFBfRkttQkZRZEgzdEphZkZlczJGVW1ldF9IeUpuS2Vnd2tsUHdXSWJjaGxUOXRrUjBpWjhvMjJVb2VCOXh5ZmZpczFUeTkxSTFpeWF6UGVfUGhUX2Ez?oc=5",
+   "source_url": "https://bellville.gob.ar",
+   "gl": "MX",
+   "default_iso": null,
+   "published_at": "2026-12-18T16:57:43+00:00",
+   "country_iso3": "ARG",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "참여 예산: '오르티스 에레라(Ortiz Herrera)의 변화' 프로젝트 관계자들이 지자체를 방문했습니다.",
+   "story": "8e13f51cc1c457",
+   "story_n": 1
+  },
+  {
    "id": "fecdfb3ae0efef",
    "title": "Budget participatif pour la jeunesse en Indre-et-Loire : qui sont les lauréats ?",
    "title_ko": "Indre-et-Loire 청소년을 위한 참여예산: 승자는 누구입니까?",
@@ -7614,6 +8020,27 @@
    "_tr_tried": true,
    "title_ko_mt": "생-이아상트 주민참여예산 사업 선정 결과 발표",
    "story": "4ddf511bee7272",
+   "story_n": 1
+  },
+  {
+   "id": "316d8c94282b95",
+   "title": "Ирина Кивико: Главное достижение инициативного бюджетирования — доверие и активность крымчан",
+   "title_ko": "이리나 키비코(Irina Kiviko): 주민참여예산제의 주요 성과는 크림반도 주민들의 신뢰와 적극적인 참여이다",
+   "lang": "ru",
+   "source": "Правительство Республики Крым",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsSmR5TmZZQl9HZVZfMnp0ZXRNYngwZFN1SS1IOVBmUlhwUG5iMmJOQUlWNlVHT1I4cFZCZmJWejhHRXBrSVI3cTdoVmdFMndzaHhZRVh5SGdxN29fb0hsVzg0ZFFIVEFKMlRNa25URWU?oc=5",
+   "source_url": "https://rk.gov.ru",
+   "gl": "RU",
+   "default_iso": null,
+   "published_at": "2026-12-18T08:00:00+00:00",
+   "country_iso3": "RUS",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "이리나 키비코(Irina Kiviko): 주민참여예산제의 주요 성과는 크림반도 주민들의 신뢰와 적극적인 참여입니다.",
+   "story": "316d8c94282b95",
    "story_n": 1
   },
   {
@@ -13963,6 +14390,27 @@
    "_tr_tried": true,
    "title_ko_mt": "수르구트는 이니셔티브 예산 프로젝트에 대한 자금 조달을 늘릴 것을 제안합니다.",
    "story": "9f3a79868766a7",
+   "story_n": 1
+  },
+  {
+   "id": "611c811fc3c4d3",
+   "title": "Retour sur le budget participatif 2023",
+   "title_ko": "2023년 주민참여예산에 대한 평가",
+   "lang": "fr",
+   "source": "Université de Bretagne Occidentale (UBO, Brest)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjNORW03WUc2WHBWOU53dkJWMVJDeFFBX0U1OGp6TUlLS2laMTJuY0FhRGZLX1hVSnBvQ2ppc1FfRXNlVlNtYmM4T1RqWi1vSnZSN3Nvdm1XSkpNNVN0SllzWmVldWJBdW84bF9VdVBtcUtPaWJZek8xUV9CbjNraHJkT0JfaEFFb3dLMmp6Zw?oc=5",
+   "source_url": "https://www.univ-brest.fr",
+   "gl": "FR",
+   "default_iso": null,
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "country_iso3": "FRA",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "2023년 주민참여예산에 대한 평가",
+   "story": "611c811fc3c4d3",
    "story_n": 1
   },
   {
@@ -20785,6 +21233,27 @@
    "iso_basis": "제목",
    "story": "cdc6b8268ac1f0",
    "story_n": 6
+  },
+  {
+   "id": "ad5dec36a1941b",
+   "title": "Rusza głosowanie w Iławskim Budżecie Obywatelskim 2027. Wybierz przyszłość swojego miasta!",
+   "title_ko": "2027년 이와바 시민예산에 대한 투표 시작. 여러분의 도시의 미래를 선택하세요",
+   "lang": "pl",
+   "source": "Radio ESKA",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTE5VeTByNDhnczJlVDF6N1F0SlJOUGxXd3BNT2RDaE5PLXh6R1JJRkRZVEdPOGg5cERrVHhERUtuc2J0NmNtRFc5T1RjaTNQeDFJZGVEUkRpYjRxOTA4VXFqbkFoNVVSWi1Fb2xrWHFqaHZ5Q1VSTmdERmxuSy0xWDZIclFPRXZOWGJfUDVNOGNBcW9CT01yZFNndHZnaEJJNktrNDZONEsxcHV0RzFWd05jUVRCUVRVSXZVRjc5WnBQdFRtczdOTGNtblJkQQ?oc=5",
+   "source_url": "https://ilawa.eska.pl",
+   "gl": "PL",
+   "default_iso": "POL",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "country_iso3": "POL",
+   "collected_at": "2027-01-02T01:59:30.487676+00:00",
+   "kind": "signal",
+   "via": "Google News",
+   "iso_basis": "도메인",
+   "_tr_tried": true,
+   "title_ko_mt": "2027년 이와바 시민 예산에 대한 투표가 시작됩니다. 여러분의 도시의 미래를 선택하세요!",
+   "story": "ad5dec36a1941b",
+   "story_n": 1
   },
   {
    "id": "75a46b36e9e87f",
@@ -30266,475 +30735,6 @@
    "title_ko_mt": "2027년 주민참여예산에 여러분의 아이디어를 제출하세요!",
    "story": "cf944a99b47843",
    "story_n": 4
-  },
-  {
-   "id": "f43ab089041dc9",
-   "title": "A través de presupuesto participativo, la Municipalidad entregó insumos deportivos a los clubes Libertad y Victoria",
-   "title_ko": "참여예산을 통해 시 당국, 리베르타드(Libertad)와 빅토리아(Victoria) 클럽에 스포츠 용품을 제공",
-   "lang": "es",
-   "source": "Municipalidad de Concordia",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONlkzbzU5dGF3b0F6VXFTeHFNelZFT0VzekpiMmh4elV6MzA2Qzl6Ry1Ka0ZtREFPX3JjeTBxdGhDZUdpVDFUa25iOGtXenY4cFJNbHhLLUpFR2FmRnczb0w0ZjFzZXNfSm5yRkliZTdNSlhxbDc0c3loaThFdUtpYzhSM2Rnc1hPU2VhR3ZCbEFuczlkR2JiUjFYU21vMkQ4SEZacG55MXAyWm5QNXNBd2JlZDktQk10SmEyeW51VWRVUUUzUm1vLTU5Z1hSTVlhMHl3cg?oc=5",
-   "source_url": "https://www.concordia.gob.ar",
-   "gl": "MX",
-   "default_iso": null,
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "country_iso3": "CAN",
-   "collected_at": "2026-12-10T09:43:13.366378+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "_tr_tried": true,
-   "title_ko_mt": "참여 예산을 통해 시 당국은 리베르타드(Libertad)와 빅토리아(Victoria) 클럽에 스포츠 용품을 제공했습니다.",
-   "story": "f43ab089041dc9",
-   "story_n": 1
-  },
-  {
-   "id": "1db7f33b03ef05",
-   "title": "Nie obchodzi cię Budżet Obywatelski? Ratusz chce wiedzieć dlaczego",
-   "title_ko": "시민예산에 관심이 없으신가요? 시청에서는 그 이유를 알고 싶어 한다",
-   "lang": "pl",
-   "source": "temat.net",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVVXAtbnpuS295RDJ6b05NT1loZ2dFNDZJc2hoU24tb2R2SnA0N2MycWZNdkYyUE9HYjVmMUpwQnNKV1pFVVVhemVFUS1mbm9UNFgycGc3TmtVbzF1eVdFSnFJeDJxeUVIRlE?oc=5",
-   "source_url": "https://temat.net",
-   "gl": "PL",
-   "default_iso": "POL",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "country_iso3": "POL",
-   "collected_at": "2026-12-13T09:08:09.352786+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "검색어",
-   "_tr_tried": true,
-   "title_ko_mt": "시민 예산에 관심이 없으신가요? 시청에서는 그 이유를 알고 싶어 합니다.",
-   "story": "1db7f33b03ef05",
-   "story_n": 1
-  },
-  {
-   "id": "0d7722a5e16e8e",
-   "title": "Nie obchodzi cię Budżet Obywatelski? Ratusz chce wiedzieć dlaczego - wiadomości Szczecinek",
-   "title_ko": "시민예산에 관심이 없나요? 시청에서는 그 이유를 알고 싶어합니다 - Szczecinek 뉴스",
-   "lang": "pl",
-   "source": "temat.net",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVVXAtbnpuS295RDJ6b05NT1loZ2dFNDZJc2hoU24tb2R2SnA0N2MycWZNdkYyUE9HYjVmMUpwQnNKV1pFVVVhemVFUS1mbm9UNFgycGc3TmtVbzF1eVdFSnFJeDJxeUVIRlE?oc=5",
-   "source_url": "https://temat.net",
-   "gl": "PL",
-   "default_iso": "POL",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "country_iso3": "POL",
-   "collected_at": "2026-12-16T09:30:24.609133+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "검색어",
-   "_tr_tried": true,
-   "title_ko_mt": "시민예산에 관심이 없나요? 시청에서는 그 이유를 알고 싶어합니다 - Szczecinek 뉴스",
-   "story": "1db7f33b03ef05",
-   "story_n": 1
-  },
-  {
-   "id": "cd457889e5702e",
-   "title": "Déposez vos idées au Budget Participatif 2027 !",
-   "title_ko": "2027년 참여예산에 여러분의 아이디어를 제출해주세요",
-   "lang": "fr",
-   "source": "Mairie du 20e Arrondissement de Paris",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVBPWWZXRlV5ODVnQ0QtVXp4aEE3U09pY0dwWGRKM2dRV2VvNWV4RHAtY0FYcDhHTVhXY2lqZ2xwTW82V0xIV0tlaW5FR0Z6ZUJOcXo4bWp4X3V0V2lHNklxdFZwbDNZTlhDUVFnS3ZNUUtWMTd2X0d4YzJ3dWhhRUtSa2k?oc=5",
-   "source_url": "https://mairie20.paris.fr",
-   "gl": "FR",
-   "default_iso": null,
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "country_iso3": "FRA",
-   "collected_at": "2026-12-19T23:53:28.876034+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "2027년 참여예산에 여러분의 아이디어를 제출해주세요!",
-   "story": "cf944a99b47843",
-   "story_n": 4
-  },
-  {
-   "id": "58d860af7f964f",
-   "title": "Kształcenie ma znaczenie. Europejski Budżet Obywatelski okiem Stowarzyszenia Europa Iuvenis",
-   "title_ko": "교육 중요. Europa Iuvenis Association의 관점에서 본 유럽 참여예산",
-   "lang": "pl",
-   "source": "Lokalna24.pl",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEJWNzlOWnZwVHdOZUJHTlJhUnVTcFZHVGd0LW1BM202NUxUNHBEWHV5LTdlSWZrMFRIdmpxX3VGOUNKckhRV0p6NkI3c0p5SU1lMUdLSHRuZ0NUaW1aVXk5SWN1TUc5Y25MUVUtVmxHZ2VxNExaTUFra0dNM1RGUDRiazdsWnZJVWNRai0tUG9DVkx1Xzk3Mi1BaVhIaHdPbV80b0xvLXVrdWxJSXZiekF3YTFaYkFRenU5X1RKN3lsaExUdGM1ag?oc=5",
-   "source_url": "https://www.lokalna24.pl",
-   "gl": "PL",
-   "default_iso": "POL",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "country_iso3": "POL",
-   "collected_at": "2026-12-19T23:53:28.876034+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "교육이 중요합니다. Europa Iuvenis Association의 관점에서 본 유럽 참여예산",
-   "story": "58d860af7f964f",
-   "story_n": 3
-  },
-  {
-   "id": "3c26bfb5607bce",
-   "title": "Cuenca pone en manos de sus vecinos el futuro de sus barrios y pedanías: estas son las propuestas de los Presupuestos Participativos de 2027",
-   "title_ko": "쿠엥카는 이웃 주민들의 손에 동네와 마을의 미래를 맡긴다. 다음은 2027년 주민참여예산안 제안이다",
-   "lang": "es",
-   "source": "El Digital de Cuenca",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSUY1cUxKWEI1QTlSOU9GY0NrWG5JcnVNdDFSTkdaci1EblBhVnB3aTBZaTcyd3VyOThoVUNZdk1YS1BiandMMVM5NmtGNnNhVmNDWGo3c2M2U2FQaHVDS2RUcFpoWnB2VXVTVjhUdkREZ01IaVU3SmY5dVZVMktOZngzMzdQVlZqZkQ4SHBLclpKZ0Q0akk5akN1U2VZLVRWWEFpYzBKcUxHTGtCSG9TTkpaS01aT3huVWs5TXJXTHRmVThtWC1peGk5Umg4YmVZbXEzdDZTX0dXa2dkVF9qSFBwRzk0TmhoT3o3ekFvSFlnZHJnczI2d0ozZW0wSXI3RE10MUpLeWlaaDM5TGc?oc=5",
-   "source_url": "https://eldigitaldecuenca.com",
-   "gl": "ES",
-   "default_iso": null,
-   "published_at": "2026-11-25T07:53:31+00:00",
-   "country_iso3": "ECU",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "_tr_tried": true,
-   "title_ko_mt": "쿠엥카는 이웃 주민들의 손에 동네와 마을의 미래를 맡깁니다. 다음은 2027년 주민참여예산안 제안입니다.",
-   "story": "3c26bfb5607bce",
-   "story_n": 1
-  },
-  {
-   "id": "647d3eabc27b52",
-   "title": "Trwa głosowanie na projekty Bydgoskiego Budżetu Obywatelskiego. Do wyboru 500 propozycji",
-   "title_ko": "비드고슈치 시민예산 프로젝트에 대한 투표 진행 중. 500개의 제안 중에서 선택 가능",
-   "lang": "pl",
-   "source": "Bydgoszcz.Wyborcza.pl",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUVhNSm9LaTUwNkVQQXRYaWR4RlZIRzZfMkdJMWNoTGRSeXQydW4tZjUwWjJHUEYyeTlZbDlfRko2dWhiNFh4Y042UzZ2OXRvbnpBbkJDMlE5QzM4TDltN3VFeUJuTWUwbC1nRF9iQk4yTUVQOGVqX2hfc1dKdkZudVpSMTgwalExWjR1ZnpFb0s1UmlFLXc3ZHhuNkZ1ZzZVSGdPSWpBVEk1UEZiNnZUZGxncHNDNGg3MWNkaG1IZ3RNRlMzaG9XTA?oc=5",
-   "source_url": "https://bydgoszcz.wyborcza.pl",
-   "gl": "PL",
-   "default_iso": "POL",
-   "published_at": "2026-11-25T06:33:40+00:00",
-   "country_iso3": "POL",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "비드고슈치 시민 예산 프로젝트에 대한 투표가 진행 중입니다. 500개의 제안 중에서 선택 가능",
-   "story": "647d3eabc27b52",
-   "story_n": 1
-  },
-  {
-   "id": "2c3af1742f4cd3",
-   "title": "Boulogne-sur-mer : la 5e édition du budget participatif est lancée !",
-   "title_ko": "불로뉴쉬르메르: 제5회 주민참여예산제 시작",
-   "lang": "fr",
-   "source": "radio6.fr",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdnB6bkl2eEwtYnJZSTFxU0hob3E1WWsyeUUxVDFZdS1qMWlIYklFTjNvNExqWmw3Ujh2RXZEU0R6OENmc1pBZWRpV083NUlQeGdDbjNXUHVubTFIclFUSWlsWkQ2bVg3VHNTOEtrZS1VanpnOWRDa01BZWVKVWJMM3JnQ25mcWJUZDR5azBKd1BwS2RzVVdtVVU4R2U0NzVPam9hQ0l4NEU?oc=5",
-   "source_url": "https://www.radio6.fr",
-   "gl": "FR",
-   "default_iso": null,
-   "published_at": "2026-11-25T06:24:00+00:00",
-   "country_iso3": "FRA",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "불로뉴쉬르메르: 제5회 주민참여예산제가 시작되었습니다!",
-   "story": "2c3af1742f4cd3",
-   "story_n": 1
-  },
-  {
-   "id": "ea5c754cc8f734",
-   "title": "Saint-Sébastien-sur-Loire. Trois nouveaux projets retenus au budget participatif 2026",
-   "title_ko": "생-세바스티앙-쉬르-루아르. 2026년 주민참여예산에 선정된 3개의 신규 프로젝트",
-   "lang": "fr",
-   "source": "maville.com",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTXdVZGlrMWRvOFY5SEVZUXVFeXlxbEotWG9yZGRxN3ZGQW0ySmtEelFhVDZLTFpzcENZUXpaZVp6dWJQTC1DX21XSmNYWlVXa3R2bkIwWHo2NTlwYVcxZG5SRm9OUW5YWEtacS0tT1RBQmRldmU3RXpoWmdibGpjbEFySVp1Mlo5aVQwOVROVU9IRmhyVzBBc1FWb01mcWZXVzQtQ0g3YkZwNkVCTEJTT01mWlZoRG53TE9faXo0VW05bG8wVlhmVjJNeXRFcDNYWVVQZG13eUN5QTluZ1JGbk1TSFFBaEk5?oc=5",
-   "source_url": "https://saint-nazaire.maville.com",
-   "gl": "FR",
-   "default_iso": null,
-   "published_at": "2026-11-25T06:09:00+00:00",
-   "country_iso3": "FRA",
-   "collected_at": "2026-12-02T16:49:39.435148+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "언어판",
-   "_tr_tried": true,
-   "title_ko_mt": "생-세바스티앙-쉬르-루아르. 2026년 주민참여예산에 선정된 3개의 신규 프로젝트",
-   "story": "a065d17c4b1fef",
-   "story_n": 2
-  },
-  {
-   "id": "1c257c86ae79a8",
-   "title": "검단구의회 이현주 의원, 주민자치·주민참여예산 활성화 조례안 2건 발의",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "현대일보",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcHU5cDhXVUx2SlRGSE1WMWtFUkFVd1dOcUw5ekl6TFVBbFBwOVFMU2UycHQ3MFJlNXBvdFpJVko4QmVoaXFsZkI0eTdsNG54NHNYMTBWaEFTRkw0Y1Y0dUhHbXVTT3JGeS1yQU5n?oc=5",
-   "source_url": "http://www.hyundaiilbo.com",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T05:14:40+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "bf3f6f3c1e0b66",
-   "story_n": 2
-  },
-  {
-   "id": "a065d17c4b1fef",
-   "title": "Saint-Sébastien-sur-Loire. Trois nouveaux projets retenus au budget participatif 2026",
-   "title_ko": "생-세바스티앙-쉬르-루아르. 2026년 주민참여예산에 선정된 3개의 신규 프로젝트",
-   "lang": "fr",
-   "source": "Ouest-France",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWTQwR1lrMGhmLWJFWkZSWXhRWHJHRDZfdU8xTDNsNDB5Q1BSZW9jci1CTjFOOUh4Nkx0SkpiMWdLMmJhNXhROEEzZkN3RTNYbmtEdXNqRnFDU2VDc0x2NkRWRU5TTWFScmgzUU04dzlVNnpDYWZZQXJ0NnJYQVhZVi05c21wNTlLNUdUUnFwQTBBejR1NHViSGNqbnNMem1vVjZjTVA1bXR3S2dzVUQyYWV5NmtGMGpaVl8zbUhHUTZkMllrampBM3gtR2l0ME1jVzFPNFVXNGtMdDByOFhYQ2NWMXF3OTJFek5sakQ5ZXhaOUg3Q0N6UDNheE44aTNxMnJsb3dtNXEwOWRITlAwUVZ4aW5nNkpSc3dSS1dpWHlBcVRR?oc=5",
-   "source_url": "https://www.ouest-france.fr",
-   "gl": "FR",
-   "default_iso": null,
-   "published_at": "2026-11-25T05:09:51+00:00",
-   "country_iso3": "FRA",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "생-세바스티앙-쉬르-루아르. 2026년 주민참여예산에 선정된 3개의 신규 프로젝트",
-   "story": "a065d17c4b1fef",
-   "story_n": 2
-  },
-  {
-   "id": "ad7cb156a4c409",
-   "title": "Mejora de viales e iluminación centran los presupuestos participativos en las parroquias de Redondela",
-   "title_ko": "레돈델라 교구의 참여예산은 도로 및 조명 개선에 집중",
-   "lang": "es",
-   "source": "Faro de Vigo",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzNJaGRBakZJNVp0cjUzcDhGMXBScTFhTHdkd1lIMVpyWWVkSlR4Y3JsTXhtQ0VqQktkeGU5Z0JIYXM5ZzhWbjN5ZDEwTjUySmZjYUV6MWZvaU0xYlFjU3YxV215ZV85eXB5Z2lWV1ZaQl9QRzFERjE2XzhuaGJFemNHbnB1R25NNnBIdEx4VzVuTmljWXZWTDl0TTQyS0U5eDhaZ0hSak9SR0cwcGh0NzhXR01JMTltMjd30gHAAUFVX3lxTE1BX0xJUWhtWXRlUVV0T01nSy0xbGV2Nmp3bVNaMGlsejNYdlZCSmZBMVJSYVBpbnZqZnlyYnVodUo3RVlrN0NUUlJ2MDk5OVhjUldkLTVFUU9sdzR0QlhqQU5LdW0wc0p0QnhYY3hrRi1QdkRLWE9DTHJYUlZLUUtMYmRTQ0w1NDFtdkxtWnlTc2NBdDJnTzJNaEFQRVhHUXF5S2w3SkRjVWNRVDNoczFfRTVRZVFZMkp2YkdvU0lwZA?oc=5",
-   "source_url": "https://www.farodevigo.es",
-   "gl": "ES",
-   "default_iso": null,
-   "published_at": "2026-11-25T05:03:51+00:00",
-   "country_iso3": "ESP",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "레돈델라 교구의 참여 예산은 도로 및 조명 개선에 집중",
-   "story": "ad7cb156a4c409",
-   "story_n": 1
-  },
-  {
-   "id": "2d9657c6727f0f",
-   "title": "계양구 효성2동 주민자치회, 주민참여예산사업 ‘나는야 도시농부’ 수확 무 경로당 4곳 전달",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "세정포커스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41THk4Z0ZTb2UtRmduT0d6Ml9SQmx0ZGNxd0pSTldXNlkxMWk1Zjl3ZUpxbGNTRDFLZXdHUFVWOVBTLW1qbENFQ1dXaUw4UHlkUVJ5VlIyTFhvTEQtVmNEN3hmVXYxd3lvS1JEWkp3?oc=5",
-   "source_url": "https://www.sejungfocus.com",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T04:53:18+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "fce658a535e5a3",
-   "story_n": 2
-  },
-  {
-   "id": "4035dbf3b76a08",
-   "title": "횡성읍, 주민참여예산 활용한 주민 주도 안전망 구축 주목",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "강원도민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NN1JZMGk4dzdNdVhYbzIwNWZVdUVVMndUQjgyUmlrY2w5QmNMV2xMUU5USnl6dkdXcE9DeUtQQU93ZHgzZW54dHQ3YjY4RUo2WDBJV0VaZkpVdkpadmlPZEw4Q1U2UUk?oc=5",
-   "source_url": "https://www.kado.net",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T04:40:57+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "4035dbf3b76a08",
-   "story_n": 1
-  },
-  {
-   "id": "6ce7d6de5a9cb3",
-   "title": "Saint-Pryvé-Saint-Mesmin : inauguration de nouveaux aménagements au lac de Bel-Air grâce au budget participatif",
-   "title_ko": "생-프리베-생-메스맹: 주민참여예산으로 벨-에르 호수의 새로운 시설 개장",
-   "lang": "fr",
-   "source": "La République du Centre",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcmQzaHdGc21kNjc0R0o0RVVoLUpqWVMxNHp1aFJFdm91WXBSVnVISUszUzVpV0l2c2hhQlFVdFYzV2hQRXhObjBwTkV0RUJkVnp6eTBfYVFVZ2hQREFQbUd3ck1Wa3R4WGtYX1hWMVJaMUNfQ2JycTZISGpuSXFEUUtncW1YYkd2THo1anVrOWZWRmJkeU1KZUtTSTBYOGxDYWh1NG0xZktMSnlDVzJ2bVg1QmE1OVM2VXl0SVdaMXZmQTFLUUFWR0lyT05QaGFEQ0RuZDdZTTNYMThoU0FHSU0tZ2Z3RTlOdFhUTS1MZ3YxSkF0bWJHNXdTYVB6NVVXX011bnV2ODNHZEE?oc=5",
-   "source_url": "https://www.larep.fr",
-   "gl": "FR",
-   "default_iso": null,
-   "published_at": "2026-11-25T04:27:00+00:00",
-   "country_iso3": "FRA",
-   "collected_at": "2026-11-27T03:39:23.489170+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "생-프리베-생-메스맹: 주민참여예산으로 벨-에르 호수의 새로운 시설 개장",
-   "story": "6ce7d6de5a9cb3",
-   "story_n": 1
-  },
-  {
-   "id": "c09b936f2b3e79",
-   "title": "116年度臺北市參與式預算提案說明會暨住民大會活動訊息",
-   "title_ko": "116 타이베이시 참여예산안 설명회 및 주민회의 행사정보",
-   "lang": "zh",
-   "source": "臺北市政府全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZMSno4S1Nuak1hY3VwUzcxLW1lRG9CYXdESFk5ekN4Mk9wVUEyaTFCc3dLbVNGWTFFVzVIdGRTMFAyTlFYVkdHdU5kVHJmNzRXWU1vcEFPMmhRRFlCTXQwRXZ0UkdUc0loVGxvTWJadlBZd1VaOG9DZXZ1V0FMTTFWRDBuTXhZdnNYN3BPOEtnVk5BZDNBdlVzeHA0X1N6?oc=5",
-   "source_url": "https://www.gov.taipei",
-   "gl": "TW",
-   "default_iso": null,
-   "published_at": "2026-11-25T03:43:41+00:00",
-   "country_iso3": "TWN",
-   "collected_at": "2026-12-15T15:27:17.704037+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "언어판",
-   "_tr_tried": true,
-   "title_ko_mt": "116 타이베이시 참여예산안 설명회 및 주민회의 행사정보",
-   "story": "c09b936f2b3e79",
-   "story_n": 1
-  },
-  {
-   "id": "43c0d6865dfe03",
-   "title": "最新消息-116年度臺北市參與式預算提案說明會暨住民大會活動訊息",
-   "title_ko": "최신소식 - 116 타이베이시 참여예산 제안설명회 및 주민회의 행사정보",
-   "lang": "zh",
-   "source": "臺北市政府全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZMSno4S1Nuak1hY3VwUzcxLW1lRG9CYXdESFk5ekN4Mk9wVUEyaTFCc3dLbVNGWTFFVzVIdGRTMFAyTlFYVkdHdU5kVHJmNzRXWU1vcEFPMmhRRFlCTXQwRXZ0UkdUc0loVGxvTWJadlBZd1VaOG9DZXZ1V0FMTTFWRDBuTXhZdnNYN3BPOEtnVk5BZDNBdlVzeHA0X1N6?oc=5",
-   "source_url": "https://www.gov.taipei",
-   "gl": "TW",
-   "default_iso": null,
-   "published_at": "2026-11-25T03:43:41+00:00",
-   "country_iso3": "TWN",
-   "collected_at": "2026-12-21T00:24:50.606784+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "언어판",
-   "_tr_tried": true,
-   "title_ko_mt": "최신소식 - 116 타이베이시 참여예산 제안설명회 및 주민회의 행사정보",
-   "story": "43c0d6865dfe03",
-   "story_n": 1
-  },
-  {
-   "id": "bf3f6f3c1e0b66",
-   "title": "인천 검단구의회 이현주 의원, 주민자치·주민참여예산 활성화 조례안 2건 대표발의",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "여성종합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZTRGUVRsWVFCRFgxSGdGRDBlZmJJNko1UVZsWU9PVllhSDlqbmpSVGc0YnB1cnBxU0pqTTJwWlZoVjgtMDZ6U3I2OU9JOFp6bGZ0dXRCd041cXBDMWZlMG12dU1VdUpIZWt0MVRXQQ?oc=5",
-   "source_url": "https://womannews.net",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T03:35:13+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-25T04:14:53.340251+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "bf3f6f3c1e0b66",
-   "story_n": 2
-  },
-  {
-   "id": "fce658a535e5a3",
-   "title": "계양구 효성2동 주민자치회, 주민참여예산사업 ‘나는야 도시농부’ 수확 무 경로당 4곳 전달",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "내외뉴스통신",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNnJ2eTdhb3ZELXhybk5lci0xSUd5S3Zmem00NHJNclM5Zk5KWXZyekVpaWg1VTI3NWRLT21zX0pGWjZlZXcwNDRwWUtmZy1SdXl0Tm1fOW9nLVFSWG03ZEtLMkNGclFkNm8yUtIBcEFVX3lxTE9MM3ZuM2lpY3VYak5zbnRkSW10Q1ItemVtV0RfQVNOV3Uyc0xJYUJLZTFqV05KelUzSzZaRTUxNWNjOGZHMlFEeUVQU18zUnhjWGZ1T180cC1GMUpNZUVQV050NzJVajdKWnhaVjctbTQ?oc=5",
-   "source_url": "http://www.nbnnews.co.kr",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T02:48:34+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-25T04:14:53.340251+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "fce658a535e5a3",
-   "story_n": 2
-  },
-  {
-   "id": "ee6c69e57e24e1",
-   "title": "대구 서구, 주민참여예산 사업 46건 현장 점검",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "CNB뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOWlZN0xkbzZ1eHdsaGZ1LUp3YUNKU0xUV1gtVHV2SGV1eGFxbUsta0RIVGFXVVJWMUNMbmJTU1VoSUJaZHhETjZSWkc4bHhPVG9GYlo3VldmVEdtZWNhSl94M2FOUVh6elpB?oc=5",
-   "source_url": "https://www.cnbnews.com",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-25T00:39:51+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-25T04:14:53.340251+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "ecc83a400bcb3e",
-   "story_n": 3
-  },
-  {
-   "id": "2ba44c8c138bd6",
-   "title": "Инициативное бюджетирование в Анапе: 13 проектов на 104 млн рублей",
-   "title_ko": "아나파의 주민참여예산제: 1억 400만 루블 규모의 13개 프로젝트",
-   "lang": "ru",
-   "source": "Блокнот Анапа",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWZYN203dmVqVmoycTdaNzEyMkxxR0pIcHVzLWJNV2ZmUzJlNWY4NFJCYnExNllwczhXbjg3bUl6MHY4ZVZ0MWFlOFduNm5wTGFzUHg4U1FPdEFIRWswVEVFaVZmYl9wamdIMXVNRnY1Y3ljVXV2UzdNZE9WejRKNkc5SlJKb3JwTGdMb2xNWjU?oc=5",
-   "source_url": "https://bloknotanapa.ru",
-   "gl": "RU",
-   "default_iso": null,
-   "published_at": "2026-11-25T00:06:52+00:00",
-   "country_iso3": "RUS",
-   "collected_at": "2026-11-26T03:36:18.204978+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "아나파의 주민참여예산제: 1억 400만 루블 규모의 13개 프로젝트",
-   "story": "2ba44c8c138bd6",
-   "story_n": 1
-  },
-  {
-   "id": "92b473886ed88b",
-   "title": "Canchas y asfaltado de calle: Municipio ejecuta obras de presupuestos participativos en Chilibulo",
-   "title_ko": "법원 및 거리 포장: 지자체, Chilibulo에서 참여예산 작업을 실행",
-   "lang": "es",
-   "source": "Municipio de Quito",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT3NJbWEwTWRGUW01d1NFQWhDNThGXzVoSHNFZFFFbE16SUMyc3M5ZmtwenQzWlZ1YVQ3WFc5d0xkZWZ3T1hMcHZLajlOMi1CaXRXcU9Qd3BYaU5GS2w1Q2xwVWxRYzlxVlQ0aUxCa2lrbGpBdTg4OU43bGRscURjV0NSMGtxVVBoTTNzVm9BaWd6Zm1ucGJnbTJZWE1jYVZScnFOeVk2emJxdlp6SVNWMk9uWmNvR042cV8wT3FQZW9ERUdYQktvLWF0S2dnVDJadlFIQU9aNTY1QQ?oc=5",
-   "source_url": "https://quitoinforma.quito.gob.ec",
-   "gl": "ES",
-   "default_iso": null,
-   "published_at": "2026-11-25T00:06:28+00:00",
-   "country_iso3": "ECU",
-   "collected_at": "2026-11-25T04:14:53.340251+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "도메인",
-   "_tr_tried": true,
-   "title_ko_mt": "법원 및 거리 포장: 지자체는 Chilibulo에서 참여 예산 작업을 실행합니다.",
-   "story": "92b473886ed88b",
-   "story_n": 1
-  },
-  {
-   "id": "b412ddb4397166",
-   "title": "【시사토픽Q =탐사 뉴스특보 (2보)지방자치·인천시】 인천 주민참여예산 31억 원…최대 예산 사업이 시민투표 결과 16위, 사업 선정 기준 도마에",
-   "title_ko": null,
-   "lang": "ko",
-   "source": "데일리NGO뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lV1JCdm1OM3FqT1drSVJYRzd3OFdaSDV4bVBsQWZyaUcteWZGZzhUSWtJaWFNbVZJRmhVOG1mVFFBZDFaVUJ2ZEFPLVRpWjRlMzRYX25tTThwRGhYSGsxdQ?oc=5",
-   "source_url": "https://dailyngonews.com",
-   "gl": "KR",
-   "default_iso": "KOR",
-   "published_at": "2026-11-24T23:51:45+00:00",
-   "country_iso3": "KOR",
-   "collected_at": "2026-11-25T04:14:53.340251+00:00",
-   "kind": "signal",
-   "via": "Google News",
-   "iso_basis": "제목",
-   "story": "b412ddb4397166",
-   "story_n": 1
   }
  ]
 }

@@ -1,5 +1,95 @@
 [
  {
+  "key": "paper:doi:10.21953/researchonline.lse.ac.uk.00137177",
+  "date": "2027-01-02",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "London School of Economics and Political Science Theses Onli",
+  "text": "민주주의를 더 나쁜 방향으로 혁신하는 것일까요? 유럽의 새로운 시민 참여",
+  "url": "https://doi.org/10.21953/researchonline.lse.ac.uk.00137177",
+  "observed_at": "2028-01-01"
+ },
+ {
+  "key": "news:FRA:a8ba9be3db077e",
+  "date": "2027-01-02",
+  "iso3": "FRA",
+  "type": "뉴스 신호",
+  "label": "프랑스",
+  "text": "소트롱: 주민 프로젝트에 15,000유로, 2027년 새로운 주민참여예산제",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3pDbm5XYzhzVjRQSWRRZDZpbXFqMEJvV1ZtZFJNeHlqS0p4TGdtQnEtbW5JZWpRU0tMOWFSSThwTVFEODA2LS1pdVNPR2Y4N05FUmRBQTRWODRnUnF1dzFSQkdyZGR2bXdaMkZFc2hwZk5rTV92a1p4RnZ3cWdablBsN0toWHhYcHl3?oc=5",
+  "observed_at": "2027-01-01"
+ },
+ {
+  "key": "news:ITA:bbe3e5a24e8506",
+  "date": "2027-01-02",
+  "iso3": "ITA",
+  "type": "뉴스 신호",
+  "label": "이탈리아",
+  "text": "마르살라의 참여예산, 시민들이 선택한 프로젝트에 25,000유로 투입",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMF9ET3NUWHJKakU0OE5EelQwXzltX0dYbmZGcVA1V29KOEJzZmhsQ1FyaDRYbGxQYjlPUXVHU2RKUXRxZE1DR0RLcEZGbGVxZUNFTG0xWFltNHNqbHc4dk80SUVSS1hvWGFkSG1xYl9pYlNid29fNl9Hc2RiT3A1ZVZ5LWJKaS1VTHZldXpyeWNWUHZZYjRzTnZpLUp4S2UtMGVwMEVfS2IzWXc?oc=5",
+  "observed_at": "2027-01-01"
+ },
+ {
+  "key": "news:PRT:fa4e831476a927",
+  "date": "2027-01-02",
+  "iso3": "PRT",
+  "type": "뉴스 신호",
+  "label": "포르투갈",
+  "text": "상브라스지알포르텔(São Brás de Alportel)은 주민참여예산으로 스포츠 경기장을 개보수하기로 결정",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFZodlJMUWRjanlPaDcycVdXaW5MLTYySjROX0dCeElqV285TnQ5RE9oakhHakoxZGk2a0hVVWo0NEpSV1o2eDFEc2xQT0tKdHlEX09tUVRseW5XN0s4ZXJJMG9YSFVYSmRoTzB3Ti1qU2p3VFVvdzVSajJySGlPaUYwMlpGaUZyay13V2NlSHZ5RXNZMGxBak81ejVJTTNNLWJVYllwYzQySHBBOVdZNDl4SG1JYk13cUlfY2V4R20?oc=5",
+  "observed_at": "2027-01-01"
+ },
+ {
+  "key": "news:ARG:a917bc62a30085",
+  "date": "2027-01-02",
+  "iso3": "ARG",
+  "type": "뉴스 신호",
+  "label": "아르헨티나",
+  "text": "벨그라노 수르(Belgrano Sur) 지역의 주민참여예산 선거",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ3BEd2hPMXVqYTZNd0VFd3ItVVpkd0dNQnkxOGd0VFR0c0FUOXFRSTJBcWozTlZjNUw1U0FrbTdQWGdtN2RTcGM5Y1Z6SEQyaTBrOVdDSG1EaXg1N2VNNndwVTlBZlloMFg1cG9BZHQ2YV9QRElJWDRxbUpRdEptOEJWemJ2TXc1R0xUbWtqalhySE43QWw3QlV2NFk2RUJ1RVZXZEJXUjVlZw?oc=5",
+  "observed_at": "2027-01-01"
+ },
+ {
+  "key": "news:UKR:b27ff36c2cb481",
+  "date": "2027-01-02",
+  "iso3": "UKR",
+  "type": "뉴스 신호",
+  "label": "우크라이나",
+  "text": "코벨스카 흐로마다에서는 1월 1일부터 '2027년 그린 커뮤니티 예산' 프로젝트를 접수",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bHF3YWNkUUVHR3c2b1U2S3c3aU9TbE4tNlk3Q1Z3dlpzMTFuYWtmMGhBX0J3azNULWs4NVJiRWhPV0hZcE1QN3MtZjFnb1piT1FGclZFamVRTHhNS2JaNktxSzlEOG8?oc=5",
+  "observed_at": "2026-12-31"
+ },
+ {
+  "key": "news:BRA:8bfbf2a1cb0324",
+  "date": "2027-01-02",
+  "iso3": "BRA",
+  "type": "뉴스 신호",
+  "label": "브라질",
+  "text": "시청, 2027년 주민참여예산제 재개 및 새로운 총회 개최 확정",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42amJaaW9EUFVGeFRPQWxHeXBSM1RjVXgxR3NWXzV3ZkQtaUgySTJsMWlSUGNtTklXbHRJZGtKY0lTbVJtSkRxempRelRERGZrWjRIcFpWOC11M1Z4?oc=5",
+  "observed_at": "2026-12-31"
+ },
+ {
+  "key": "paper:doi:10.71047/2524.9568.n22.54892",
+  "date": "2027-01-02",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Administración Pública y Sociedad (APyS)",
+  "text": "브라질과 스페인의 주민참여예산: 역사적 차이와 현대적 공통점",
+  "url": "https://doi.org/10.71047/2524.9568.n22.54892",
+  "observed_at": "2026-12-30"
+ },
+ {
+  "key": "paper:oa:W7255466882",
+  "date": "2027-01-02",
+  "iso3": null,
+  "type": "연구 신호",
+  "label": "Hexagon",
+  "text": "공정한 추첨과 참여예산제의 핵심",
+  "url": "https://hexagonmath.org/2612.11775",
+  "observed_at": "2026-12-30"
+ },
+ {
   "key": "news:FIN:f96f66c99b4e51",
   "date": "2027-01-01",
   "iso3": "FIN",

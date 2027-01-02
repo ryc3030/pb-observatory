@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T01:55:17.072748+00:00",
+ "updated_at": "2027-01-02T01:59:30.487676+00:00",
  "count": 39,
  "items": [
   {
@@ -142,7 +142,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://www.participate.nyc.gov/api",
-    "checked_at": "2027-01-01T01:55:17.072748+00:00",
+    "checked_at": "2027-01-02T01:59:30.487676+00:00",
     "cycles": [
      {
       "slug": "Citywidepb2026",
@@ -281,7 +281,7 @@
    "official_api": {
     "platform": "Decidim GraphQL",
     "api": "https://omastadi.hel.fi/api",
-    "checked_at": "2027-01-01T01:55:17.072748+00:00",
+    "checked_at": "2027-01-02T01:59:30.487676+00:00",
     "cycles": [
      {
       "slug": "osbu-2025",
@@ -1335,6 +1335,12 @@
    "cases": [],
    "related_news": [
     {
+     "title": "마르살라의 참여예산, 시민들이 선택한 프로젝트에 25,000유로 투입",
+     "date": "2027-01-01",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMF9ET3NUWHJKakU0OE5EelQwXzltX0dYbmZGcVA1V29KOEJzZmhsQ1FyaDRYbGxQYjlPUXVHU2RKUXRxZE1DR0RLcEZGbGVxZUNFTG0xWFltNHNqbHc4dk80SUVSS1hvWGFkSG1xYl9pYlNid29fNl9Hc2RiT3A1ZVZ5LWJKaS1VTHZldXpyeWNWUHZZYjRzTnZpLUp4S2UtMGVwMEVfS2IzWXc?oc=5",
+     "source": "trapanisi.it"
+    },
+    {
      "title": "마르살라 참여예산, 1월 25일까지 사회, 문화, 스포츠 활동 제안",
      "date": "2026-12-31",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa2ktVUtkV0FNZDVrZFNzWHUxTFRicmdsUjN4UHRQRFI4NFpTT18wNkpMcWhKaGJtZUQ4c3E1dC1WMmxrdXQ1Uk5rLTgyZ2NtTVJTckc4TFgtaDY2UkcxNng4UTEtSnJkWlo2dElYZjBzU19zOHhYaW45QmMtem85QVFIVFZmbmVVZWk3N1RlTHg0MkpjVWhkQm5kNWh3UXZucDNJc0FHQXN4ai01S1VFckVtbFZKZV9UTFhkalY5QXlMS0xwYzJPTE1DSTU4SXJxc0g2YktyV3pUQQ?oc=5",
@@ -1345,15 +1351,9 @@
      "date": "2026-12-31",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQldEZERSTkpZYTZ1bTN3Q1VHZ2hVd3V2V0xyNmpmSEVNRDBxSmVveExkenotT1pRTlZfZE5WdVZnTVpfTUFYb1BZcWhPb1hIQW5XNTNnY3RTNmVBWG1CZVJuZHVjM1RIMUJhLXdkU0hmelRvWVpxREhEeXZfbFlRV3FRa0w?oc=5",
      "source": "Tele8"
-    },
-    {
-     "title": "Licodia Eubea: 참여예산 2026, 6개 프로젝트에 대한 투표 시작",
-     "date": "2026-12-21",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0Z5Q1duREJpb0FDTnVSQjk2clpEQUtqb3NTMWw3YXhndVRMeXFtcVJWR0xVZWVQTmVyM1R2QjJSMkpDN1huUnBSNHhMRGhXay14d3YtcmRrcHpOVk5UdTBWR0N5ajBmd3RSYWJTYmNYVnpRNHdvcThYMndIMXZQWndld2RKUTRXRDRxWnhnSHFycWxaY1I1a1lCV2JoWmhnTW1MdEFvbk1mV3hjVDhuNUJnelJFQ3BiOHc?oc=5",
-     "source": "La Gazzetta del Calatino"
     }
    ],
-   "latest_signal_date": "2026-12-31"
+   "latest_signal_date": "2027-01-01"
   },
   {
    "id": "ltu-school-pb",

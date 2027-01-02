@@ -1,7 +1,33 @@
 {
- "updated_at": "2027-01-01T01:55:17.072748+00:00",
- "count": 296,
+ "updated_at": "2027-01-02T01:59:30.487676+00:00",
+ "count": 300,
  "items": [
+  {
+   "id": "doi:10.21953/researchonline.lse.ac.uk.00137177",
+   "title": "Innovating democracy for the worse? The new citizen engagement in Europe",
+   "authors": [
+    "P. Kindermann"
+   ],
+   "venue": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+   "published_at": "2028-01-01",
+   "doi": "10.21953/researchonline.lse.ac.uk.00137177",
+   "url": "https://doi.org/10.21953/researchonline.lse.ac.uk.00137177",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "Citizens assemblies or participatory budgeting are democratic innovations: institutional procedures that should transform citizens participation in political decision making. These innovations, particularly those that bear on citizen deliberation, have been trialled by public organisations in many European countries, and attracted significant funding. The electoral success of authoritarian populism led to a wealth of",
+   "source": "OpenAlex",
+   "type": "dissertation",
+   "concepts": [
+    "Political Theory and Democracy",
+    "European Union Policy and Governance",
+    "Electoral Systems and Political Participation"
+   ],
+   "first_seen": "2027-01-02",
+   "title_ko": "민주주의를 더 나쁜 방향으로 혁신하는 것일까요? 유럽의 새로운 시민 참여",
+   "_tr_tried": true,
+   "title_ko_mt": "민주주의를 더 나쁜 방향으로 혁신하는 것일까요? 유럽의 새로운 시민 참여"
+  },
   {
    "id": "doi:10.30890/2567-5273.2026-48-03-051",
    "title": "DIGITAL PARTICIPATION TOOLS IN CONTEMPORARY URBAN POLICY",
@@ -27,6 +53,59 @@
    "title_ko": "현대 도시 정책의 디지털 참여 도구",
    "_tr_tried": true,
    "title_ko_mt": "현대 도시 정책의 디지털 참여 도구"
+  },
+  {
+   "id": "doi:10.71047/2524.9568.n22.54892",
+   "title": "PRESUPUESTO PARTICIPATIVO EN BRASIL Y ESPAÑA: Diferencias Históricas y Convergencias Contemporáneas",
+   "authors": [
+    "Rodrigo Sartori Bogo",
+    "Carmen Pineda Nebot"
+   ],
+   "venue": "Administración Pública y Sociedad (APyS)",
+   "published_at": "2026-12-30",
+   "doi": "10.71047/2524.9568.n22.54892",
+   "url": "https://doi.org/10.71047/2524.9568.n22.54892",
+   "open_access": true,
+   "lang": "es",
+   "cited_by": 0,
+   "abstract_snippet": "El Presupuesto Participativo (PP) no solo ha sido considerada una de las innovaciones democráticas más importantes y con mayor difusión y diseminación por el mundo sino además una de las más antiguas. A pesar de los problemas y dificultades observados, lleva más de 35 años de implementación, actualmente funcionando en todos los continentes y con una gran diversidad de abordajes políticos e institucionales. En nuestro",
+   "source": "OpenAlex",
+   "type": "article",
+   "concepts": [
+    "Politics and Society in Latin America",
+    "Public Policy and Governance",
+    "Local Government Finance and Decentralization"
+   ],
+   "first_seen": "2027-01-02",
+   "title_ko": "브라질과 스페인의 주민참여예산: 역사적 차이와 현대적 공통점",
+   "_tr_tried": true,
+   "title_ko_mt": "브라질과 스페인의 주민참여예산: 역사적 차이와 현대적 공통점"
+  },
+  {
+   "id": "oa:W7255466882",
+   "title": "Fair Lotteries and the Core in Participatory Budgeting",
+   "authors": [
+    "Nisarg Shah"
+   ],
+   "venue": "Hexagon",
+   "published_at": "2026-12-30",
+   "doi": null,
+   "url": "https://hexagonmath.org/2612.11775",
+   "open_access": true,
+   "lang": "en",
+   "cited_by": 0,
+   "abstract_snippet": "A lottery can give a group its fair share in expectation yet leave its members unrepresented in some realizations. We study which ex-ante and ex-post guarantees can hold together in participatory budgeting (PB), where projects have arbitrary costs and voters have nonnegative additive utilities. Our main result is a lottery that satisfies group resource proportionality (GRP) ex ante and the additament core$^+$ ex post",
+   "source": "OpenAlex",
+   "type": "preprint",
+   "concepts": [
+    "Game Theory and Voting Systems",
+    "Political Philosophy and Ethics",
+    "Electoral Systems and Political Participation"
+   ],
+   "first_seen": "2027-01-02",
+   "title_ko": "공정한 추첨과 참여예산제의 핵심",
+   "_tr_tried": true,
+   "title_ko_mt": "공정한 추첨과 참여예산제의 핵심"
   },
   {
    "id": "doi:10.84213/bxq4gr",
@@ -1646,6 +1725,34 @@
    "title_ko": "규칙에서 실제 데이터로: 피아우이주 공공투자관리(GIP) 방법론의 첫 번째 지원 적용",
    "_tr_tried": true,
    "title_ko_mt": "규칙에서 실제 데이터로: 피아우이주 공공투자관리(GIP) 방법론의 첫 번째 지원 적용"
+  },
+  {
+   "id": "oa:W7255465734",
+   "title": "RASTREABILIDADE ORÇAMENTÁRIA E DÉFICIT DE ACCOUNTABILITY EM UMA INSTITUIÇÃO FEDERAL DE ENSINO SUPERIOR: O DESAFIO DO CONTROLE SOCIAL E DAS POLÍTICAS PÚBLICAS",
+   "authors": [
+    "Camila Silva Campos",
+    "Iluska Lobo Braga",
+    "André Luís Faria Duarte"
+   ],
+   "venue": "DSpace (Federal University of Santa Catarina)",
+   "published_at": "2026-11-14",
+   "doi": null,
+   "url": "https://repositorio.ufsc.br/handle/123456789/279340",
+   "open_access": false,
+   "lang": "pt",
+   "cited_by": 0,
+   "abstract_snippet": "Frente às normativas brasileiras de acesso à informação e orçamento participativo, há crescente disponibilização de dados abertos e accountability na administração pública. Questiona-se, contudo, a suficiência dessas informações para o exercício do controle social efetivo pelo cidadão. A presente pesquisa tem por objetivo mapear os processos de transparência, accountability e controle social do orçamento público dest",
+   "source": "OpenAlex",
+   "type": "conference-paper",
+   "concepts": [
+    "Public Policy and Governance",
+    "Administrative Law and Governance",
+    "E-Government and Public Services"
+   ],
+   "first_seen": "2027-01-02",
+   "title_ko": "연방 고등교육 기관의 예산 추적 가능성 및 책임성 결여: 사회적 통제 및 공공 정책의 과제",
+   "_tr_tried": true,
+   "title_ko_mt": "연방 고등교육 기관의 예산 추적 가능성 및 책임성 결여: 사회적 통제 및 공공 정책의 과제"
   },
   {
    "id": "doi:10.1146/annurev-publhealth-062325-064813",
